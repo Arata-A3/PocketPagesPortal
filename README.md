@@ -18,7 +18,7 @@ GitHub Pages で公開しているアプリ・ゲーム・ツールの入口に�
 - 表示名・説明文・アイコンは、各アプリの公開ページの `<head>` から取る。
   - 表示名: `<title>`。長いものは設定ファイルで短くする（「FUSION CORE - 理論的インクリメンタルゲーム」は「FUSION CORE」、「TimelyBus - 徳島バス時刻データ」は「TimelyBus」）。
   - 説明文: `<meta name="description">`。
-  - アイコン: `apple-touch-icon` を優先し、無ければ `icon`。どちらも無いアプリ（FUSION-CORE、SimpleCounter）は仮のアイコンを出す。
+  - アイコン: `apple-touch-icon` を優先し、無ければ `icon`。どちらも無いアプリ（FusionIncremental、SimpleCounter）は仮のアイコンを出す。
   - 各アプリに入れるものの決まりは、Claude Code の pagespublish スキルに書いてある。
 - 一覧の更新: `apps.json`（集めた一覧）を作り直すスクリプトを置き、次の 2 つで動かす。
   - アプリを初めて公開したとき、または名前・説明・アイコンを変えたときに、Claude Code がその場で動かしてプッシュする（pagespublish スキルの手順）。
@@ -32,7 +32,7 @@ GitHub Pages で公開しているアプリ・ゲーム・ツールの入口に�
 
 | 分類 | アプリ |
 |---|---|
-| ゲーム | AddAll / DbdEvolution / DiceAcademy / FUSION-CORE / LifeMaker / MiniGameBox / UmaGame |
+| ゲーム | AddAll / DbdEvolution / DiceAcademy / FusionIncremental / LifeMaker / MiniGameBox / UmaGame |
 | ツール | LargeTextApp / LuckyRoulette / MenuPlanner / RandomNameMaker / SimpleCounter / TimelyBus |
 
 - 13 個とも meta description がある（2026-11-29 に、無かったものと薄かったもの 6 個を書き足した）。
