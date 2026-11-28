@@ -1,6 +1,6 @@
 # PocketPagesPortal（PPP）
 
-開く: https://arata-a3.github.io/PocketPagesPortal/ （画面の下に今の版 v1.0 を出している。押すと変更の記録）
+開く: https://arata-a3.github.io/PocketPagesPortal/ （画面の下に今の版 v1.1 を出している。押すと変更の記録）
 
 GitHub Pages で公開しているアプリ・ゲーム・ツールの入口になるポータル（PWA）。スマホのホーム画面に追加して、ここから各アプリを開けるようにする。
 
@@ -12,7 +12,7 @@ GitHub Pages で公開しているアプリ・ゲーム・ツールの入口に�
 - PWA にして、スマホの「ホーム画面に追加」で全画面のアプリとして開けるようにする。
 - 見た目: `docs/mock/mock2.png` の「案 A」をもとにする。
   - 色はグラデーション（青紫から紫）の背景。アイコンを 4 列で並べる。
-  - 上にアプリの検索欄を置き、「ゲーム」「ツール」の見出しで分ける。
+  - 上にアプリの検索欄を置き、「ツール」「ゲーム」の見出しで分ける（ツールが上）。
   - 右上のボタンで、リスト表示（アイコン、名前、説明文）に切り替えられる。選んだ表示は次に開いたときも覚えておく。
   - 「案 B」のタブ（すべて・ゲーム・ツール）は使わない。
 - 一覧の管理: GitHub の API から、Pages を公開しているリポジトリ（ユーザー `Arata-A3`）を自動で集める。説明文、アイコン、ゲーム・ツールの分類、表示しないものは、設定ファイルで手で上書きできるようにする。
@@ -53,8 +53,8 @@ pagespublish スキルはこの節を見る。
 
 | 分類 | アプリ |
 |---|---|
-| ゲーム | AddAll / DbdEvolution / DiceAcademy / FusionIncremental / LifeMaker / MiniGameBox / UmaGame |
 | ツール | LargeTextApp / LuckyRoulette / MenuPlanner / RandomNameMaker / SimpleCounter / TimelyBus |
+| ゲーム | AddAll / DbdEvolution / DiceAcademy / FusionIncremental / LifeMaker / MiniGameBox / UmaGame |
 
 - 13 個とも meta description がある（2026-11-29 に、無かったものと薄かったもの 6 個を書き足した）。
 
