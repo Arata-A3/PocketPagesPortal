@@ -1,6 +1,7 @@
 'use strict';
 
-const APP_VERSION = '1.3';
+const APP_VERSION = '1.4';
+const ICON_CACHE = 'ppp-icons'; // sw.js と同じ名前
 const VIEW_KEY = 'ppp.view';
 const SORT_KEY = 'ppp.sort';
 const SORTS = ['added', 'updated', 'name'];
@@ -65,6 +66,8 @@ const state = {
   apps: [],
   view: 'grid',
   sort: 'added',
+  offline: false,
+  unavailable: new Set(), // オフラインで開けないアプリ（repo 名）
   query: '',
 };
 
@@ -118,15 +121,20 @@ function matches(app, q) {
   return [app.name, app.repo, app.description].some((s) => normalize(s).includes(q));
 }
 
+function linkAttrs(app) {
+  const off = state.offline && state.unavailable.has(app.repo);
+  return `href="${esc(app.url)}" data-repo="${esc(app.repo)}"${off ? ' data-unavailable="true" aria-disabled="true"' : ''}`;
+}
+
 function tileHtml(app) {
-  return `<a class="tile" href="${esc(app.url)}">${appIcon(app)}<span class="name">${esc(app.name)}</span></a>`;
+  return `<a class="tile" ${linkAttrs(app)}>${appIcon(app)}<span class="name">${esc(app.name)}</span></a>`;
 }
 
 function rowHtml(app) {
   const desc = app.description
     ? `<span class="desc">${esc(app.description)}</span>`
     : '<span class="desc none">説明文なし</span>';
-  return `<a class="row" href="${esc(app.url)}">${appIcon(app)}<span class="text"><span class="name">${esc(app.name)}</span>${desc}</span><span class="arrow">${icon('chevron')}</span></a>`;
+  return `<a class="row" ${linkAttrs(app)}>${appIcon(app)}<span class="text"><span class="name">${esc(app.name)}</span>${desc}</span><span class="arrow">${icon('chevron')}</span></a>`;
 }
 
 function render() {
@@ -167,6 +175,54 @@ document.addEventListener('error', (e) => {
   img.outerHTML = fallbackIcon(app);
 }, true);
 
+// 一覧のアイコンをまとめて保存しておく（初めて開いた直後にオフラインになっても出るように）
+async function cacheIcons() {
+  if (!('caches' in window) || !navigator.onLine) return;
+  try {
+    const cache = await caches.open(ICON_CACHE);
+    const urls = state.apps.map((a) => a.icon).filter(Boolean);
+    for (const req of await cache.keys()) {
+      if (!urls.includes(req.url)) await cache.delete(req); // 一覧から消えたアイコン
+    }
+    for (const url of urls) {
+      if (await cache.match(url)) continue;
+      try {
+        const res = await fetch(url);
+        if (res.ok) await cache.put(url, res);
+      } catch (_) { /* 取れなかったものは次の機会に */ }
+    }
+  } catch (_) { /* 保存できない環境 */ }
+}
+
+// オフラインかどうかと、オフラインで開けるアプリを調べる。
+// 各アプリは同じドメインにあるので、アプリ自身が保存した画面（サービスワーカーの保存）が見える。
+async function checkOffline() {
+  state.offline = !navigator.onLine;
+  const unavailable = new Set();
+  if (state.offline) {
+    for (const app of state.apps) {
+      let hit = null;
+      try {
+        hit = await caches.match(app.url, { ignoreSearch: true })
+          || await caches.match(`${app.url}index.html`, { ignoreSearch: true });
+      } catch (_) { /* caches が使えない環境 */ }
+      if (!hit) unavailable.add(app.repo);
+    }
+  }
+  state.unavailable = unavailable;
+  $('offline-badge').hidden = !state.offline;
+  render();
+}
+
+let toastTimer = 0;
+function showToast(text) {
+  const t = $('toast');
+  t.textContent = text;
+  t.hidden = false;
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => { t.hidden = true; }, 4000);
+}
+
 async function loadApps() {
   try {
     const res = await fetch('apps.json', { cache: 'no-cache' });
@@ -174,7 +230,8 @@ async function loadApps() {
     const data = await res.json();
     state.apps = data.apps || [];
     $('count').textContent = `${state.apps.length} 個のアプリ`;
-    render();
+    await checkOffline();
+    cacheIcons();
   } catch (err) {
     $('count').textContent = '';
     const msg = $('message');
@@ -223,6 +280,17 @@ function init() {
   const dlg = $('history');
   dlg.querySelector('.history-close').addEventListener('click', () => dlg.close());
   dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+
+  // オフラインで開けないアプリは、押しても移らずに理由を出す
+  $('apps').addEventListener('click', (e) => {
+    const a = e.target.closest('a[data-unavailable]');
+    if (!a) return;
+    e.preventDefault();
+    const app = state.apps.find((x) => x.repo === a.dataset.repo);
+    showToast(`${app ? app.name : 'このアプリ'}は、オフラインでは開けません（オフラインに対応していないか、まだこの端末で開いたことがありません）。通信できる所で開いてください。`);
+  });
+  window.addEventListener('online', () => { checkOffline(); cacheIcons(); });
+  window.addEventListener('offline', checkOffline);
 
   loadApps();
 
