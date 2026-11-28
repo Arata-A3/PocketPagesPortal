@@ -17,7 +17,7 @@
   <meta property="og:url" content="https://arata-a3.github.io/PocketPagesPortal/">
   <meta property="og:image" content="https://arata-a3.github.io/PocketPagesPortal/icons/og-image.png">
   <meta name="twitter:card" content="summary">
-  <link rel="stylesheet" href="css/style.css?v=1.1">
+  <link rel="stylesheet" href="css/style.css?v=1.2">
 </head>
 <body>
   <div class="page">
@@ -38,6 +38,12 @@
       <button type="button" id="search-clear" class="search-clear" aria-label="検索をやめる" hidden><span data-icon="close"></span></button>
     </label>
 
+    <div class="sort-switch" role="group" aria-label="並べ替え">
+      <button type="button" data-sort="added" aria-pressed="true">登場順</button>
+      <button type="button" data-sort="updated" aria-pressed="false">更新順</button>
+      <button type="button" data-sort="name" aria-pressed="false">A-Z</button>
+    </div>
+
     <main id="apps" class="apps view-grid" aria-live="polite"></main>
     <p id="message" class="message" hidden></p>
 
@@ -54,6 +60,6 @@
     <div id="history-body" class="history-body"></div>
   </dialog>
 
-  <script src="js/app.js?v=1.1"></script>
+  <script src="js/app.js?v=1.2"></script>
 </body>
 </html>
