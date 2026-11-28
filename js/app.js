@@ -1,11 +1,11 @@
 'use strict';
 
-const APP_VERSION = '1.0';
+const APP_VERSION = '1.1';
 const VIEW_KEY = 'ppp.view';
 
 const SECTIONS = [
-  { key: 'game', label: 'ゲーム' },
   { key: 'tool', label: 'ツール' },
+  { key: 'game', label: 'ゲーム' },
   { key: 'other', label: 'その他' },
 ];
 
