@@ -1,6 +1,6 @@
 'use strict';
 
-const APP_VERSION = '1.2';
+const APP_VERSION = '1.3';
 const VIEW_KEY = 'ppp.view';
 const SORT_KEY = 'ppp.sort';
 const SORTS = ['added', 'updated', 'name'];
