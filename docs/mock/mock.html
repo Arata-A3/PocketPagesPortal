@@ -1,0 +1,86 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Yu Gothic UI","Meiryo",sans-serif;background:#e9ebef;padding:28px;width:1260px}
+.row{display:flex;gap:36px;justify-content:center}
+.col{display:flex;flex-direction:column;align-items:center;gap:12px}
+.label{font-size:22px;font-weight:700;color:#222}
+.desc{font-size:14px;color:#555;width:360px;text-align:center;line-height:1.5}
+.phone{width:360px;height:720px;border-radius:36px;overflow:hidden;border:10px solid #1b1b1f;position:relative;box-shadow:0 8px 24px #0003}
+.p1{background:linear-gradient(160deg,#5b6cff,#a855f7)}
+.p1 h1{color:#fff;font-size:20px;padding:30px 20px 4px}
+.p1 .sub{color:#fffc;font-size:12px;padding:0 20px 14px}
+.tabs{display:flex;gap:8px;padding:0 20px 18px}
+.tab{padding:6px 14px;border-radius:20px;background:#fff3;color:#fff;font-size:13px}
+.tab.on{background:#fff;color:#5b3fd6;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px 8px;padding:0 14px}
+.app{display:flex;flex-direction:column;align-items:center;gap:6px}
+.app .i{width:58px;height:58px;border-radius:16px;display:flex;align-items:center;justify-content:center;box-shadow:0 3px 8px #0003}
+.app span{color:#fff;font-size:10.5px;text-align:center;line-height:1.2;width:76px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.p2{background:#111318;color:#eee}
+.p2 h1{font-size:20px;padding:28px 18px 12px}
+.card{margin:0 14px 12px;background:#1d2029;border-radius:14px;overflow:hidden}
+.thumb{height:92px;display:flex;align-items:center;justify-content:center}
+.card .b{padding:10px 12px}
+.card .t{font-size:15px;font-weight:700;display:flex;justify-content:space-between;align-items:center}
+.chip{font-size:10px;padding:2px 8px;border-radius:10px;background:#2f3646;color:#9fb3ff;font-weight:400}
+.card .d{font-size:11.5px;color:#aab;margin-top:4px;line-height:1.4}
+.p3{background:#fafafa;color:#222}
+.p3 h1{font-size:20px;padding:28px 18px 10px}
+.search{margin:0 16px 14px;background:#eceef2;border-radius:10px;padding:9px 12px;font-size:13px;color:#888;display:flex;gap:8px;align-items:center}
+.sec{font-size:12px;color:#888;padding:8px 18px 6px;font-weight:700}
+.li{display:flex;align-items:center;gap:12px;padding:9px 18px;border-bottom:1px solid #eee;background:#fff}
+.li .i{width:38px;height:38px;border-radius:10px;display:flex;align-items:center;justify-content:center;flex:none}
+.li .n{font-size:14px;font-weight:700}
+.li .s{font-size:11px;color:#888}
+.li .arr{margin-left:auto;color:#bbb;font-size:20px}
+</style></head><body><div class="row">
+
+<div class="col"><div class="label">案 1. ホーム画面ふう</div>
+<div class="phone p1"><h1>Arata's Apps</h1><div class="sub">13 個のアプリ</div>
+<div class="tabs"><div class="tab on">すべて</div><div class="tab">ゲーム</div><div class="tab">ツール</div></div>
+<div class="grid" id="g1"></div></div>
+<div class="desc">スマホのホーム画面のようにアイコンが並ぶ。<br>見た目が楽しく、タップしてすぐ開ける。</div></div>
+
+<div class="col"><div class="label">案 2. カードで紹介</div>
+<div class="phone p2"><h1>作ったもの</h1><div id="g2"></div></div>
+<div class="desc">画面の写真と説明が付いたカード。<br>人に見せる作品集向き。1 画面に入る数は少ない。</div></div>
+
+<div class="col"><div class="label">案 3. 検索つきリスト</div>
+<div class="phone p3"><h1>アプリ一覧</h1>
+<div class="search"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#888" stroke-width="2.5"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>アプリを探す</div>
+<div id="g3"></div></div>
+<div class="desc">ゲームとツールに分けた、すっきりした一覧。<br>数が増えても探しやすい。</div></div>
+
+</div><script>
+const P={game:'<path d="M6 9h4M8 7v4M15 9h.01M18 11h.01" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/><rect x="2" y="5" width="20" height="12" rx="5" fill="none" stroke="#fff" stroke-width="2"/>',
+dice:'<rect x="4" y="4" width="16" height="16" rx="3" fill="none" stroke="#fff" stroke-width="2"/><circle cx="9" cy="9" r="1.5" fill="#fff"/><circle cx="15" cy="15" r="1.5" fill="#fff"/><circle cx="12" cy="12" r="1.5" fill="#fff"/>',
+bolt:'<path d="M13 2L4 14h7l-1 8 9-12h-7z" fill="#fff"/>',
+wheel:'<circle cx="12" cy="12" r="8" fill="none" stroke="#fff" stroke-width="2"/><path d="M12 4v16M4 12h16M6.3 6.3l11.4 11.4M17.7 6.3L6.3 17.7" stroke="#fff" stroke-width="1.5"/>',
+horse:'<path d="M5 20l2-7 3-2-1-4 4 2 5 1-1 3-3-1-1 3 2 5" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>',
+box:'<path d="M3 8l9-5 9 5v8l-9 5-9-5z M3 8l9 5 9-5 M12 13v8" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>',
+plus:'<path d="M12 5v14M5 12h14" stroke="#fff" stroke-width="3" stroke-linecap="round"/>',
+text:'<path d="M5 6h14M12 6v13" stroke="#fff" stroke-width="3" stroke-linecap="round"/>',
+heart:'<path d="M12 20s-7-4.5-7-10a4 4 0 017-2.5A4 4 0 0119 10c0 5.5-7 10-7 10z" fill="#fff"/>',
+food:'<path d="M7 3v8M5 3v5a2 2 0 004 0V3M7 11v10M16 3c-2 0-3 3-3 6s1 3 3 3v9" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"/>',
+name:'<path d="M4 7h16M4 12h10M4 17h13" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>',
+count:'<path d="M8 6v12M16 6v12M5 10h14M5 14h14" stroke="#fff" stroke-width="2" stroke-linecap="round"/>',
+bus:'<rect x="4" y="3" width="16" height="15" rx="3" fill="none" stroke="#fff" stroke-width="2"/><path d="M4 11h16" stroke="#fff" stroke-width="2"/><circle cx="8" cy="15" r="1.2" fill="#fff"/><circle cx="16" cy="15" r="1.2" fill="#fff"/><path d="M7 18v3M17 18v3" stroke="#fff" stroke-width="2"/>'};
+const A=[['DbdEvolution','game','#ef4444','ゲーム','インフレ系クリック・放置ゲーム'],
+['FUSION CORE','bolt','#f59e0b','ゲーム','合成を繰り返して数値を高めるゲーム'],
+['UmaGame','horse','#10b981','ゲーム','（説明文なし）'],
+['MiniGameBox','box','#8b5cf6','ゲーム','（説明文なし）'],
+['DiceAcademy','dice','#3b82f6','ゲーム','（説明文なし）'],
+['LuckyRoulette','wheel','#ec4899','ゲーム','（説明文なし）'],
+['TimelyBus','bus','#0ea5e9','ツール','徳島バスの時刻表と到着までの残り時間'],
+['MenuPlanner','food','#f97316','ツール','（説明文なし）'],
+['AddAll','plus','#14b8a6','ツール','（説明文なし）'],
+['LargeTextApp','text','#64748b','ツール','（説明文なし）'],
+['LifeMaker','heart','#e11d48','ツール','（説明文なし）'],
+['RandomNameMaker','name','#6366f1','ツール','（説明文なし）'],
+['SimpleCounter','count','#22c55e','ツール','（説明文なし）']];
+const sv=(k,s)=>`<svg width="${s}" height="${s}" viewBox="0 0 24 24">${P[k]}</svg>`;
+g1.innerHTML=A.map(a=>`<div class="app"><div class="i" style="background:${a[2]}">${sv(a[1],30)}</div><span>${a[0]}</span></div>`).join('');
+g2.innerHTML=[A[0],A[6],A[1],A[2]].map(a=>`<div class="card"><div class="thumb" style="background:linear-gradient(135deg,${a[2]},#222)">${sv(a[1],44)}</div><div class="b"><div class="t">${a[0]}<span class="chip">${a[3]}</span></div><div class="d">${a[4]}</div></div></div>`).join('');
+const li=a=>`<div class="li"><div class="i" style="background:${a[2]}">${sv(a[1],22)}</div><div><div class="n">${a[0]}</div><div class="s">${a[4]}</div></div><div class="arr">›</div></div>`;
+g3.innerHTML='<div class="sec">ゲーム</div>'+A.slice(0,6).map(li).join('')+'<div class="sec">ツール</div>'+A.slice(6,9).map(li).join('');
+</script></body></html>
