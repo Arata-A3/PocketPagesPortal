@@ -5,15 +5,15 @@
     "AddAll": { "category": "game" },
     "DbdEvolution": { "category": "game" },
     "DiceAcademy": { "category": "game" },
-    "FusionIncremental": { "category": "game", "name": "FUSION CORE" },
+    "FusionIncremental": { "category": "game" },
     "LifeMaker": { "category": "game" },
-    "MiniGameBox": { "category": "game", "name": "ミニゲームボックス" },
+    "MiniGameBox": { "category": "game" },
     "UmaGame": { "category": "game" },
     "LargeTextApp": { "category": "tool" },
     "LuckyRoulette": { "category": "tool" },
     "MenuPlanner": { "category": "tool" },
     "RandomNameMaker": { "category": "tool" },
     "SimpleCounter": { "category": "tool" },
-    "TimelyBus": { "category": "tool", "name": "TimelyBus" }
+    "TimelyBus": { "category": "tool" }
   }
 }
