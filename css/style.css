@@ -46,7 +46,8 @@ button { font: inherit; color: inherit; background: none; border: none; cursor: 
 /* 上の見出しと表示の切り替え */
 .top { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; padding: 0 2px 12px; }
 h1 { font-size: 22px; font-weight: 700; letter-spacing: 0.01em; }
-.count { color: var(--text-sub); font-size: 13px; margin-top: 2px; }
+.count { color: var(--text-sub); font-size: 13px; margin-top: 2px; display: flex; align-items: center; gap: 8px; }
+.offline-badge { font-size: 11px; font-weight: 700; color: #3a2a00; background: #fbbf24; border-radius: 10px; padding: 1px 8px; }
 
 .view-switch { display: flex; gap: 2px; padding: 3px; background: var(--glass); border-radius: 10px; flex: none; }
 .view-switch button { width: 36px; height: 32px; border-radius: 8px; display: grid; place-items: center; color: #fff; }
@@ -97,6 +98,16 @@ h1 { font-size: 22px; font-weight: 700; letter-spacing: 0.01em; }
 .app-icon.fallback { display: grid; place-items: center; color: #fff; font-weight: 700; background: var(--fallback, #64748b); }
 .tile .app-icon.fallback { font-size: 22px; }
 .row .app-icon.fallback { font-size: 17px; }
+
+/* オフラインで開けないアプリ */
+[data-unavailable] { opacity: 0.38; filter: grayscale(0.6); }
+
+/* 短いお知らせ */
+.toast {
+  position: fixed; left: 50%; bottom: calc(env(safe-area-inset-bottom) + 20px); transform: translateX(-50%);
+  width: min(92vw, 440px); background: #1d1a4f; color: #fff; font-size: 13px; line-height: 1.55;
+  padding: 12px 16px; border-radius: 12px; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35); z-index: 10;
+}
 
 /* 読み込めないとき・見つからないとき */
 .message { text-align: center; color: var(--text-sub); font-size: 14px; line-height: 1.6; padding: 32px 12px; }

@@ -1,7 +1,8 @@
 // PPP のサービスワーカー
 // - PPP 自身のファイル（ページ・CSS・JS・apps.json）はネットワーク優先。通信できないときだけ保存分を使う。
 // - 各アプリのアイコン画像は、保存分をすぐ出しつつ裏で取り直す。
-const CACHE = 'ppp-v1';
+const CACHE = 'ppp-v2';
+const ICON_CACHE = 'ppp-icons'; // js/app.js と同じ名前。各アプリのアイコンを入れる
 const CORE = ['./', 'index.html', 'css/style.css', 'js/app.js', 'apps.json', 'version.json', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png'];
 
 self.addEventListener('install', (e) => {
@@ -11,7 +12,7 @@ self.addEventListener('install', (e) => {
 self.addEventListener('activate', (e) => {
   e.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k.startsWith('ppp-') && k !== CACHE).map((k) => caches.delete(k))))
+      .then((keys) => Promise.all(keys.filter((k) => k.startsWith('ppp-') && k !== CACHE && k !== ICON_CACHE).map((k) => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
@@ -46,7 +47,7 @@ self.addEventListener('fetch', (e) => {
   if (req.destination === 'image') {
     // ほかのアプリのアイコン
     e.respondWith(
-      caches.open(CACHE).then(async (c) => {
+      caches.open(ICON_CACHE).then(async (c) => {
         const cached = await c.match(req);
         const network = fetch(req)
           .then((res) => { if (res.ok) c.put(req, res.clone()); return res; })
