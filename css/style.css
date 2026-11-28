@@ -1,0 +1,125 @@
+:root {
+  --bg-from: #5b6cff;
+  --bg-to: #a855f7;
+  --accent: #5b3fd6;
+  --glass: rgba(255, 255, 255, 0.2);
+  --glass-strong: rgba(255, 255, 255, 0.3);
+  --text: #fff;
+  --text-sub: rgba(255, 255, 255, 0.82);
+  --card: #fff;
+  --card-text: #1f2030;
+  --card-sub: #6b6f80;
+  --card-line: #ececf2;
+  --card-head: #f5f5f8;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+[hidden] { display: none !important; }
+
+html { background: var(--bg-to); }
+
+body {
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: linear-gradient(160deg, var(--bg-from), var(--bg-to)) fixed;
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif;
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button { font: inherit; color: inherit; background: none; border: none; cursor: pointer; touch-action: manipulation; }
+
+.icon { width: 1.2em; height: 1.2em; display: block; flex: none; }
+
+.page {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: calc(env(safe-area-inset-top) + 24px) calc(env(safe-area-inset-right) + 16px) calc(env(safe-area-inset-bottom) + 16px) calc(env(safe-area-inset-left) + 16px);
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 上の見出しと表示の切り替え */
+.top { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; padding: 0 2px 12px; }
+h1 { font-size: 22px; font-weight: 700; letter-spacing: 0.01em; }
+.count { color: var(--text-sub); font-size: 13px; margin-top: 2px; }
+
+.view-switch { display: flex; gap: 2px; padding: 3px; background: var(--glass); border-radius: 10px; flex: none; }
+.view-switch button { width: 36px; height: 32px; border-radius: 8px; display: grid; place-items: center; color: #fff; }
+.view-switch button[aria-pressed="true"] { background: #fff; color: var(--accent); }
+
+/* 検索 */
+.search { display: flex; align-items: center; gap: 8px; background: var(--glass); border-radius: 12px; padding: 0 6px 0 12px; margin-bottom: 14px; }
+.search:focus-within { background: var(--glass-strong); }
+.search > [data-icon] { color: var(--text-sub); }
+.search input {
+  flex: 1; min-width: 0; height: 44px; border: none; outline: none; background: none;
+  color: #fff; font: inherit; font-size: 16px; /* 16px 未満だと iPhone で拡大される */
+}
+.search input::placeholder { color: var(--text-sub); }
+.search input::-webkit-search-cancel-button { display: none; }
+.search-clear { width: 36px; height: 36px; display: grid; place-items: center; border-radius: 8px; color: #fff; }
+
+/* 見出し */
+.section-title { font-size: 13px; font-weight: 700; color: var(--text-sub); padding: 6px 4px 10px; }
+
+/* アイコン表示 */
+.grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px 6px; margin-bottom: 18px; }
+.tile { display: flex; flex-direction: column; align-items: center; gap: 6px; text-decoration: none; color: inherit; min-width: 0; }
+.tile .app-icon { width: 60px; height: 60px; border-radius: 15px; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); }
+.tile .name { font-size: 11.5px; width: 100%; text-align: center; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; padding: 0 2px; }
+.tile:active .app-icon { transform: scale(0.94); }
+
+/* リスト表示 */
+.list { background: var(--card); color: var(--card-text); border-radius: 16px; overflow: hidden; margin-bottom: 18px; box-shadow: 0 6px 20px rgba(40, 20, 120, 0.18); }
+.list .section-title { color: var(--card-sub); background: var(--card-head); padding: 9px 16px 7px; }
+.row { display: flex; align-items: center; gap: 12px; padding: 10px 12px 10px 16px; text-decoration: none; color: inherit; border-top: 1px solid var(--card-line); }
+.list .section-title + .row { border-top: none; }
+.row .app-icon { width: 44px; height: 44px; border-radius: 11px; }
+.row .text { flex: 1; min-width: 0; }
+.row .name { font-size: 15px; font-weight: 700; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.row .desc { font-size: 12px; color: var(--card-sub); line-height: 1.45; margin-top: 2px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.row .desc.none { font-style: normal; color: #a4a7b4; }
+.row .arrow { color: #b8bac6; }
+.row:active { background: #f3f1fd; }
+
+/* アプリのアイコン（画像と、無いときの仮のアイコン） */
+.app-icon { flex: none; object-fit: cover; background: #fff; display: block; }
+.app-icon.fallback { display: grid; place-items: center; color: #fff; font-weight: 700; background: var(--fallback, #64748b); }
+.tile .app-icon.fallback { font-size: 22px; }
+.row .app-icon.fallback { font-size: 17px; }
+
+/* 読み込めないとき・見つからないとき */
+.message { text-align: center; color: var(--text-sub); font-size: 14px; line-height: 1.6; padding: 32px 12px; }
+
+/* 版 */
+.foot { margin-top: auto; padding-top: 12px; display: flex; justify-content: center; }
+.version { font-size: 12px; color: var(--text-sub); padding: 6px 10px; border-radius: 8px; }
+.version:hover { background: var(--glass); }
+
+/* 変更の記録 */
+.history { margin: auto; width: min(92vw, 440px); max-height: 80dvh; border: none; border-radius: 16px; padding: 0; color: var(--card-text); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3); }
+.history::backdrop { background: rgba(20, 10, 60, 0.45); }
+.history-head { display: flex; align-items: center; justify-content: space-between; padding: 14px 10px 10px 18px; border-bottom: 1px solid var(--card-line); }
+.history-head h2 { font-size: 16px; }
+.history-close { width: 36px; height: 36px; display: grid; place-items: center; border-radius: 8px; color: var(--card-sub); }
+.history-body { padding: 8px 18px 18px; overflow-y: auto; max-height: calc(80dvh - 60px); }
+.history-body h3 { font-size: 14px; margin-top: 12px; }
+.history-body h3 span { font-weight: 400; color: var(--card-sub); font-size: 12px; margin-left: 6px; }
+.history-body ul { padding-left: 1.2em; margin-top: 4px; font-size: 13px; line-height: 1.6; }
+
+@media (max-width: 359px) {
+  .tile .app-icon { width: 52px; height: 52px; border-radius: 13px; }
+  .tile .name { font-size: 10.5px; }
+}
+
+@media (min-width: 600px) {
+  .page { padding-top: calc(env(safe-area-inset-top) + 40px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tile:active .app-icon { transform: none; }
+}

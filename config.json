@@ -1,0 +1,19 @@
+{
+  "owner": "Arata-A3",
+  "hidden": ["PocketPagesPortal"],
+  "apps": {
+    "AddAll": { "category": "game" },
+    "DbdEvolution": { "category": "game" },
+    "DiceAcademy": { "category": "game" },
+    "FusionIncremental": { "category": "game", "name": "FUSION CORE" },
+    "LifeMaker": { "category": "game" },
+    "MiniGameBox": { "category": "game", "name": "ミニゲームボックス" },
+    "UmaGame": { "category": "game" },
+    "LargeTextApp": { "category": "tool" },
+    "LuckyRoulette": { "category": "tool" },
+    "MenuPlanner": { "category": "tool" },
+    "RandomNameMaker": { "category": "tool" },
+    "SimpleCounter": { "category": "tool" },
+    "TimelyBus": { "category": "tool", "name": "TimelyBus" }
+  }
+}
