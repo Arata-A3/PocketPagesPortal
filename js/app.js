@@ -1,0 +1,198 @@
+'use strict';
+
+const APP_VERSION = '1.0';
+const VIEW_KEY = 'ppp.view';
+
+const SECTIONS = [
+  { key: 'game', label: 'ゲーム' },
+  { key: 'tool', label: 'ツール' },
+  { key: 'other', label: 'その他' },
+];
+
+const ICON_PATHS = {
+  grid: '<rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/>',
+  list: '<path d="M4 6h16M4 12h16M4 18h16"/>',
+  search: '<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>',
+  close: '<path d="M6 6l12 12M18 6L6 18"/>',
+  chevron: '<path d="M9 6l6 6-6 6"/>',
+};
+
+// 仮のアイコンの色（名前から決める）
+const FALLBACK_COLORS = ['#ef4444', '#f59e0b', '#10b981', '#8b5cf6', '#3b82f6', '#ec4899', '#0ea5e9', '#f97316', '#14b8a6', '#64748b', '#e11d48', '#6366f1', '#22c55e'];
+
+function icon(name) {
+  return `<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ICON_PATHS[name] || ''}</svg>`;
+}
+
+function fillIcons(root = document) {
+  root.querySelectorAll('[data-icon]').forEach((el) => {
+    if (!el.firstChild) el.innerHTML = icon(el.dataset.icon);
+  });
+}
+
+function esc(s) {
+  return String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+
+// 検索用: 全角半角・大文字小文字・ひらがなカタカナの違いをなくす
+function normalize(s) {
+  return String(s || '')
+    .normalize('NFKC')
+    .toLowerCase()
+    .replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60))
+    .replace(/\s+/g, '');
+}
+
+function fallbackColor(name) {
+  let h = 0;
+  for (const c of name) h = (h * 31 + c.codePointAt(0)) >>> 0;
+  return FALLBACK_COLORS[h % FALLBACK_COLORS.length];
+}
+
+function fallbackIcon(app) {
+  const letter = [...app.name.trim()][0] || '?';
+  return `<span class="app-icon fallback" style="--fallback:${fallbackColor(app.repo)}" aria-hidden="true">${esc(letter.toUpperCase())}</span>`;
+}
+
+function appIcon(app) {
+  if (!app.icon) return fallbackIcon(app);
+  return `<img class="app-icon" src="${esc(app.icon)}" alt="" decoding="async" data-repo="${esc(app.repo)}">`;
+}
+
+const state = {
+  apps: [],
+  view: 'grid',
+  query: '',
+};
+
+const $ = (id) => document.getElementById(id);
+
+function loadView() {
+  try {
+    const v = localStorage.getItem(VIEW_KEY);
+    if (v === 'grid' || v === 'list') return v;
+  } catch (_) { /* 保存できない環境 */ }
+  return 'grid';
+}
+
+function setView(view) {
+  state.view = view;
+  try { localStorage.setItem(VIEW_KEY, view); } catch (_) { /* 保存できない環境 */ }
+  document.querySelectorAll('.view-switch button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.view === view)));
+  render();
+}
+
+function matches(app, q) {
+  if (!q) return true;
+  return [app.name, app.repo, app.description].some((s) => normalize(s).includes(q));
+}
+
+function tileHtml(app) {
+  return `<a class="tile" href="${esc(app.url)}">${appIcon(app)}<span class="name">${esc(app.name)}</span></a>`;
+}
+
+function rowHtml(app) {
+  const desc = app.description
+    ? `<span class="desc">${esc(app.description)}</span>`
+    : '<span class="desc none">説明文なし</span>';
+  return `<a class="row" href="${esc(app.url)}">${appIcon(app)}<span class="text"><span class="name">${esc(app.name)}</span>${desc}</span><span class="arrow">${icon('chevron')}</span></a>`;
+}
+
+function render() {
+  const q = normalize(state.query);
+  const shown = state.apps.filter((a) => matches(a, q));
+  const box = $('apps');
+  const msg = $('message');
+  box.className = `apps view-${state.view}`;
+
+  let html = '';
+  for (const sec of SECTIONS) {
+    const apps = shown.filter((a) => (SECTIONS.some((s) => s.key === a.category) ? a.category : 'other') === sec.key);
+    if (!apps.length) continue;
+    if (state.view === 'grid') {
+      html += `<section><h2 class="section-title">${sec.label}</h2><div class="grid">${apps.map(tileHtml).join('')}</div></section>`;
+    } else {
+      html += `<section class="list"><h2 class="section-title">${sec.label}</h2>${apps.map(rowHtml).join('')}</section>`;
+    }
+  }
+  box.innerHTML = html;
+
+  if (state.apps.length && !shown.length) {
+    msg.textContent = `「${state.query.trim()}」に合うアプリは見つかりませんでした。`;
+    msg.hidden = false;
+  } else if (state.apps.length) {
+    msg.hidden = true;
+  }
+  $('search-clear').hidden = !state.query;
+}
+
+// アイコンの画像が開けなかったら仮のアイコンにする
+document.addEventListener('error', (e) => {
+  const img = e.target;
+  if (!(img instanceof HTMLImageElement) || !img.classList.contains('app-icon')) return;
+  const app = state.apps.find((a) => a.repo === img.dataset.repo);
+  if (!app) return;
+  app.icon = '';
+  img.outerHTML = fallbackIcon(app);
+}, true);
+
+async function loadApps() {
+  try {
+    const res = await fetch('apps.json', { cache: 'no-cache' });
+    if (!res.ok) throw new Error(String(res.status));
+    const data = await res.json();
+    const collator = new Intl.Collator('ja');
+    state.apps = (data.apps || []).slice().sort((a, b) => collator.compare(a.name, b.name));
+    $('count').textContent = `${state.apps.length} 個のアプリ`;
+    render();
+  } catch (err) {
+    $('count').textContent = '';
+    const msg = $('message');
+    msg.textContent = 'アプリの一覧を読み込めませんでした。通信できる所で開き直してください。';
+    msg.hidden = false;
+  }
+}
+
+async function openHistory() {
+  const dlg = $('history');
+  const body = $('history-body');
+  body.textContent = '読み込み中…';
+  dlg.showModal();
+  try {
+    const res = await fetch(`version.json?v=${APP_VERSION}`, { cache: 'no-cache' });
+    const data = await res.json();
+    body.innerHTML = data.history.map((h) =>
+      `<h3>v${esc(h.version)}<span>${esc(h.date)}</span></h3><ul>${h.changes.map((c) => `<li>${esc(c)}</li>`).join('')}</ul>`
+    ).join('');
+  } catch (_) {
+    body.textContent = '変更の記録を読み込めませんでした。';
+  }
+}
+
+function init() {
+  fillIcons();
+  $('app-version').textContent = `v${APP_VERSION}`;
+  state.view = loadView();
+  document.querySelectorAll('.view-switch button').forEach((b) => {
+    b.setAttribute('aria-pressed', String(b.dataset.view === state.view));
+    b.addEventListener('click', () => setView(b.dataset.view));
+  });
+
+  const input = $('search');
+  input.addEventListener('input', () => { state.query = input.value; render(); });
+  input.addEventListener('keydown', (e) => { if (e.key === 'Enter') input.blur(); });
+  $('search-clear').addEventListener('click', () => { input.value = ''; state.query = ''; render(); input.focus(); });
+
+  $('app-version').addEventListener('click', openHistory);
+  const dlg = $('history');
+  dlg.querySelector('.history-close').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+
+  loadApps();
+
+  if ('serviceWorker' in navigator && location.protocol !== 'file:') {
+    navigator.serviceWorker.register('sw.js').catch(() => {});
+  }
+}
+
+init();

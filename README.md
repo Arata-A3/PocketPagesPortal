@@ -1,5 +1,7 @@
 # PocketPagesPortal（PPP）
 
+開く: https://arata-a3.github.io/PocketPagesPortal/ （画面の下に今の版 v1.0 を出している。押すと変更の記録）
+
 GitHub Pages で公開しているアプリ・ゲーム・ツールの入口になるポータル（PWA）。スマホのホーム画面に追加して、ここから各アプリを開けるようにする。
 
 ## 決まっていること
@@ -26,7 +28,26 @@ GitHub Pages で公開しているアプリ・ゲーム・ツールの入口に�
 
 ## 一覧の更新
 
-（スクリプトを作ったら、ここに動かし方を書く。pagespublish スキルはこの節を見る。）
+pagespublish スキルはこの節を見る。
+
+1. 新しいアプリなら、`config.json` の `apps` に分類を書き足す（`"<リポジトリ名>": { "category": "game" }`。ツールは `"tool"`）。
+2. `python tools/update_apps.py` を実行する。`apps.json` が作り直される。
+3. `config.json` と `apps.json` をコミットしてプッシュする。1〜2 分で公開ページに反映される。
+
+- 自動の更新: GitHub Actions（`.github/workflows/update-apps.yml`）が毎日 3:00（日本時間）に同じスクリプトを動かし、変わっていればコミットする。`config.json` か `tools/update_apps.py` をプッシュしたときと、Actions の画面の「Run workflow」でも動く。Actions がコミットするので、ローカルで作業する前に `git pull` する。
+- `config.json` で上書きできるもの（アプリごと）: `category`（`game` / `tool`。無ければ「その他」に出る）、`name`、`description`、`icon`（画像の URL）、`hidden`（`true` で出さない）。出さないリポジトリは `hidden` の配列にも書ける。
+- 公開ページが一時的に読めなかったアプリは、前の `apps.json` の内容を使う。
+
+## ファイル
+
+| ファイル | 内容 |
+|---|---|
+| `index.html`・`css/style.css`・`js/app.js` | 画面。`apps.json` を読んで並べる |
+| `apps.json` | 集めた一覧（スクリプトが作る。手で直さない） |
+| `config.json` | 分類・名前などの手での上書き |
+| `tools/update_apps.py` | 一覧を集めるスクリプト（Python の標準ライブラリだけ） |
+| `version.json` | 版と変更の記録（`js/app.js` の `APP_VERSION`、`index.html` の `?v=` とそろえる） |
+| `sw.js`・`manifest.webmanifest`・`icons/` | ホーム画面に追加（PWA）とオフライン用。アイコンは仮のデザイン（`icons/icon.svg` から書き出し） |
 
 ## 公開されているアプリ（13 個）
 

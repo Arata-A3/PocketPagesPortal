@@ -1,0 +1,148 @@
+{
+  "owner": "Arata-A3",
+  "apps": [
+    {
+      "repo": "AddAll",
+      "name": "AddAll",
+      "description": "小石を拾ってマナにほどき、町の人と過ごしながら、少しずつ完璧に近づいていく錬金術の放置ゲーム。",
+      "icon": "https://arata-a3.github.io/AddAll/apple-touch-icon.png",
+      "category": "game",
+      "url": "https://arata-a3.github.io/AddAll/",
+      "title": "AddAll",
+      "pageDescription": "小石を拾ってマナにほどき、町の人と過ごしながら、少しずつ完璧に近づいていく錬金術の放置ゲーム。",
+      "pageIcon": "https://arata-a3.github.io/AddAll/apple-touch-icon.png"
+    },
+    {
+      "repo": "DbdEvolution",
+      "name": "DbD Evolution",
+      "description": "修理ゲージを溜めて発電機を完成させ、強化と昇華・超越を繰り返して数値を伸ばしていくインフレ系クリック・放置ゲーム。",
+      "icon": "https://arata-a3.github.io/DbdEvolution/apple-touch-icon.png",
+      "category": "game",
+      "url": "https://arata-a3.github.io/DbdEvolution/",
+      "title": "DbD Evolution",
+      "pageDescription": "修理ゲージを溜めて発電機を完成させ、強化と昇華・超越を繰り返して数値を伸ばしていくインフレ系クリック・放置ゲーム。",
+      "pageIcon": "https://arata-a3.github.io/DbdEvolution/apple-touch-icon.png"
+    },
+    {
+      "repo": "DiceAcademy",
+      "name": "ダイスアカデミー",
+      "description": "勇者養成学校の教官になって、サイコロ札で暦を進めながら見習い勇者を育てる双六育成シミュレーション。",
+      "icon": "https://arata-a3.github.io/DiceAcademy/apple-touch-icon.png",
+      "category": "game",
+      "url": "https://arata-a3.github.io/DiceAcademy/",
+      "title": "ダイスアカデミー",
+      "pageDescription": "勇者養成学校の教官になって、サイコロ札で暦を進めながら見習い勇者を育てる双六育成シミュレーション。",
+      "pageIcon": "https://arata-a3.github.io/DiceAcademy/apple-touch-icon.png"
+    },
+    {
+      "repo": "FusionIncremental",
+      "name": "FUSION CORE",
+      "description": "魔導コアを製造して合成を繰り返し、エネルギーを極限まで高めていくインクリメンタルゲーム。",
+      "icon": "",
+      "category": "game",
+      "url": "https://arata-a3.github.io/FusionIncremental/",
+      "title": "FUSION CORE - 理論的インクリメンタルゲーム",
+      "pageDescription": "魔導コアを製造して合成を繰り返し、エネルギーを極限まで高めていくインクリメンタルゲーム。",
+      "pageIcon": ""
+    },
+    {
+      "repo": "LargeTextApp",
+      "name": "大文字表示アプリ",
+      "description": "入力した文字を画面いっぱいに大きく表示して、相手に見せるためのアプリ",
+      "icon": "https://arata-a3.github.io/LargeTextApp/icon-192.png?v=2",
+      "category": "tool",
+      "url": "https://arata-a3.github.io/LargeTextApp/",
+      "title": "大文字表示アプリ",
+      "pageDescription": "入力した文字を画面いっぱいに大きく表示して、相手に見せるためのアプリ",
+      "pageIcon": "https://arata-a3.github.io/LargeTextApp/icon-192.png?v=2"
+    },
+    {
+      "repo": "LifeMaker",
+      "name": "LifeMaker",
+      "description": "スマホで遊ぶ模様替えゲーム。家具を置いて部屋を作り、住人との暮らしを楽しもう。",
+      "icon": "https://arata-a3.github.io/LifeMaker/apple-touch-icon.png",
+      "category": "game",
+      "url": "https://arata-a3.github.io/LifeMaker/",
+      "title": "LifeMaker",
+      "pageDescription": "スマホで遊ぶ模様替えゲーム。家具を置いて部屋を作り、住人との暮らしを楽しもう。",
+      "pageIcon": "https://arata-a3.github.io/LifeMaker/apple-touch-icon.png"
+    },
+    {
+      "repo": "LuckyRoulette",
+      "name": "LuckyRoulette",
+      "description": "自分で設定した項目の中からルーレットで1つを選ぶアプリ",
+      "icon": "https://arata-a3.github.io/LuckyRoulette/apple-touch-icon.png",
+      "category": "tool",
+      "url": "https://arata-a3.github.io/LuckyRoulette/",
+      "title": "LuckyRoulette",
+      "pageDescription": "自分で設定した項目の中からルーレットで1つを選ぶアプリ",
+      "pageIcon": "https://arata-a3.github.io/LuckyRoulette/apple-touch-icon.png"
+    },
+    {
+      "repo": "MenuPlanner",
+      "name": "今日の献立メーカー",
+      "description": "冷蔵庫の材料、ルーレット、気分の質問、最近の食事と栄養バランスから、今日の献立を決めるアプリ。",
+      "icon": "https://arata-a3.github.io/MenuPlanner/icon.png",
+      "category": "tool",
+      "url": "https://arata-a3.github.io/MenuPlanner/",
+      "title": "今日の献立メーカー",
+      "pageDescription": "冷蔵庫の材料、ルーレット、気分の質問、最近の食事と栄養バランスから、今日の献立を決めるアプリ。",
+      "pageIcon": "https://arata-a3.github.io/MenuPlanner/icon.png"
+    },
+    {
+      "repo": "MiniGameBox",
+      "name": "ミニゲームボックス",
+      "description": "スマホのブラウザで遊べる、小さなゲームセンター。メダル落とし・宝さがし・ハイ＆ロー・クレーン。遊ぶほど台が改装され、店がにぎやかになっていく。",
+      "icon": "https://arata-a3.github.io/MiniGameBox/apple-touch-icon.png",
+      "category": "game",
+      "url": "https://arata-a3.github.io/MiniGameBox/",
+      "title": "ミニゲームボックス（MiniGameBox）",
+      "pageDescription": "スマホのブラウザで遊べる、小さなゲームセンター。メダル落とし・宝さがし・ハイ＆ロー・クレーン。遊ぶほど台が改装され、店がにぎやかになっていく。",
+      "pageIcon": "https://arata-a3.github.io/MiniGameBox/apple-touch-icon.png"
+    },
+    {
+      "repo": "RandomNameMaker",
+      "name": "RandomNameMaker",
+      "description": "名前・文字列・言葉・4コマのネタをランダムに作るツール",
+      "icon": "https://arata-a3.github.io/RandomNameMaker/icons/apple-touch-icon.png",
+      "category": "tool",
+      "url": "https://arata-a3.github.io/RandomNameMaker/",
+      "title": "RandomNameMaker",
+      "pageDescription": "名前・文字列・言葉・4コマのネタをランダムに作るツール",
+      "pageIcon": "https://arata-a3.github.io/RandomNameMaker/icons/apple-touch-icon.png"
+    },
+    {
+      "repo": "SimpleCounter",
+      "name": "Simple Counter",
+      "description": "ボタンで数を 1 ずつ増やしたり減らしたりできる、シンプルなカウンター。",
+      "icon": "",
+      "category": "tool",
+      "url": "https://arata-a3.github.io/SimpleCounter/",
+      "title": "Simple Counter",
+      "pageDescription": "ボタンで数を 1 ずつ増やしたり減らしたりできる、シンプルなカウンター。",
+      "pageIcon": ""
+    },
+    {
+      "repo": "TimelyBus",
+      "name": "TimelyBus",
+      "description": "徳島バスの時刻表（PDF）をスマホで見やすく表示し、次のバスまでの残り時間をカウントダウンするアプリ。",
+      "icon": "https://arata-a3.github.io/TimelyBus/icon.png",
+      "category": "tool",
+      "url": "https://arata-a3.github.io/TimelyBus/",
+      "title": "TimelyBus - 徳島バス時刻データ",
+      "pageDescription": "徳島バスの時刻表（PDF）をスマホで見やすく表示し、次のバスまでの残り時間をカウントダウンするアプリ。",
+      "pageIcon": "https://arata-a3.github.io/TimelyBus/icon.png"
+    },
+    {
+      "repo": "UmaGame",
+      "name": "UmaGame",
+      "description": "出馬表と過去のレース結果を見て馬券を買い、レースの結果で所持金を増やしていく競馬ゲーム。",
+      "icon": "https://arata-a3.github.io/UmaGame/assets/icon.jpeg",
+      "category": "game",
+      "url": "https://arata-a3.github.io/UmaGame/",
+      "title": "UmaGame",
+      "pageDescription": "出馬表と過去のレース結果を見て馬券を買い、レースの結果で所持金を増やしていく競馬ゲーム。",
+      "pageIcon": "https://arata-a3.github.io/UmaGame/assets/icon.jpeg"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "PocketPagesPortal",
+  "short_name": "PPP",
+  "description": "公開しているゲームとツールをまとめて開ける入口のアプリ。",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#5b6cff",
+  "theme_color": "#5b6cff",
+  "lang": "ja",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

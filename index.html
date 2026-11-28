@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>PocketPagesPortal</title>
+  <meta name="description" content="公開しているゲームとツールをまとめて開ける入口のアプリ。">
+  <meta name="theme-color" content="#5b6cff">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="PPP">
+  <meta property="og:title" content="PocketPagesPortal">
+  <meta property="og:description" content="公開しているゲームとツールをまとめて開ける入口のアプリ。">
+  <meta property="og:url" content="https://arata-a3.github.io/PocketPagesPortal/">
+  <meta property="og:image" content="https://arata-a3.github.io/PocketPagesPortal/icons/og-image.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="css/style.css?v=1.0">
+</head>
+<body>
+  <div class="page">
+    <header class="top">
+      <div>
+        <h1>PocketPagesPortal</h1>
+        <p class="count" id="count">読み込み中…</p>
+      </div>
+      <div class="view-switch" role="group" aria-label="表示の切り替え">
+        <button type="button" data-view="grid" aria-label="アイコン表示" aria-pressed="true"><span data-icon="grid"></span></button>
+        <button type="button" data-view="list" aria-label="リスト表示" aria-pressed="false"><span data-icon="list"></span></button>
+      </div>
+    </header>
+
+    <label class="search">
+      <span data-icon="search"></span>
+      <input id="search" type="search" placeholder="アプリを探す" autocomplete="off" enterkeyhint="search">
+      <button type="button" id="search-clear" class="search-clear" aria-label="検索をやめる" hidden><span data-icon="close"></span></button>
+    </label>
+
+    <main id="apps" class="apps view-grid" aria-live="polite"></main>
+    <p id="message" class="message" hidden></p>
+
+    <footer class="foot">
+      <button type="button" id="app-version" class="version" aria-label="変更の記録を見る"></button>
+    </footer>
+  </div>
+
+  <dialog id="history" class="history">
+    <div class="history-head">
+      <h2>変更の記録</h2>
+      <button type="button" class="history-close" aria-label="閉じる"><span data-icon="close"></span></button>
+    </div>
+    <div id="history-body" class="history-body"></div>
+  </dialog>
+
+  <script src="js/app.js?v=1.0"></script>
+</body>
+</html>
