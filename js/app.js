@@ -1,7 +1,9 @@
 'use strict';
 
-const APP_VERSION = '1.1';
+const APP_VERSION = '1.2';
 const VIEW_KEY = 'ppp.view';
+const SORT_KEY = 'ppp.sort';
+const SORTS = ['added', 'updated', 'name'];
 
 const SECTIONS = [
   { key: 'tool', label: 'ツール' },
@@ -62,6 +64,7 @@ function appIcon(app) {
 const state = {
   apps: [],
   view: 'grid',
+  sort: 'added',
   query: '',
 };
 
@@ -73,6 +76,34 @@ function loadView() {
     if (v === 'grid' || v === 'list') return v;
   } catch (_) { /* 保存できない環境 */ }
   return 'grid';
+}
+
+function loadSort() {
+  try {
+    const v = localStorage.getItem(SORT_KEY);
+    if (SORTS.includes(v)) return v;
+  } catch (_) { /* 保存できない環境 */ }
+  return 'added';
+}
+
+function setSort(sort) {
+  state.sort = sort;
+  try { localStorage.setItem(SORT_KEY, sort); } catch (_) { /* 保存できない環境 */ }
+  document.querySelectorAll('.sort-switch button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.sort === sort)));
+  render();
+}
+
+const collator = new Intl.Collator('ja', { numeric: true, sensitivity: 'base' });
+
+// 登場順: 作った日が古いものが先 / 更新順: 最後に更新したものが先 / A-Z: 表示名（英語→日本語）
+function sortApps(apps) {
+  const byName = (a, b) => collator.compare(a.name, b.name);
+  const cmp = {
+    added: (a, b) => (a.created || '').localeCompare(b.created || '') || byName(a, b),
+    updated: (a, b) => (b.updated || '').localeCompare(a.updated || '') || byName(a, b),
+    name: byName,
+  }[state.sort] || byName;
+  return apps.slice().sort(cmp);
 }
 
 function setView(view) {
@@ -100,7 +131,7 @@ function rowHtml(app) {
 
 function render() {
   const q = normalize(state.query);
-  const shown = state.apps.filter((a) => matches(a, q));
+  const shown = sortApps(state.apps.filter((a) => matches(a, q)));
   const box = $('apps');
   const msg = $('message');
   box.className = `apps view-${state.view}`;
@@ -141,8 +172,7 @@ async function loadApps() {
     const res = await fetch('apps.json', { cache: 'no-cache' });
     if (!res.ok) throw new Error(String(res.status));
     const data = await res.json();
-    const collator = new Intl.Collator('ja');
-    state.apps = (data.apps || []).slice().sort((a, b) => collator.compare(a.name, b.name));
+    state.apps = data.apps || [];
     $('count').textContent = `${state.apps.length} 個のアプリ`;
     render();
   } catch (err) {
@@ -176,6 +206,12 @@ function init() {
   document.querySelectorAll('.view-switch button').forEach((b) => {
     b.setAttribute('aria-pressed', String(b.dataset.view === state.view));
     b.addEventListener('click', () => setView(b.dataset.view));
+  });
+
+  state.sort = loadSort();
+  document.querySelectorAll('.sort-switch button').forEach((b) => {
+    b.setAttribute('aria-pressed', String(b.dataset.sort === state.sort));
+    b.addEventListener('click', () => setSort(b.dataset.sort));
   });
 
   const input = $('search');

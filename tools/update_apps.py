@@ -173,6 +173,9 @@ def main() -> int:
             "icon": o.get("icon") or icon,
             "category": o.get("category") or "other",
             "url": url,
+            # 並べ替え用: リポジトリを作った日時（登場順）と、最後にプッシュした日時（更新順）
+            "created": repo.get("created_at", ""),
+            "updated": repo.get("pushed_at", ""),
             # 公開ページから取った元の値（読めなかったときの予備）
             "title": title,
             "pageDescription": description,

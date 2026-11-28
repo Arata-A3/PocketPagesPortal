@@ -52,7 +52,7 @@ h1 { font-size: 22px; font-weight: 700; letter-spacing: 0.01em; }
 .view-switch button[aria-pressed="true"] { background: #fff; color: var(--accent); }
 
 /* 検索 */
-.search { display: flex; align-items: center; gap: 8px; background: var(--glass); border-radius: 12px; padding: 0 6px 0 12px; margin-bottom: 14px; }
+.search { display: flex; align-items: center; gap: 8px; background: var(--glass); border-radius: 12px; padding: 0 6px 0 12px; margin-bottom: 10px; }
 .search:focus-within { background: var(--glass-strong); }
 .search > [data-icon] { color: var(--text-sub); }
 .search input {
@@ -62,6 +62,11 @@ h1 { font-size: 22px; font-weight: 700; letter-spacing: 0.01em; }
 .search input::placeholder { color: var(--text-sub); }
 .search input::-webkit-search-cancel-button { display: none; }
 .search-clear { width: 36px; height: 36px; display: grid; place-items: center; border-radius: 8px; color: #fff; }
+
+/* 並べ替え */
+.sort-switch { display: flex; gap: 6px; margin-bottom: 14px; }
+.sort-switch button { height: 32px; padding: 0 14px; border-radius: 16px; background: var(--glass); color: #fff; font-size: 13px; }
+.sort-switch button[aria-pressed="true"] { background: #fff; color: var(--accent); font-weight: 700; }
 
 /* 見出し */
 .section-title { font-size: 13px; font-weight: 700; color: var(--text-sub); padding: 6px 4px 10px; }
@@ -87,7 +92,7 @@ h1 { font-size: 22px; font-weight: 700; letter-spacing: 0.01em; }
 .row:active { background: #f3f1fd; }
 
 /* アプリのアイコン（画像と、無いときの仮のアイコン） */
-.app-icon { flex: none; object-fit: cover; background: #fff; display: block; }
+.app-icon { flex: none; object-fit: cover; display: block; }
 .app-icon.fallback { display: grid; place-items: center; color: #fff; font-weight: 700; background: var(--fallback, #64748b); }
 .tile .app-icon.fallback { font-size: 22px; }
 .row .app-icon.fallback { font-size: 17px; }
