@@ -38,12 +38,12 @@
       "repo": "FusionIncremental",
       "name": "FUSION CORE",
       "description": "魔導コアを製造して合成を繰り返し、エネルギーを極限まで高めていくインクリメンタルゲーム。",
-      "icon": "",
+      "icon": "https://arata-a3.github.io/FusionIncremental/apple-touch-icon.png",
       "category": "game",
       "url": "https://arata-a3.github.io/FusionIncremental/",
-      "title": "FUSION CORE - 理論的インクリメンタルゲーム",
+      "title": "FUSION CORE",
       "pageDescription": "魔導コアを製造して合成を繰り返し、エネルギーを極限まで高めていくインクリメンタルゲーム。",
-      "pageIcon": ""
+      "pageIcon": "https://arata-a3.github.io/FusionIncremental/apple-touch-icon.png"
     },
     {
       "repo": "LargeTextApp",
@@ -96,7 +96,7 @@
       "icon": "https://arata-a3.github.io/MiniGameBox/apple-touch-icon.png",
       "category": "game",
       "url": "https://arata-a3.github.io/MiniGameBox/",
-      "title": "ミニゲームボックス（MiniGameBox）",
+      "title": "ミニゲームボックス",
       "pageDescription": "スマホのブラウザで遊べる、小さなゲームセンター。メダル落とし・宝さがし・ハイ＆ロー・クレーン。遊ぶほど台が改装され、店がにぎやかになっていく。",
       "pageIcon": "https://arata-a3.github.io/MiniGameBox/apple-touch-icon.png"
     },
@@ -115,12 +115,12 @@
       "repo": "SimpleCounter",
       "name": "Simple Counter",
       "description": "ボタンで数を 1 ずつ増やしたり減らしたりできる、シンプルなカウンター。",
-      "icon": "",
+      "icon": "https://arata-a3.github.io/SimpleCounter/apple-touch-icon.png",
       "category": "tool",
       "url": "https://arata-a3.github.io/SimpleCounter/",
       "title": "Simple Counter",
       "pageDescription": "ボタンで数を 1 ずつ増やしたり減らしたりできる、シンプルなカウンター。",
-      "pageIcon": ""
+      "pageIcon": "https://arata-a3.github.io/SimpleCounter/apple-touch-icon.png"
     },
     {
       "repo": "TimelyBus",
@@ -129,7 +129,7 @@
       "icon": "https://arata-a3.github.io/TimelyBus/icon.png",
       "category": "tool",
       "url": "https://arata-a3.github.io/TimelyBus/",
-      "title": "TimelyBus - 徳島バス時刻データ",
+      "title": "TimelyBus",
       "pageDescription": "徳島バスの時刻表（PDF）をスマホで見やすく表示し、次のバスまでの残り時間をカウントダウンするアプリ。",
       "pageIcon": "https://arata-a3.github.io/TimelyBus/icon.png"
     },
