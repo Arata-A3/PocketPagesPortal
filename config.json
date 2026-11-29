@@ -1,22 +1,59 @@
 {
   "owner": "Arata-A3",
-  "hidden": ["PocketPagesPortal"],
+  "hidden": [
+    "PocketPagesPortal"
+  ],
   "apps": {
-    "AddAll": { "category": "game" },
-    "AquaNetwork": { "category": "game" },
-    "DbdEvolution": { "category": "game" },
-    "DiceAcademy": { "category": "game" },
-    "FusionIncremental": { "category": "game" },
-    "LifeMaker": { "category": "game" },
-    "MiniGameBox": { "category": "game" },
-    "Nagareboshi": { "category": "game" },
-    "UmaGame": { "category": "game" },
-    "LargeTextApp": { "category": "tool" },
-    "LuckyRoulette": { "category": "tool" },
-    "MenuPlanner": { "category": "tool" },
-    "RandomNameMaker": { "category": "tool" },
-    "SimpleCounter": { "category": "tool" },
-    "ImageCompressor": { "category": "tool" },
-    "TimelyBus": { "category": "tool" }
+    "AddAll": {
+      "category": "game"
+    },
+    "AquaNetwork": {
+      "category": "game"
+    },
+    "DbdEvolution": {
+      "category": "game"
+    },
+    "DiceAcademy": {
+      "category": "game"
+    },
+    "FusionIncremental": {
+      "category": "game"
+    },
+    "LifeMaker": {
+      "category": "game"
+    },
+    "MiniGameBox": {
+      "category": "game"
+    },
+    "Nagareboshi": {
+      "category": "game"
+    },
+    "UmaGame": {
+      "category": "game"
+    },
+    "LargeTextApp": {
+      "category": "tool"
+    },
+    "LuckyRoulette": {
+      "category": "tool"
+    },
+    "MenuPlanner": {
+      "category": "tool"
+    },
+    "RandomNameMaker": {
+      "category": "tool"
+    },
+    "SimpleCounter": {
+      "category": "tool"
+    },
+    "ImageCompressor": {
+      "category": "tool"
+    },
+    "TimelyBus": {
+      "category": "tool"
+    },
+    "GranblueGuide": {
+      "category": "tool"
+    }
   }
 }
