@@ -1,6 +1,6 @@
 # PocketPagesPortal（PPP）
 
-開く: https://arata-a3.github.io/PocketPagesPortal/ （画面の下に今の版 v1.4 を出している。押すと変更の記録）
+開く: https://arata-a3.github.io/PocketPagesPortal/ （画面の下に今の版 v1.5 を出している。押すと変更の記録）
 
 GitHub Pages で公開しているアプリ・ゲーム・ツールの入口になるポータル（PWA）。スマホのホーム画面に追加して、ここから各アプリを開けるようにする。
 
@@ -49,7 +49,7 @@ pagespublish スキルはこの節を見る。
 | `config.json` | 分類・名前などの手での上書き |
 | `tools/update_apps.py` | 一覧を集めるスクリプト（Python の標準ライブラリだけ） |
 | `version.json` | 版と変更の記録（`js/app.js` の `APP_VERSION`、`index.html` の `?v=` とそろえる） |
-| `sw.js`・`manifest.webmanifest`・`icons/` | ホーム画面に追加（PWA）とオフライン用。アイコンは仮のデザイン（`icons/icon.svg` から書き出し） |
+| `sw.js`・`manifest.webmanifest`・`icons/` | ホーム画面に追加（PWA）とオフライン用。アイコンは仮のデザイン（`icons/icon.svg` から書き出し）。`icon-192.png`・`icon-512.png` は PC のスタートなどで使われるので角を丸くして外側を透明に、`apple-touch-icon.png`・`icon-maskable-512.png` は端末が角を丸めるので四角のまま |
 
 ## 公開されているアプリ（13 個）
 

@@ -1,7 +1,7 @@
 // PPP のサービスワーカー
 // - PPP 自身のファイル（ページ・CSS・JS・apps.json）はネットワーク優先。通信できないときだけ保存分を使う。
 // - 各アプリのアイコン画像は、保存分をすぐ出しつつ裏で取り直す。
-const CACHE = 'ppp-v2';
+const CACHE = 'ppp-v3';
 const ICON_CACHE = 'ppp-icons'; // js/app.js と同じ名前。各アプリのアイコンを入れる
 const CORE = ['./', 'index.html', 'css/style.css', 'js/app.js', 'apps.json', 'version.json', 'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png'];
 
