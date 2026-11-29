@@ -67,6 +67,19 @@
       "pageIcon": "https://arata-a3.github.io/FusionIncremental/apple-touch-icon.png"
     },
     {
+      "repo": "GranblueGuide",
+      "name": "グラブル次の一歩ガイド",
+      "description": "グラブルの初心者～中級者が、次に何をすればよいかを用語少なめで1歩ずつ確かめられる攻略ページ。",
+      "icon": "https://arata-a3.github.io/GranblueGuide/apple-touch-icon.png",
+      "category": "tool",
+      "url": "https://arata-a3.github.io/GranblueGuide/",
+      "created": "2026-11-29T10:27:29Z",
+      "updated": "2026-11-29T14:21:02Z",
+      "title": "グラブル次の一歩ガイド",
+      "pageDescription": "グラブルの初心者～中級者が、次に何をすればよいかを用語少なめで1歩ずつ確かめられる攻略ページ。",
+      "pageIcon": "https://arata-a3.github.io/GranblueGuide/apple-touch-icon.png"
+    },
+    {
       "repo": "ImageCompressor",
       "name": "ImageCompressor",
       "description": "画像を選ぶだけで、大きさや形式を変えてファイルサイズを小さくし、保存できるツール。",
