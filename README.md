@@ -1,6 +1,6 @@
 # PocketPagesPortal（PPP）
 
-開く: https://arata-a3.github.io/PocketPagesPortal/ （画面の下に今の版 v1.5 を出している。押すと変更の記録）
+開く: https://arata-a3.github.io/PocketPagesPortal/ （画面の下に今の版 v1.6 を出している。押すと変更の記録）
 
 GitHub Pages で公開しているアプリ・ゲーム・ツールの入口になるポータル（PWA）。スマホのホーム画面に追加して、ここから各アプリを開けるようにする。
 
@@ -12,7 +12,7 @@ GitHub Pages で公開しているアプリ・ゲーム・ツールの入口に�
 - PWA にして、スマホの「ホーム画面に追加」で全画面のアプリとして開けるようにする。
 - 見た目: `docs/mock/mock2.png` の「案 A」をもとにする。
   - 色はグラデーション（暗めの青紫から紫。`docs/mock/background.png` の案 1）の背景。リスト表示のカードも暗い色。アイコンを 4 列で並べる。
-  - 上にアプリの検索欄を置き、「ツール」「ゲーム」の見出しで分ける（ツールが上）。
+  - 上にアプリの検索欄を置き、「ツール」「ゲーム」「読みもの」の見出しで分ける（この順）。アプリは別のタブで開く。
   - 右上のボタンで、リスト表示（アイコン、名前、説明文）に切り替えられる。選んだ表示は次に開いたときも覚えておく。
   - 「案 B」のタブ（すべて・ゲーム・ツール）は使わない。
 - 並べ替え: 検索欄の下のボタンで「登場順」（初めの並び。リポジトリを作った日が古いものが先）「更新順」（最後にプッシュしたものが先）「A-Z」（表示名で。英語の名前が先、日本語の名前が後）を選ぶ。選んだ並びは次に開いたときも残す。日付は `apps.json` の `created`・`updated`。
@@ -37,7 +37,7 @@ pagespublish スキルはこの節を見る。
 3. `config.json` と `apps.json` をコミットしてプッシュする。1〜2 分で公開ページに反映される。
 
 - 自動の更新: GitHub Actions（`.github/workflows/update-apps.yml`）が毎日 3:00（日本時間）に同じスクリプトを動かし、変わっていればコミットする。`config.json` か `tools/update_apps.py` をプッシュしたときと、Actions の画面の「Run workflow」でも動く。Actions がコミットするので、ローカルで作業する前に `git pull` する。
-- `config.json` で上書きできるもの（アプリごと）: `category`（`game` / `tool`。無ければ「その他」に出る）、`name`、`description`、`icon`（画像の URL）、`hidden`（`true` で出さない）。出さないリポジトリは `hidden` の配列にも書ける。
+- `config.json` で上書きできるもの（アプリごと）: `category`（`tool` / `game` / `read`（読みもの。攻略ページなど）。無ければ「その他」に出る）、`name`、`description`、`icon`（画像の URL）、`hidden`（`true` で出さない）。出さないリポジトリは `hidden` の配列にも書ける。
 - 公開ページが一時的に読めなかったアプリは、前の `apps.json` の内容を使う。
 
 ## ファイル

@@ -71,7 +71,7 @@
       "name": "グラブル次の一歩ガイド",
       "description": "グラブルの初心者～中級者が、次に何をすればよいかを用語少なめで1歩ずつ確かめられる攻略ページ。",
       "icon": "https://arata-a3.github.io/GranblueGuide/apple-touch-icon.png",
-      "category": "tool",
+      "category": "read",
       "url": "https://arata-a3.github.io/GranblueGuide/",
       "created": "2026-11-29T10:27:29Z",
       "updated": "2026-11-29T14:21:02Z",
@@ -165,7 +165,7 @@
       "category": "game",
       "url": "https://arata-a3.github.io/Nagareboshi/",
       "created": "2026-10-06T14:02:14Z",
-      "updated": "2026-11-29T09:23:50Z",
+      "updated": "2026-11-29T15:08:18Z",
       "title": "星屑の観測者",
       "pageDescription": "夜空を横切る流れ星を捕まえて星屑を集め、星座を復元していく放置系クリッカーゲーム。",
       "pageIcon": "https://arata-a3.github.io/Nagareboshi/apple-touch-icon.png"

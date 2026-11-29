@@ -1,6 +1,6 @@
 'use strict';
 
-const APP_VERSION = '1.5';
+const APP_VERSION = '1.6';
 const ICON_CACHE = 'ppp-icons'; // sw.js と同じ名前
 const VIEW_KEY = 'ppp.view';
 const SORT_KEY = 'ppp.sort';
@@ -9,6 +9,7 @@ const SORTS = ['added', 'updated', 'name'];
 const SECTIONS = [
   { key: 'tool', label: 'ツール' },
   { key: 'game', label: 'ゲーム' },
+  { key: 'read', label: '読みもの' },
   { key: 'other', label: 'その他' },
 ];
 
@@ -123,7 +124,8 @@ function matches(app, q) {
 
 function linkAttrs(app) {
   const off = state.offline && state.unavailable.has(app.repo);
-  return `href="${esc(app.url)}" data-repo="${esc(app.repo)}"${off ? ' data-unavailable="true" aria-disabled="true"' : ''}`;
+  // 別のタブで開く（PPP の画面は残し、いま何のアプリを開いているかを分かりやすくする）
+  return `href="${esc(app.url)}" target="_blank" rel="noopener" data-repo="${esc(app.repo)}"${off ? ' data-unavailable="true" aria-disabled="true"' : ''}`;
 }
 
 function tileHtml(app) {
