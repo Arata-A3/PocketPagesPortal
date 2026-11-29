@@ -15,6 +15,7 @@
     "MenuPlanner": { "category": "tool" },
     "RandomNameMaker": { "category": "tool" },
     "SimpleCounter": { "category": "tool" },
+    "ImageCompressor": { "category": "tool" },
     "TimelyBus": { "category": "tool" }
   }
 }

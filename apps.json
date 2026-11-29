@@ -9,7 +9,7 @@
       "category": "game",
       "url": "https://arata-a3.github.io/AddAll/",
       "created": "2026-11-03T03:52:53Z",
-      "updated": "2026-11-28T18:53:25Z",
+      "updated": "2026-11-29T08:07:06Z",
       "title": "AddAll",
       "pageDescription": "小石を拾ってマナにほどき、町の人と過ごしながら、少しずつ完璧に近づいていく錬金術の放置ゲーム。",
       "pageIcon": "https://arata-a3.github.io/AddAll/apple-touch-icon.png"
@@ -54,6 +54,19 @@
       "pageIcon": "https://arata-a3.github.io/FusionIncremental/apple-touch-icon.png"
     },
     {
+      "repo": "ImageCompressor",
+      "name": "ImageCompressor",
+      "description": "画像を選ぶだけで、大きさや形式を変えてファイルサイズを小さくし、保存できるツール。",
+      "icon": "https://arata-a3.github.io/ImageCompressor/apple-touch-icon.png",
+      "category": "tool",
+      "url": "https://arata-a3.github.io/ImageCompressor/",
+      "created": "2026-11-29T09:27:12Z",
+      "updated": "2026-11-29T09:34:05Z",
+      "title": "ImageCompressor",
+      "pageDescription": "画像を選ぶだけで、大きさや形式を変えてファイルサイズを小さくし、保存できるツール。",
+      "pageIcon": "https://arata-a3.github.io/ImageCompressor/apple-touch-icon.png"
+    },
+    {
       "repo": "LargeTextApp",
       "name": "大文字表示アプリ",
       "description": "入力した文字を画面いっぱいに大きく表示して、相手に見せるためのアプリ",
@@ -87,7 +100,7 @@
       "category": "tool",
       "url": "https://arata-a3.github.io/LuckyRoulette/",
       "created": "2026-11-10T18:18:08Z",
-      "updated": "2026-11-29T04:29:15Z",
+      "updated": "2026-11-29T07:56:41Z",
       "title": "LuckyRoulette",
       "pageDescription": "自分で設定した項目の中からルーレットで1つを選ぶアプリ",
       "pageIcon": "https://arata-a3.github.io/LuckyRoulette/apple-touch-icon.png"
@@ -100,7 +113,7 @@
       "category": "tool",
       "url": "https://arata-a3.github.io/MenuPlanner/",
       "created": "2026-03-15T12:11:33Z",
-      "updated": "2026-11-29T04:25:24Z",
+      "updated": "2026-11-29T07:56:20Z",
       "title": "今日の献立メーカー",
       "pageDescription": "冷蔵庫の材料、ルーレット、気分の質問、最近の食事と栄養バランスから、今日の献立を決めるアプリ。",
       "pageIcon": "https://arata-a3.github.io/MenuPlanner/icon.png"
@@ -126,7 +139,7 @@
       "category": "game",
       "url": "https://arata-a3.github.io/Nagareboshi/",
       "created": "2026-10-06T14:02:14Z",
-      "updated": "2026-11-29T04:32:55Z",
+      "updated": "2026-11-29T09:23:50Z",
       "title": "星屑の観測者",
       "pageDescription": "夜空を横切る流れ星を捕まえて星屑を集め、星座を復元していく放置系クリッカーゲーム。",
       "pageIcon": "https://arata-a3.github.io/Nagareboshi/apple-touch-icon.png"
