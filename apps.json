@@ -15,6 +15,19 @@
       "pageIcon": "https://arata-a3.github.io/AddAll/apple-touch-icon.png"
     },
     {
+      "repo": "AquaNetwork",
+      "name": "Aqua Network",
+      "description": "標高に沿って水路を引き、水を都市へ届けて人口を増やしていくブラウザゲーム。",
+      "icon": "https://arata-a3.github.io/AquaNetwork/apple-touch-icon.png",
+      "category": "game",
+      "url": "https://arata-a3.github.io/AquaNetwork/",
+      "created": "2026-11-09T21:18:53Z",
+      "updated": "2026-11-29T10:09:22Z",
+      "title": "Aqua Network",
+      "pageDescription": "標高に沿って水路を引き、水を都市へ届けて人口を増やしていくブラウザゲーム。",
+      "pageIcon": "https://arata-a3.github.io/AquaNetwork/apple-touch-icon.png"
+    },
+    {
       "repo": "DbdEvolution",
       "name": "DbD Evolution",
       "description": "修理ゲージを溜めて発電機を完成させ、強化と昇華・超越を繰り返して数値を伸ばしていくインフレ系クリック・放置ゲーム。",

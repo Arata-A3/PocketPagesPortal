@@ -51,14 +51,14 @@ pagespublish スキルはこの節を見る。
 | `version.json` | 版と変更の記録（`js/app.js` の `APP_VERSION`、`index.html` の `?v=` とそろえる） |
 | `sw.js`・`manifest.webmanifest`・`icons/` | ホーム画面に追加（PWA）とオフライン用。アイコンは仮のデザイン（`icons/icon.svg` から書き出し）。`icon-192.png`・`icon-512.png` は PC のスタートなどで使われるので角を丸くして外側を透明に、`apple-touch-icon.png`・`icon-maskable-512.png` は端末が角を丸めるので四角のまま |
 
-## 公開されているアプリ（13 個）
+## 公開されているアプリ（16 個）
 
 | 分類 | アプリ |
 |---|---|
-| ツール | LargeTextApp / LuckyRoulette / MenuPlanner / RandomNameMaker / SimpleCounter / TimelyBus |
-| ゲーム | AddAll / DbdEvolution / DiceAcademy / FusionIncremental / LifeMaker / MiniGameBox / UmaGame |
+| ツール | ImageCompressor / LargeTextApp / LuckyRoulette / MenuPlanner / RandomNameMaker / SimpleCounter / TimelyBus |
+| ゲーム | AddAll / AquaNetwork / DbdEvolution / DiceAcademy / FusionIncremental / LifeMaker / MiniGameBox / Nagareboshi / UmaGame |
 
-- 13 個とも pagespublish スキルの決まり（アプリ名だけの title、description、アイコン、manifest）に合わせてある（2026-11-29 に点検して直した）。
+- 2026-11-29 の点検のときにあった 13 個は、pagespublish スキルの決まり（アプリ名だけの title、description、アイコン、manifest）に合わせてある。AquaNetwork も公開したときに合わせた。
 
 ## 参考
 
