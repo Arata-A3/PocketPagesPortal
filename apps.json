@@ -22,7 +22,7 @@
       "category": "game",
       "url": "https://arata-a3.github.io/AquaNetwork/",
       "created": "2026-11-09T21:18:53Z",
-      "updated": "2026-11-29T10:09:22Z",
+      "updated": "2026-11-29T15:28:17Z",
       "title": "Aqua Network",
       "pageDescription": "標高に沿って水路を引き、水を都市へ届けて人口を増やしていくブラウザゲーム。",
       "pageIcon": "https://arata-a3.github.io/AquaNetwork/apple-touch-icon.png"
@@ -35,7 +35,7 @@
       "category": "game",
       "url": "https://arata-a3.github.io/DbdEvolution/",
       "created": "2026-02-23T20:34:22Z",
-      "updated": "2026-11-28T18:15:46Z",
+      "updated": "2026-11-29T15:24:36Z",
       "title": "DbD Evolution",
       "pageDescription": "修理ゲージを溜めて発電機を完成させ、強化と昇華・超越を繰り返して数値を伸ばしていくインフレ系クリック・放置ゲーム。",
       "pageIcon": "https://arata-a3.github.io/DbdEvolution/apple-touch-icon.png"
@@ -48,7 +48,7 @@
       "category": "game",
       "url": "https://arata-a3.github.io/DiceAcademy/",
       "created": "2026-11-25T13:06:35Z",
-      "updated": "2026-11-28T18:54:11Z",
+      "updated": "2026-11-29T15:21:20Z",
       "title": "ダイスアカデミー",
       "pageDescription": "勇者養成学校の教官になって、サイコロ札で暦を進めながら見習い勇者を育てる双六育成シミュレーション。",
       "pageIcon": "https://arata-a3.github.io/DiceAcademy/apple-touch-icon.png"
@@ -61,7 +61,7 @@
       "category": "game",
       "url": "https://arata-a3.github.io/FusionIncremental/",
       "created": "2026-03-03T07:02:31Z",
-      "updated": "2026-11-28T18:24:06Z",
+      "updated": "2026-11-29T15:23:37Z",
       "title": "FUSION CORE",
       "pageDescription": "魔導コアを製造して合成を繰り返し、エネルギーを極限まで高めていくインクリメンタルゲーム。",
       "pageIcon": "https://arata-a3.github.io/FusionIncremental/apple-touch-icon.png"
@@ -70,14 +70,14 @@
       "repo": "GranblueGuide",
       "name": "グラブル次の一歩ガイド",
       "description": "グラブルの初心者～中級者が、次に何をすればよいかを用語少なめで1歩ずつ確かめられる攻略ページ。",
-      "icon": "https://arata-a3.github.io/GranblueGuide/apple-touch-icon.png",
+      "icon": "https://arata-a3.github.io/GranblueGuide/apple-touch-icon.png?v=2.1",
       "category": "read",
       "url": "https://arata-a3.github.io/GranblueGuide/",
       "created": "2026-11-29T10:27:29Z",
-      "updated": "2026-11-29T14:21:02Z",
+      "updated": "2026-11-29T20:30:29Z",
       "title": "グラブル次の一歩ガイド",
       "pageDescription": "グラブルの初心者～中級者が、次に何をすればよいかを用語少なめで1歩ずつ確かめられる攻略ページ。",
-      "pageIcon": "https://arata-a3.github.io/GranblueGuide/apple-touch-icon.png"
+      "pageIcon": "https://arata-a3.github.io/GranblueGuide/apple-touch-icon.png?v=2.1"
     },
     {
       "repo": "ImageCompressor",
@@ -100,7 +100,7 @@
       "category": "tool",
       "url": "https://arata-a3.github.io/LargeTextApp/",
       "created": "2026-02-04T14:39:12Z",
-      "updated": "2026-11-28T18:54:13Z",
+      "updated": "2026-11-29T15:21:23Z",
       "title": "大文字表示アプリ",
       "pageDescription": "入力した文字を画面いっぱいに大きく表示して、相手に見せるためのアプリ",
       "pageIcon": "https://arata-a3.github.io/LargeTextApp/icon-192.png?v=2"
@@ -113,7 +113,7 @@
       "category": "game",
       "url": "https://arata-a3.github.io/LifeMaker/",
       "created": "2026-11-15T18:49:16Z",
-      "updated": "2026-11-29T04:30:33Z",
+      "updated": "2026-11-29T15:21:38Z",
       "title": "LifeMaker",
       "pageDescription": "スマホで遊ぶ模様替えゲーム。家具を置いて部屋を作り、住人との暮らしを楽しもう。",
       "pageIcon": "https://arata-a3.github.io/LifeMaker/apple-touch-icon.png"
@@ -126,7 +126,7 @@
       "category": "tool",
       "url": "https://arata-a3.github.io/LuckyRoulette/",
       "created": "2026-11-10T18:18:08Z",
-      "updated": "2026-11-29T07:56:41Z",
+      "updated": "2026-11-29T15:21:35Z",
       "title": "LuckyRoulette",
       "pageDescription": "自分で設定した項目の中からルーレットで1つを選ぶアプリ",
       "pageIcon": "https://arata-a3.github.io/LuckyRoulette/apple-touch-icon.png"
@@ -139,7 +139,7 @@
       "category": "tool",
       "url": "https://arata-a3.github.io/MenuPlanner/",
       "created": "2026-03-15T12:11:33Z",
-      "updated": "2026-11-29T07:56:20Z",
+      "updated": "2026-11-29T15:21:29Z",
       "title": "今日の献立メーカー",
       "pageDescription": "冷蔵庫の材料、ルーレット、気分の質問、最近の食事と栄養バランスから、今日の献立を決めるアプリ。",
       "pageIcon": "https://arata-a3.github.io/MenuPlanner/icon.png"
@@ -152,7 +152,7 @@
       "category": "game",
       "url": "https://arata-a3.github.io/MiniGameBox/",
       "created": "2026-11-27T17:12:18Z",
-      "updated": "2026-11-28T18:54:16Z",
+      "updated": "2026-11-29T15:21:26Z",
       "title": "ミニゲームボックス",
       "pageDescription": "スマホのブラウザで遊べる、小さなゲームセンター。メダル落とし・宝さがし・ハイ＆ロー・クレーン。遊ぶほど台が改装され、店がにぎやかになっていく。",
       "pageIcon": "https://arata-a3.github.io/MiniGameBox/apple-touch-icon.png"
@@ -165,7 +165,7 @@
       "category": "game",
       "url": "https://arata-a3.github.io/Nagareboshi/",
       "created": "2026-10-06T14:02:14Z",
-      "updated": "2026-11-29T15:08:18Z",
+      "updated": "2026-11-29T15:27:27Z",
       "title": "星屑の観測者",
       "pageDescription": "夜空を横切る流れ星を捕まえて星屑を集め、星座を復元していく放置系クリッカーゲーム。",
       "pageIcon": "https://arata-a3.github.io/Nagareboshi/apple-touch-icon.png"
@@ -178,7 +178,7 @@
       "category": "tool",
       "url": "https://arata-a3.github.io/RandomNameMaker/",
       "created": "2026-11-10T06:20:08Z",
-      "updated": "2026-11-29T04:31:41Z",
+      "updated": "2026-11-29T15:21:40Z",
       "title": "RandomNameMaker",
       "pageDescription": "名前・文字列・言葉・4コマのネタをランダムに作るツール",
       "pageIcon": "https://arata-a3.github.io/RandomNameMaker/icons/apple-touch-icon.png"
@@ -217,7 +217,7 @@
       "category": "game",
       "url": "https://arata-a3.github.io/UmaGame/",
       "created": "2026-03-31T13:39:23Z",
-      "updated": "2026-11-29T04:26:50Z",
+      "updated": "2026-11-29T15:21:32Z",
       "title": "UmaGame",
       "pageDescription": "出馬表と過去のレース結果を見て馬券を買い、レースの結果で所持金を増やしていく競馬ゲーム。",
       "pageIcon": "https://arata-a3.github.io/UmaGame/assets/icon.jpeg"
