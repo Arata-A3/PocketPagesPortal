@@ -41,6 +41,19 @@
       "pageIcon": "https://arata-a3.github.io/AquaNetwork/apple-touch-icon.png"
     },
     {
+      "repo": "BreakforgeRPG",
+      "name": "BreakforgeRPG",
+      "description": "武器を使い潰して壊すたびに、壊した仲間が永久に強くなっていく王道ファンタジーRPGのゲーム。",
+      "icon": "https://arata-a3.github.io/BreakforgeRPG/apple-touch-icon.png",
+      "category": "game",
+      "url": "https://arata-a3.github.io/BreakforgeRPG/",
+      "created": "2026-11-30T15:57:01Z",
+      "updated": "2026-11-30T19:23:25Z",
+      "title": "BreakforgeRPG",
+      "pageDescription": "武器を使い潰して壊すたびに、壊した仲間が永久に強くなっていく王道ファンタジーRPGのゲーム。",
+      "pageIcon": "https://arata-a3.github.io/BreakforgeRPG/apple-touch-icon.png"
+    },
+    {
       "repo": "DbdEvolution",
       "name": "DbD Evolution",
       "description": "修理ゲージを溜めて発電機を完成させ、強化と昇華・超越を繰り返して数値を伸ばしていくインフレ系クリック・放置ゲーム。",
