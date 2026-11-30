@@ -3,6 +3,7 @@
   "hidden": ["PocketPagesPortal"],
   "apps": {
     "AddAll": { "category": "game" },
+    "BreakforgeRPG": { "category": "game" },
     "AquaNetwork": { "category": "game" },
     "DbdEvolution": { "category": "game" },
     "DiceAcademy": { "category": "game" },
