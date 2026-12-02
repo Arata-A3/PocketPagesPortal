@@ -210,6 +210,19 @@
       "pageIcon": "https://arata-a3.github.io/RandomNameMaker/icons/apple-touch-icon.png"
     },
     {
+      "repo": "RankUp",
+      "name": "RANK UP",
+      "description": "トランプを 5×5 に並べ、縦と横でポーカーの役をそろえて高得点をねらうゲーム。",
+      "icon": "https://arata-a3.github.io/RankUp/apple-touch-icon.png",
+      "category": "game",
+      "url": "https://arata-a3.github.io/RankUp/",
+      "created": "2026-12-02T18:50:38Z",
+      "updated": "2026-12-02T19:44:58Z",
+      "title": "RANK UP",
+      "pageDescription": "トランプを 5×5 に並べ、縦と横でポーカーの役をそろえて高得点をねらうゲーム。",
+      "pageIcon": "https://arata-a3.github.io/RankUp/apple-touch-icon.png"
+    },
+    {
       "repo": "SimpleCounter",
       "name": "Simple Counter",
       "description": "ボタンで数を 1 ずつ増やしたり減らしたりできる、シンプルなカウンター。",
