@@ -236,6 +236,19 @@
       "pageIcon": "https://arata-a3.github.io/SimpleCounter/apple-touch-icon.png"
     },
     {
+      "repo": "TierListMaker",
+      "name": "TierListMaker",
+      "description": "画像や名前のアイテムを指で動かして、S/A/B のランク表を作れるアプリ。",
+      "icon": "https://arata-a3.github.io/TierListMaker/apple-touch-icon.png",
+      "category": "tool",
+      "url": "https://arata-a3.github.io/TierListMaker/",
+      "created": "2026-12-08T10:52:24Z",
+      "updated": "2026-12-08T11:09:06Z",
+      "title": "TierListMaker",
+      "pageDescription": "画像や名前のアイテムを指で動かして、S/A/B のランク表を作れるアプリ。",
+      "pageIcon": "https://arata-a3.github.io/TierListMaker/apple-touch-icon.png"
+    },
+    {
       "repo": "TimelyBus",
       "name": "TimelyBus",
       "description": "徳島バスの時刻表（PDF）をスマホで見やすく表示し、次のバスまでの残り時間をカウントダウンするアプリ。",
