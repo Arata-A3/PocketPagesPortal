@@ -63,6 +63,9 @@
     },
     "RankUp": {
       "category": "game"
+    },
+    "TierListMaker": {
+      "category": "tool"
     }
   }
 }
