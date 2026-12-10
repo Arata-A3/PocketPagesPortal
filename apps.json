@@ -15,6 +15,19 @@
       "pageIcon": "https://arata-a3.github.io/AddAll/apple-touch-icon.png"
     },
     {
+      "repo": "AddMultiply",
+      "name": "AddMultiply",
+      "description": "因子をそれぞれ育てて掛け合わせ、足し算から掛け算、累乗へと 4 段の転生で数を果てしなく大きくする放置ゲーム。",
+      "icon": "https://arata-a3.github.io/AddMultiply/apple-touch-icon.png",
+      "category": "game",
+      "url": "https://arata-a3.github.io/AddMultiply/",
+      "created": "2026-12-09T23:39:27Z",
+      "updated": "2026-12-10T00:13:19Z",
+      "title": "AddMultiply",
+      "pageDescription": "因子をそれぞれ育てて掛け合わせ、足し算から掛け算、累乗へと 4 段の転生で数を果てしなく大きくする放置ゲーム。",
+      "pageIcon": "https://arata-a3.github.io/AddMultiply/apple-touch-icon.png"
+    },
+    {
       "repo": "AnimalCrossingGuide",
       "name": "あつ森 月ごとのガイド",
       "description": "あつ森（北半球）で、月ごとに取れる生き物とイベント、お金の稼ぎ方を、用語の説明つきで確かめられる攻略ページ。",
@@ -48,7 +61,7 @@
       "category": "game",
       "url": "https://arata-a3.github.io/BreakforgeRPG/",
       "created": "2026-11-30T15:57:01Z",
-      "updated": "2026-12-08T22:12:09Z",
+      "updated": "2026-12-09T23:13:43Z",
       "title": "BreakforgeRPG",
       "pageDescription": "武器を使い潰して壊すたびに、壊した仲間が永久に強くなっていく王道ファンタジーRPGのゲーム。",
       "pageIcon": "https://arata-a3.github.io/BreakforgeRPG/apple-touch-icon.png"

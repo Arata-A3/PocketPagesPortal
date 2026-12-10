@@ -66,6 +66,9 @@
     },
     "TierListMaker": {
       "category": "tool"
+    },
+    "AddMultiply": {
+      "category": "game"
     }
   }
 }
