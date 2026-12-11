@@ -22,7 +22,7 @@
       "category": "game",
       "url": "https://arata-a3.github.io/AddMultiply/",
       "created": "2026-12-09T23:39:27Z",
-      "updated": "2026-12-10T01:06:35Z",
+      "updated": "2026-12-11T14:50:58Z",
       "title": "AddMultiply",
       "pageDescription": "因子をそれぞれ育てて掛け合わせ、足し算から掛け算、累乗へと 4 段の転生で数を果てしなく大きくする放置ゲーム。",
       "pageIcon": "https://arata-a3.github.io/AddMultiply/apple-touch-icon.png"
@@ -145,6 +145,19 @@
       "pageIcon": "https://arata-a3.github.io/LargeTextApp/icon-192.png?v=2"
     },
     {
+      "repo": "LifeJourney",
+      "name": "LifeJourney",
+      "description": "時間の使い方と人とのつながりで人生が変わっていく、ブラウザで遊ぶ人生シミュレーションゲーム。",
+      "icon": "https://arata-a3.github.io/LifeJourney/apple-touch-icon.png",
+      "category": "game",
+      "url": "https://arata-a3.github.io/LifeJourney/",
+      "created": "2026-12-11T14:58:20Z",
+      "updated": "2026-12-11T15:23:36Z",
+      "title": "LifeJourney",
+      "pageDescription": "時間の使い方と人とのつながりで人生が変わっていく、ブラウザで遊ぶ人生シミュレーションゲーム。",
+      "pageIcon": "https://arata-a3.github.io/LifeJourney/apple-touch-icon.png"
+    },
+    {
       "repo": "LifeMaker",
       "name": "LifeMaker",
       "description": "スマホで遊ぶ模様替えゲーム。家具を置いて部屋を作り、住人との暮らしを楽しもう。",
@@ -165,7 +178,7 @@
       "category": "tool",
       "url": "https://arata-a3.github.io/LuckyRoulette/",
       "created": "2026-11-10T18:18:08Z",
-      "updated": "2026-11-29T15:21:35Z",
+      "updated": "2026-12-11T14:14:05Z",
       "title": "LuckyRoulette",
       "pageDescription": "自分で設定した項目の中からルーレットで1つを選ぶアプリ",
       "pageIcon": "https://arata-a3.github.io/LuckyRoulette/apple-touch-icon.png"
