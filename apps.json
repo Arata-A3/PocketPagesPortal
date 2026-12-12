@@ -17,14 +17,14 @@
     {
       "repo": "AddMultiply",
       "name": "AddMultiply",
-      "description": "因子をそれぞれ育てて掛け合わせ、足し算から掛け算、累乗へと 4 段の転生で数を果てしなく大きくする放置ゲーム。",
+      "description": "掛ける数をそろえて育て、数のカードと + × で式を組み、決まりの違う世界を並べ、塔を建てる。考えるほど速く、数が果てしなく大きくなる放置ゲーム。",
       "icon": "https://arata-a3.github.io/AddMultiply/apple-touch-icon.png",
       "category": "game",
       "url": "https://arata-a3.github.io/AddMultiply/",
       "created": "2026-12-09T23:39:27Z",
-      "updated": "2026-12-11T14:50:58Z",
+      "updated": "2026-12-11T17:25:50Z",
       "title": "AddMultiply",
-      "pageDescription": "因子をそれぞれ育てて掛け合わせ、足し算から掛け算、累乗へと 4 段の転生で数を果てしなく大きくする放置ゲーム。",
+      "pageDescription": "掛ける数をそろえて育て、数のカードと + × で式を組み、決まりの違う世界を並べ、塔を建てる。考えるほど速く、数が果てしなく大きくなる放置ゲーム。",
       "pageIcon": "https://arata-a3.github.io/AddMultiply/apple-touch-icon.png"
     },
     {
@@ -152,7 +152,7 @@
       "category": "game",
       "url": "https://arata-a3.github.io/LifeJourney/",
       "created": "2026-12-11T14:58:20Z",
-      "updated": "2026-12-11T15:25:03Z",
+      "updated": "2026-12-11T17:43:07Z",
       "title": "LifeJourney",
       "pageDescription": "時間の使い方と人とのつながりで人生が変わっていく、ブラウザで遊ぶ人生シミュレーションゲーム。",
       "pageIcon": "https://arata-a3.github.io/LifeJourney/apple-touch-icon.png"
