@@ -22,7 +22,7 @@
       "category": "game",
       "url": "https://arata-a3.github.io/AddMultiply/",
       "created": "2026-12-09T23:39:27Z",
-      "updated": "2026-12-11T17:25:50Z",
+      "updated": "2026-12-12T23:23:15Z",
       "title": "AddMultiply",
       "pageDescription": "掛ける数をそろえて育て、数のカードと + × で式を組み、決まりの違う世界を並べ、塔を建てる。考えるほど速く、数が果てしなく大きくなる放置ゲーム。",
       "pageIcon": "https://arata-a3.github.io/AddMultiply/apple-touch-icon.png"
@@ -65,6 +65,19 @@
       "title": "BreakforgeRPG",
       "pageDescription": "武器を使い潰して壊すたびに、壊した仲間が永久に強くなっていく王道ファンタジーRPGのゲーム。",
       "pageIcon": "https://arata-a3.github.io/BreakforgeRPG/apple-touch-icon.png"
+    },
+    {
+      "repo": "DailyLoginLog",
+      "name": "デイリーログ",
+      "description": "ソシャゲのログインやデイリーミッションを、ゲームごとの締め切りに合わせてチェックするアプリ。",
+      "icon": "https://arata-a3.github.io/DailyLoginLog/apple-touch-icon.png",
+      "category": "tool",
+      "url": "https://arata-a3.github.io/DailyLoginLog/",
+      "created": "2026-12-12T23:12:55Z",
+      "updated": "2026-12-12T23:23:11Z",
+      "title": "デイリーログ",
+      "pageDescription": "ソシャゲのログインやデイリーミッションを、ゲームごとの締め切りに合わせてチェックするアプリ。",
+      "pageIcon": "https://arata-a3.github.io/DailyLoginLog/apple-touch-icon.png"
     },
     {
       "repo": "DbdEvolution",
