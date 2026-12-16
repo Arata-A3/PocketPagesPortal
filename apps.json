@@ -161,14 +161,14 @@
       "repo": "LifeJourney",
       "name": "LifeJourney",
       "description": "時間の使い方と人とのつながりで人生が変わっていく、ブラウザで遊ぶ人生シミュレーションゲーム。",
-      "icon": "https://arata-a3.github.io/LifeJourney/apple-touch-icon.png",
+      "icon": "https://arata-a3.github.io/LifeJourney/icon-512.png?v=0.1",
       "category": "game",
       "url": "https://arata-a3.github.io/LifeJourney/",
       "created": "2026-12-11T14:58:20Z",
       "updated": "2026-12-11T17:43:07Z",
       "title": "LifeJourney",
       "pageDescription": "時間の使い方と人とのつながりで人生が変わっていく、ブラウザで遊ぶ人生シミュレーションゲーム。",
-      "pageIcon": "https://arata-a3.github.io/LifeJourney/apple-touch-icon.png"
+      "pageIcon": "https://arata-a3.github.io/LifeJourney/icon-512.png?v=0.1"
     },
     {
       "repo": "LifeMaker",
