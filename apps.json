@@ -35,7 +35,7 @@
       "category": "read",
       "url": "https://arata-a3.github.io/AnimalCrossingGuide/",
       "created": "2026-11-29T20:27:58Z",
-      "updated": "2026-12-15T07:20:31Z",
+      "updated": "2026-12-16T22:59:12Z",
       "title": "あつ森 月ごとのガイド",
       "pageDescription": "あつ森（北半球）で、月ごとに取れる生き物とイベント、お金の稼ぎ方を、用語の説明つきで確かめられる攻略ページ。",
       "pageIcon": "https://arata-a3.github.io/AnimalCrossingGuide/apple-touch-icon.png"
@@ -74,7 +74,7 @@
       "category": "tool",
       "url": "https://arata-a3.github.io/DailyLoginLog/",
       "created": "2026-12-12T23:12:55Z",
-      "updated": "2026-12-14T22:52:09Z",
+      "updated": "2026-12-16T21:53:53Z",
       "title": "デイリーログ",
       "pageDescription": "ソシャゲのログインやデイリーミッションを、ゲームごとの締め切りに合わせてチェックするアプリ。",
       "pageIcon": "https://arata-a3.github.io/DailyLoginLog/apple-touch-icon.png"
@@ -182,6 +182,19 @@
       "title": "LifeMaker",
       "pageDescription": "スマホで遊ぶ模様替えゲーム。家具を置いて部屋を作り、住人との暮らしを楽しもう。",
       "pageIcon": "https://arata-a3.github.io/LifeMaker/apple-touch-icon.png"
+    },
+    {
+      "repo": "LolBuildLab",
+      "name": "LolBuildLab",
+      "description": "League of Legends のビルドを計算で総当たりし、思いがけない強いビルドを探すツール。",
+      "icon": "https://arata-a3.github.io/LolBuildLab/apple-touch-icon.png",
+      "category": "tool",
+      "url": "https://arata-a3.github.io/LolBuildLab/",
+      "created": "2026-12-16T22:54:54Z",
+      "updated": "2026-12-16T23:23:35Z",
+      "title": "LolBuildLab",
+      "pageDescription": "League of Legends のビルドを計算で総当たりし、思いがけない強いビルドを探すツール。",
+      "pageIcon": "https://arata-a3.github.io/LolBuildLab/apple-touch-icon.png"
     },
     {
       "repo": "LuckyRoulette",
