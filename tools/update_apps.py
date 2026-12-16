@@ -4,7 +4,7 @@
 - 標準ライブラリだけで動く（GitHub Actions でも、この PC でも同じ）。
 - 環境変数 GITHUB_TOKEN があれば GitHub API に付けて送る（回数制限を広げるため）。
 - 名前・説明文・アイコンは、各アプリの公開ページの <head> から取る。
-  config.json の apps.<リポジトリ名> に name / description / icon / category を書くと、そちらを優先する。
+  config.json の apps.<リポジトリ名> に name / description / icon / category / dev を書くと、そちらを優先する。
 - 公開ページが読めなかったアプリは、前の apps.json の内容を使う（一時的な失敗で一覧が崩れないように）。
 """
 from __future__ import annotations
@@ -172,6 +172,8 @@ def main() -> int:
             "description": o.get("description") or description,
             "icon": o.get("icon") or icon,
             "category": o.get("category") or "other",
+            # 開発中の印（config.json の dev: true）
+            "dev": bool(o.get("dev")),
             "url": url,
             # 並べ替え用: リポジトリを作った日時（登場順）と、最後にプッシュした日時（更新順）
             "created": repo.get("created_at", ""),
@@ -182,7 +184,7 @@ def main() -> int:
             "pageIcon": icon,
         })
         if "category" not in o:
-            print(f"  {name}: config.json に分類（game / tool）がありません。「その他」に出します")
+            print(f"  {name}: config.json に分類（tool / game / companion）がありません。「その他」に出します")
 
     apps.sort(key=lambda a: a["repo"].lower())
     text = json.dumps({"owner": owner, "apps": apps}, ensure_ascii=False, indent=2) + "\n"

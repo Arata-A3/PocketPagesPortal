@@ -49,6 +49,12 @@ h1 { font-size: 22px; font-weight: 700; letter-spacing: 0.01em; }
 .count { color: var(--text-sub); font-size: 13px; margin-top: 2px; display: flex; align-items: center; gap: 8px; }
 .offline-badge { font-size: 11px; font-weight: 700; color: #3a2a00; background: #fbbf24; border-radius: 10px; padding: 1px 8px; }
 
+.top-buttons { display: flex; gap: 8px; flex: none; }
+.refresh { width: 42px; height: 38px; border-radius: 10px; display: grid; place-items: center; background: var(--glass); color: #fff; }
+.refresh:disabled { cursor: default; }
+.refresh.spinning .icon { animation: spin 0.8s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
 .view-switch { display: flex; gap: 2px; padding: 3px; background: var(--glass); border-radius: 10px; flex: none; }
 .view-switch button { width: 36px; height: 32px; border-radius: 8px; display: grid; place-items: center; color: #fff; }
 .view-switch button[aria-pressed="true"] { background: #fff; color: var(--accent); }
@@ -79,6 +85,12 @@ h1 { font-size: 22px; font-weight: 700; letter-spacing: 0.01em; }
 .tile .app-icon { width: 60px; height: 60px; border-radius: 15px; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); }
 .tile .name { font-size: 11.5px; width: 100%; text-align: center; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; padding: 0 2px; }
 .tile:active .app-icon { transform: scale(0.94); }
+.icon-wrap { position: relative; display: block; }
+
+/* 開発中の印 */
+.dev-badge { font-size: 10px; font-weight: 700; line-height: 1; color: #3a2a00; background: #fbbf24; border-radius: 6px; padding: 3px 5px; white-space: nowrap; flex: none; }
+.tile .dev-badge { position: absolute; left: 50%; bottom: -6px; transform: translateX(-50%); box-shadow: 0 2px 4px rgba(0, 0, 0, 0.25); }
+.row .name-line { display: flex; align-items: center; gap: 6px; min-width: 0; }
 
 /* リスト表示 */
 .list { background: var(--card); color: var(--card-text); border-radius: 16px; overflow: hidden; margin-bottom: 18px; box-shadow: 0 6px 20px rgba(10, 5, 40, 0.3); }
@@ -139,4 +151,5 @@ h1 { font-size: 22px; font-weight: 700; letter-spacing: 0.01em; }
 
 @media (prefers-reduced-motion: reduce) {
   .tile:active .app-icon { transform: none; }
+  .refresh.spinning .icon { animation-duration: 2s; }
 }

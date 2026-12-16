@@ -38,10 +38,10 @@
       "category": "tool"
     },
     "GranblueGuide": {
-      "category": "read"
+      "category": "companion"
     },
     "AnimalCrossingGuide": {
-      "category": "read"
+      "category": "companion"
     },
     "LuckyRoulette": {
       "category": "tool"
@@ -77,10 +77,11 @@
       "category": "game"
     },
     "DailyLoginLog": {
-      "category": "tool"
+      "category": "companion"
     },
     "LolBuildLab": {
-      "category": "tool"
+      "category": "companion",
+      "dev": true
     }
   }
 }
