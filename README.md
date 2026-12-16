@@ -13,7 +13,7 @@ GitHub Pages で公開しているアプリ・ゲーム・ツールの入口に�
 - 見た目: `docs/mock/mock2.png` の「案 A」をもとにする。
   - 色はグラデーション（暗めの青紫から紫。`docs/mock/background.png` の案 1）の背景。リスト表示のカードも暗い色。アイコンを 4 列で並べる。
   - 上にアプリの検索欄を置き、「ツール」「ゲーム」「ゲームのおとも」の見出しで分ける（この順）。「ゲームのおとも」は攻略・チェックリスト・ログ・ビルド計算など、ゲームを遊ぶときに使うもの。アプリは別のタブで開く。
-  - 開発中でまだまともに使えないアプリには「開発中」の印を付ける（`config.json` の `dev`）。
+  - 開発中のアプリ（版が v0 のもの）には「開発中」の印を付ける（`config.json` の `dev`）。
   - 右上の更新ボタンで、一覧（`apps.json`）を読み直す。PPP の新しい版があれば開き直す。
   - 右上のボタンで、リスト表示（アイコン、名前、説明文）に切り替えられる。選んだ表示は次に開いたときも覚えておく。
   - 「案 B」のタブ（すべて・ゲーム・ツール）は使わない。
@@ -34,7 +34,7 @@ GitHub Pages で公開しているアプリ・ゲーム・ツールの入口に�
 
 pagespublish スキルはこの節を見る。
 
-1. 新しいアプリなら、`config.json` の `apps` に分類を書き足す（`"<リポジトリ名>": { "category": "game" }`。ツールは `"tool"`、ゲームのおともは `"companion"`）。開発中なら `"dev": true` も足し、できあがったら消す。
+1. 新しいアプリなら、`config.json` の `apps` に分類を書き足す（`"<リポジトリ名>": { "category": "game" }`。ツールは `"tool"`、ゲームのおともは `"companion"`）。版が v0 なら `"dev": true` も足し、v1 になったら消す。
 2. `python tools/update_apps.py` を実行する。`apps.json` が作り直される。
 3. `config.json` と `apps.json` をコミットしてプッシュする。1〜2 分で公開ページに反映される。
 
@@ -58,7 +58,7 @@ pagespublish スキルはこの節を見る。
 | 分類 | アプリ |
 |---|---|
 | ツール | ImageCompressor / LargeTextApp / LuckyRoulette / MenuPlanner / RandomNameMaker / SimpleCounter / TierListMaker / TimelyBus |
-| ゲーム | AddAll / AddMultiply / AquaNetwork / BreakforgeRPG / DbdEvolution / DiceAcademy / FusionIncremental / LifeJourney / LifeMaker / MiniGameBox / Nagareboshi / NpcCoopGame / RankUp / UmaGame |
+| ゲーム | AddAll / AddMultiply / AquaNetwork（開発中） / BreakforgeRPG（開発中） / DbdEvolution / DiceAcademy / FusionIncremental / LifeJourney（開発中） / LifeMaker（開発中） / MiniGameBox（開発中） / Nagareboshi / NpcCoopGame（開発中） / RankUp（開発中） / UmaGame |
 | ゲームのおとも | AnimalCrossingGuide / DailyLoginLog / GranblueGuide / LolBuildLab（開発中） |
 
 - 2026-11-29 の点検のときにあった 13 個は、pagespublish スキルの決まり（アプリ名だけの title、description、アイコン、manifest）に合わせてある。AquaNetwork も公開したときに合わせた。
