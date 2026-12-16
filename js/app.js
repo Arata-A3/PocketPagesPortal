@@ -1,6 +1,6 @@
 'use strict';
 
-const APP_VERSION = '1.6';
+const APP_VERSION = '1.7';
 const ICON_CACHE = 'ppp-icons'; // sw.js と同じ名前
 const VIEW_KEY = 'ppp.view';
 const SORT_KEY = 'ppp.sort';
@@ -9,7 +9,7 @@ const SORTS = ['added', 'updated', 'name'];
 const SECTIONS = [
   { key: 'tool', label: 'ツール' },
   { key: 'game', label: 'ゲーム' },
-  { key: 'read', label: '読みもの' },
+  { key: 'companion', label: 'ゲームのおとも' }, // 攻略・チェックリスト・ビルド計算など、ゲームを遊ぶときに使うもの
   { key: 'other', label: 'その他' },
 ];
 
@@ -19,6 +19,7 @@ const ICON_PATHS = {
   search: '<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>',
   close: '<path d="M6 6l12 12M18 6L6 18"/>',
   chevron: '<path d="M9 6l6 6-6 6"/>',
+  refresh: '<path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v5h-5"/>',
 };
 
 // 仮のアイコンの色（名前から決める）
@@ -128,15 +129,18 @@ function linkAttrs(app) {
   return `href="${esc(app.url)}" target="_blank" rel="noopener" data-repo="${esc(app.repo)}"${off ? ' data-unavailable="true" aria-disabled="true"' : ''}`;
 }
 
+const DEV_BADGE = '<span class="dev-badge">開発中</span>';
+
 function tileHtml(app) {
-  return `<a class="tile" ${linkAttrs(app)}>${appIcon(app)}<span class="name">${esc(app.name)}</span></a>`;
+  const badge = app.dev ? DEV_BADGE : '';
+  return `<a class="tile" ${linkAttrs(app)}><span class="icon-wrap">${appIcon(app)}${badge}</span><span class="name">${esc(app.name)}</span></a>`;
 }
 
 function rowHtml(app) {
   const desc = app.description
     ? `<span class="desc">${esc(app.description)}</span>`
     : '<span class="desc none">説明文なし</span>';
-  return `<a class="row" ${linkAttrs(app)}>${appIcon(app)}<span class="text"><span class="name">${esc(app.name)}</span>${desc}</span><span class="arrow">${icon('chevron')}</span></a>`;
+  return `<a class="row" ${linkAttrs(app)}>${appIcon(app)}<span class="text"><span class="name-line"><span class="name">${esc(app.name)}</span>${app.dev ? DEV_BADGE : ''}</span>${desc}</span><span class="arrow">${icon('chevron')}</span></a>`;
 }
 
 function render() {
@@ -234,11 +238,50 @@ async function loadApps() {
     $('count').textContent = `${state.apps.length} 個のアプリ`;
     await checkOffline();
     cacheIcons();
+    return true;
   } catch (err) {
+    if (state.apps.length) return false; // 前に読めた一覧はそのまま出しておく
     $('count').textContent = '';
     const msg = $('message');
     msg.textContent = 'アプリの一覧を読み込めませんでした。通信できる所で開き直してください。';
     msg.hidden = false;
+    return false;
+  }
+}
+
+// 更新ボタン: PPP の新しい版があれば開き直し、なければ一覧だけ読み直す
+let refreshing = false;
+async function refresh() {
+  if (refreshing) return;
+  if (!navigator.onLine) {
+    showToast('オフラインなので更新できません。通信できる所で押してください。');
+    return;
+  }
+  refreshing = true;
+  const btn = $('refresh');
+  btn.classList.add('spinning');
+  btn.disabled = true;
+  try {
+    if ('serviceWorker' in navigator) {
+      const reg = await navigator.serviceWorker.getRegistration();
+      if (reg) await reg.update().catch(() => {});
+    }
+    const res = await fetch('version.json', { cache: 'no-cache' });
+    const data = res.ok ? await res.json() : null;
+    if (data && data.version && data.version !== APP_VERSION) {
+      location.reload();
+      return;
+    }
+    const before = state.apps.length;
+    if (!(await loadApps())) throw new Error('apps.json');
+    const diff = state.apps.length - before;
+    showToast(diff > 0 ? `一覧を更新しました（${diff} 個増えました）` : '一覧を更新しました（最新です）');
+  } catch (_) {
+    showToast('更新できませんでした。少しあとでもう一度押してください。');
+  } finally {
+    refreshing = false;
+    btn.classList.remove('spinning');
+    btn.disabled = false;
   }
 }
 
@@ -279,6 +322,7 @@ function init() {
   $('search-clear').addEventListener('click', () => { input.value = ''; state.query = ''; render(); input.focus(); });
 
   $('app-version').addEventListener('click', openHistory);
+  $('refresh').addEventListener('click', refresh);
   const dlg = $('history');
   dlg.querySelector('.history-close').addEventListener('click', () => dlg.close());
   dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
