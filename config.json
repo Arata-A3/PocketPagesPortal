@@ -78,6 +78,9 @@
     },
     "DailyLoginLog": {
       "category": "tool"
+    },
+    "LolBuildLab": {
+      "category": "tool"
     }
   }
 }
