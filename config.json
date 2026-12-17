@@ -89,6 +89,9 @@
     "LolBuildLab": {
       "category": "companion",
       "dev": true
+    },
+    "MoFuMoFarm": {
+      "category": "game"
     }
   }
 }
