@@ -24,7 +24,7 @@
       "dev": false,
       "url": "https://arata-a3.github.io/AddMultiply/",
       "created": "2026-12-09T23:39:27Z",
-      "updated": "2026-12-13T12:06:55Z",
+      "updated": "2026-12-18T14:10:05Z",
       "title": "AddMultiply",
       "pageDescription": "倍率をそろえて上げ、数字のカードと + × で式を組み、環境の違う惑星を並べ、塔を建てる。考えるほど速く、エネルギーが果てしなく大きくなる放置ゲーム。",
       "pageIcon": "https://arata-a3.github.io/AddMultiply/apple-touch-icon.png"
@@ -33,15 +33,15 @@
       "repo": "AnimalCrossingGuide",
       "name": "あつ森コンプ帳",
       "description": "あつ森の毎日やること・今いる生き物・図鑑・持ち物を記録して、コンプリートを目指すアプリ。",
-      "icon": "https://arata-a3.github.io/AnimalCrossingGuide/apple-touch-icon.png?v=2.50",
+      "icon": "https://arata-a3.github.io/AnimalCrossingGuide/apple-touch-icon.png?v=2.53",
       "category": "companion",
       "dev": false,
       "url": "https://arata-a3.github.io/AnimalCrossingGuide/",
       "created": "2026-11-29T20:27:58Z",
-      "updated": "2026-12-18T10:29:13Z",
+      "updated": "2026-12-18T18:45:28Z",
       "title": "あつ森コンプ帳",
       "pageDescription": "あつ森の毎日やること・今いる生き物・図鑑・持ち物を記録して、コンプリートを目指すアプリ。",
-      "pageIcon": "https://arata-a3.github.io/AnimalCrossingGuide/apple-touch-icon.png?v=2.50"
+      "pageIcon": "https://arata-a3.github.io/AnimalCrossingGuide/apple-touch-icon.png?v=2.53"
     },
     {
       "repo": "AquaNetwork",
@@ -52,7 +52,7 @@
       "dev": true,
       "url": "https://arata-a3.github.io/AquaNetwork/",
       "created": "2026-11-09T21:18:53Z",
-      "updated": "2026-12-18T10:29:16Z",
+      "updated": "2026-12-18T14:10:11Z",
       "title": "AquaNet",
       "pageDescription": "標高に沿って水路を引き、水を都市へ届けて人口を増やしていくブラウザゲーム。",
       "pageIcon": "https://arata-a3.github.io/AquaNetwork/apple-touch-icon.png"
@@ -66,7 +66,7 @@
       "dev": true,
       "url": "https://arata-a3.github.io/BreakforgeRPG/",
       "created": "2026-11-30T15:57:01Z",
-      "updated": "2026-12-18T10:29:18Z",
+      "updated": "2026-12-18T14:10:14Z",
       "title": "Breakforge",
       "pageDescription": "武器を使い潰して壊すたびに、壊した仲間が永久に強くなっていく王道ファンタジーRPGのゲーム。",
       "pageIcon": "https://arata-a3.github.io/BreakforgeRPG/apple-touch-icon.png"
@@ -94,7 +94,7 @@
       "dev": false,
       "url": "https://arata-a3.github.io/DbdEvolution/",
       "created": "2026-02-23T20:34:22Z",
-      "updated": "2026-12-18T10:29:22Z",
+      "updated": "2026-12-18T14:10:16Z",
       "title": "DbD Evo",
       "pageDescription": "修理ゲージを溜めて発電機を完成させ、強化と昇華・超越を繰り返して数値を伸ばしていくインフレ系クリック・放置ゲーム。",
       "pageIcon": "https://arata-a3.github.io/DbdEvolution/apple-touch-icon.png"
@@ -131,15 +131,15 @@
       "repo": "GranblueGuide",
       "name": "グラブルガイド",
       "description": "グラブルの初心者～中級者が、次に何をすればよいかを用語少なめで1歩ずつ確かめられる攻略ページ。",
-      "icon": "https://arata-a3.github.io/GranblueGuide/apple-touch-icon.png?v=2.2",
+      "icon": "https://arata-a3.github.io/GranblueGuide/apple-touch-icon.png?v=2.3",
       "category": "companion",
       "dev": false,
       "url": "https://arata-a3.github.io/GranblueGuide/",
       "created": "2026-11-29T10:27:29Z",
-      "updated": "2026-12-18T10:29:31Z",
+      "updated": "2026-12-18T14:10:19Z",
       "title": "グラブルガイド",
       "pageDescription": "グラブルの初心者～中級者が、次に何をすればよいかを用語少なめで1歩ずつ確かめられる攻略ページ。",
-      "pageIcon": "https://arata-a3.github.io/GranblueGuide/apple-touch-icon.png?v=2.2"
+      "pageIcon": "https://arata-a3.github.io/GranblueGuide/apple-touch-icon.png?v=2.3"
     },
     {
       "repo": "ImageCompressor",
@@ -178,7 +178,7 @@
       "dev": true,
       "url": "https://arata-a3.github.io/LifeJourney/",
       "created": "2026-12-11T14:58:20Z",
-      "updated": "2026-12-11T17:43:07Z",
+      "updated": "2026-12-18T14:10:21Z",
       "title": "LifeJourney",
       "pageDescription": "時間の使い方と人とのつながりで人生が変わっていく、ブラウザで遊ぶ人生シミュレーションゲーム。",
       "pageIcon": "https://arata-a3.github.io/LifeJourney/apple-touch-icon.png"
@@ -192,7 +192,7 @@
       "dev": true,
       "url": "https://arata-a3.github.io/LifeMaker/",
       "created": "2026-11-15T18:49:16Z",
-      "updated": "2026-11-29T15:21:38Z",
+      "updated": "2026-12-18T14:10:23Z",
       "title": "LifeMaker",
       "pageDescription": "スマホで遊ぶ模様替えゲーム。家具を置いて部屋を作り、住人との暮らしを楽しもう。",
       "pageIcon": "https://arata-a3.github.io/LifeMaker/apple-touch-icon.png"
@@ -220,7 +220,7 @@
       "dev": false,
       "url": "https://arata-a3.github.io/LuckyRoulette/",
       "created": "2026-11-10T18:18:08Z",
-      "updated": "2026-12-18T10:29:40Z",
+      "updated": "2026-12-18T14:10:25Z",
       "title": "ルーレット",
       "pageDescription": "自分で設定した項目の中からルーレットで1つを選ぶアプリ",
       "pageIcon": "https://arata-a3.github.io/LuckyRoulette/apple-touch-icon.png"
@@ -248,7 +248,7 @@
       "dev": true,
       "url": "https://arata-a3.github.io/MiniGameBox/",
       "created": "2026-11-27T17:12:18Z",
-      "updated": "2026-12-18T10:29:46Z",
+      "updated": "2026-12-18T14:10:30Z",
       "title": "ミニゲームBOX",
       "pageDescription": "スマホのブラウザで遊べる、小さなゲームセンター。メダル落とし・宝さがし・ハイ＆ロー・クレーン。遊ぶほど台が改装され、店がにぎやかになっていく。",
       "pageIcon": "https://arata-a3.github.io/MiniGameBox/apple-touch-icon.png"
@@ -257,15 +257,15 @@
       "repo": "MoFuMoFarm",
       "name": "モフモファーム",
       "description": "突然現れたダンジョンに巻き込まれ、武器を拾って鍛え、レイドに挑んで最強を目指すゲーム。",
-      "icon": "https://arata-a3.github.io/MoFuMoFarm/apple-touch-icon.png?v=2.1",
+      "icon": "https://arata-a3.github.io/MoFuMoFarm/apple-touch-icon.png?v=3.5",
       "category": "game",
       "dev": false,
       "url": "https://arata-a3.github.io/MoFuMoFarm/",
       "created": "2026-12-17T09:24:44Z",
-      "updated": "2026-12-18T10:29:49Z",
+      "updated": "2026-12-18T21:08:07Z",
       "title": "モフモファーム",
       "pageDescription": "突然現れたダンジョンに巻き込まれ、武器を拾って鍛え、レイドに挑んで最強を目指すゲーム。",
-      "pageIcon": "https://arata-a3.github.io/MoFuMoFarm/apple-touch-icon.png?v=2.1"
+      "pageIcon": "https://arata-a3.github.io/MoFuMoFarm/apple-touch-icon.png?v=3.5"
     },
     {
       "repo": "Nagareboshi",
@@ -276,7 +276,7 @@
       "dev": false,
       "url": "https://arata-a3.github.io/Nagareboshi/",
       "created": "2026-10-06T14:02:14Z",
-      "updated": "2026-11-30T19:58:26Z",
+      "updated": "2026-12-18T14:10:32Z",
       "title": "星屑の観測者",
       "pageDescription": "夜空を横切る流れ星を捕まえて星屑を集め、星座を復元していく放置系クリッカーゲーム。",
       "pageIcon": "https://arata-a3.github.io/Nagareboshi/apple-touch-icon.png"
@@ -304,7 +304,7 @@
       "dev": false,
       "url": "https://arata-a3.github.io/RandomNameMaker/",
       "created": "2026-11-10T06:20:08Z",
-      "updated": "2026-12-18T10:35:41Z",
+      "updated": "2026-12-18T14:10:35Z",
       "title": "ランダムネーム",
       "pageDescription": "名前・文字列・言葉・4コマのネタをランダムに作るツール",
       "pageIcon": "https://arata-a3.github.io/RandomNameMaker/icons/apple-touch-icon.png"
