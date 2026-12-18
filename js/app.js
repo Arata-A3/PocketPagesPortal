@@ -1,6 +1,6 @@
 'use strict';
 
-const APP_VERSION = '1.9';
+const APP_VERSION = '1.10';
 const ICON_CACHE = 'ppp-icons'; // sw.js と同じ名前
 const VIEW_KEY = 'ppp.view';
 const SORT_KEY = 'ppp.sort';

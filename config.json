@@ -27,7 +27,7 @@
       "category": "game"
     },
     "FusionIncremental": {
-      "name": "Fusion Core",
+      "name": "FUSION CORE",
       "category": "game"
     },
     "LifeMaker": {
@@ -65,11 +65,11 @@
       "category": "tool"
     },
     "MenuPlanner": {
-      "name": "献立メーカー",
+      "name": "今日の献立",
       "category": "tool"
     },
     "RandomNameMaker": {
-      "name": "名前メーカー",
+      "name": "ランダムネーム",
       "category": "tool"
     },
     "SimpleCounter": {
@@ -90,7 +90,7 @@
       "dev": true
     },
     "TierListMaker": {
-      "name": "ティアリスト",
+      "name": "ティアメーカー",
       "category": "tool"
     },
     "AddMultiply": {
