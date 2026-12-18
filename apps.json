@@ -3,7 +3,7 @@
   "apps": [
     {
       "repo": "AddAll",
-      "name": "アドオール",
+      "name": "AddAll",
       "description": "小石を拾ってマナにほどき、町の人と過ごしながら、少しずつ完璧に近づいていく錬金術の放置ゲーム。",
       "icon": "https://arata-a3.github.io/AddAll/apple-touch-icon.png",
       "category": "game",
@@ -17,7 +17,7 @@
     },
     {
       "repo": "AddMultiply",
-      "name": "アドマルチ",
+      "name": "AddMultiply",
       "description": "倍率をそろえて上げ、数字のカードと + × で式を組み、環境の違う惑星を並べ、塔を建てる。考えるほど速く、エネルギーが果てしなく大きくなる放置ゲーム。",
       "icon": "https://arata-a3.github.io/AddMultiply/apple-touch-icon.png",
       "category": "game",
@@ -45,7 +45,7 @@
     },
     {
       "repo": "AquaNetwork",
-      "name": "アクアネット",
+      "name": "AquaNet",
       "description": "標高に沿って水路を引き、水を都市へ届けて人口を増やしていくブラウザゲーム。",
       "icon": "https://arata-a3.github.io/AquaNetwork/apple-touch-icon.png",
       "category": "game",
@@ -59,7 +59,7 @@
     },
     {
       "repo": "BreakforgeRPG",
-      "name": "ブレイクRPG",
+      "name": "Breakforge",
       "description": "武器を使い潰して壊すたびに、壊した仲間が永久に強くなっていく王道ファンタジーRPGのゲーム。",
       "icon": "https://arata-a3.github.io/BreakforgeRPG/apple-touch-icon.png",
       "category": "game",
@@ -87,7 +87,7 @@
     },
     {
       "repo": "DbdEvolution",
-      "name": "DbD進化",
+      "name": "DbD Evo",
       "description": "修理ゲージを溜めて発電機を完成させ、強化と昇華・超越を繰り返して数値を伸ばしていくインフレ系クリック・放置ゲーム。",
       "icon": "https://arata-a3.github.io/DbdEvolution/apple-touch-icon.png",
       "category": "game",
@@ -101,7 +101,7 @@
     },
     {
       "repo": "DiceAcademy",
-      "name": "ダイス学園",
+      "name": "勇者学園",
       "description": "勇者養成学校の教官になって、サイコロ札で暦を進めながら見習い勇者を育てる双六育成シミュレーション。",
       "icon": "https://arata-a3.github.io/DiceAcademy/apple-touch-icon.png",
       "category": "game",
@@ -115,7 +115,7 @@
     },
     {
       "repo": "FusionIncremental",
-      "name": "融合コア",
+      "name": "Fusion Core",
       "description": "魔導コアを製造して合成を繰り返し、エネルギーを極限まで高めていくインクリメンタルゲーム。",
       "icon": "https://arata-a3.github.io/FusionIncremental/apple-touch-icon.png",
       "category": "game",
@@ -129,7 +129,7 @@
     },
     {
       "repo": "GranblueGuide",
-      "name": "グラブル指南",
+      "name": "グラブルガイド",
       "description": "グラブルの初心者～中級者が、次に何をすればよいかを用語少なめで1歩ずつ確かめられる攻略ページ。",
       "icon": "https://arata-a3.github.io/GranblueGuide/apple-touch-icon.png?v=2.1",
       "category": "companion",
@@ -171,7 +171,7 @@
     },
     {
       "repo": "LifeJourney",
-      "name": "人生の旅",
+      "name": "LifeJourney",
       "description": "時間の使い方と人とのつながりで人生が変わっていく、ブラウザで遊ぶ人生シミュレーションゲーム。",
       "icon": "https://arata-a3.github.io/LifeJourney/apple-touch-icon.png",
       "category": "game",
@@ -185,7 +185,7 @@
     },
     {
       "repo": "LifeMaker",
-      "name": "ライフメーカー",
+      "name": "LifeMaker",
       "description": "スマホで遊ぶ模様替えゲーム。家具を置いて部屋を作り、住人との暮らしを楽しもう。",
       "icon": "https://arata-a3.github.io/LifeMaker/apple-touch-icon.png",
       "category": "game",
@@ -199,7 +199,7 @@
     },
     {
       "repo": "LolBuildLab",
-      "name": "LoLビルド研",
+      "name": "LolBuildLab",
       "description": "League of Legends のビルドを計算で総当たりし、思いがけない強いビルドを探すツール。",
       "icon": "https://arata-a3.github.io/LolBuildLab/apple-touch-icon.png",
       "category": "companion",
@@ -241,7 +241,7 @@
     },
     {
       "repo": "MiniGameBox",
-      "name": "ミニゲーム箱",
+      "name": "ミニゲームBOX",
       "description": "スマホのブラウザで遊べる、小さなゲームセンター。メダル落とし・宝さがし・ハイ＆ロー・クレーン。遊ぶほど台が改装され、店がにぎやかになっていく。",
       "icon": "https://arata-a3.github.io/MiniGameBox/apple-touch-icon.png",
       "category": "game",
@@ -297,7 +297,7 @@
     },
     {
       "repo": "RandomNameMaker",
-      "name": "ランダム生成",
+      "name": "名前メーカー",
       "description": "名前・文字列・言葉・4コマのネタをランダムに作るツール",
       "icon": "https://arata-a3.github.io/RandomNameMaker/icons/apple-touch-icon.png",
       "category": "tool",
@@ -311,7 +311,7 @@
     },
     {
       "repo": "RankUp",
-      "name": "ランクアップ",
+      "name": "RANK UP",
       "description": "トランプを 5×5 に並べ、縦と横でポーカーの役をそろえて高得点をねらうゲーム。",
       "icon": "https://arata-a3.github.io/RankUp/apple-touch-icon.png",
       "category": "game",
@@ -339,7 +339,7 @@
     },
     {
       "repo": "TierListMaker",
-      "name": "ティア表作成",
+      "name": "ティアリスト",
       "description": "画像や名前のアイテムを指で動かして、S/A/B のランク表を作れるアプリ。",
       "icon": "https://arata-a3.github.io/TierListMaker/apple-touch-icon.png",
       "category": "tool",
@@ -353,7 +353,7 @@
     },
     {
       "repo": "TimelyBus",
-      "name": "バス時刻表",
+      "name": "徳島バス時刻表",
       "description": "徳島バスの時刻表（PDF）をスマホで見やすく表示し、次のバスまでの残り時間をカウントダウンするアプリ。",
       "icon": "https://arata-a3.github.io/TimelyBus/icon.png",
       "category": "tool",
@@ -367,7 +367,7 @@
     },
     {
       "repo": "UmaGame",
-      "name": "競馬ゲーム",
+      "name": "UmaGame",
       "description": "出馬表と過去のレース結果を見て馬券を買い、レースの結果で所持金を増やしていく競馬ゲーム。",
       "icon": "https://arata-a3.github.io/UmaGame/assets/icon.jpeg",
       "category": "game",
