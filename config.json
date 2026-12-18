@@ -5,38 +5,38 @@
   ],
   "apps": {
     "AddAll": {
-      "name": "アドオール",
+      "name": "AddAll",
       "category": "game"
     },
     "BreakforgeRPG": {
-      "name": "ブレイクRPG",
+      "name": "Breakforge",
       "category": "game",
       "dev": true
     },
     "AquaNetwork": {
-      "name": "アクアネット",
+      "name": "AquaNet",
       "category": "game",
       "dev": true
     },
     "DbdEvolution": {
-      "name": "DbD進化",
+      "name": "DbD Evo",
       "category": "game"
     },
     "DiceAcademy": {
-      "name": "ダイス学園",
+      "name": "勇者学園",
       "category": "game"
     },
     "FusionIncremental": {
-      "name": "融合コア",
+      "name": "Fusion Core",
       "category": "game"
     },
     "LifeMaker": {
-      "name": "ライフメーカー",
+      "name": "LifeMaker",
       "category": "game",
       "dev": true
     },
     "MiniGameBox": {
-      "name": "ミニゲーム箱",
+      "name": "ミニゲームBOX",
       "category": "game",
       "dev": true
     },
@@ -45,7 +45,7 @@
       "category": "game"
     },
     "UmaGame": {
-      "name": "競馬ゲーム",
+      "name": "UmaGame",
       "category": "game"
     },
     "LargeTextApp": {
@@ -53,7 +53,7 @@
       "category": "tool"
     },
     "GranblueGuide": {
-      "name": "グラブル指南",
+      "name": "グラブルガイド",
       "category": "companion"
     },
     "AnimalCrossingGuide": {
@@ -69,7 +69,7 @@
       "category": "tool"
     },
     "RandomNameMaker": {
-      "name": "ランダム生成",
+      "name": "名前メーカー",
       "category": "tool"
     },
     "SimpleCounter": {
@@ -81,20 +81,20 @@
       "category": "tool"
     },
     "TimelyBus": {
-      "name": "バス時刻表",
+      "name": "徳島バス時刻表",
       "category": "tool"
     },
     "RankUp": {
-      "name": "ランクアップ",
+      "name": "RANK UP",
       "category": "game",
       "dev": true
     },
     "TierListMaker": {
-      "name": "ティア表作成",
+      "name": "ティアリスト",
       "category": "tool"
     },
     "AddMultiply": {
-      "name": "アドマルチ",
+      "name": "AddMultiply",
       "category": "game"
     },
     "NpcCoopGame": {
@@ -103,7 +103,7 @@
       "dev": true
     },
     "LifeJourney": {
-      "name": "人生の旅",
+      "name": "LifeJourney",
       "category": "game",
       "dev": true
     },
@@ -112,7 +112,7 @@
       "category": "companion"
     },
     "LolBuildLab": {
-      "name": "LoLビルド研",
+      "name": "LolBuildLab",
       "category": "companion",
       "dev": true
     },
