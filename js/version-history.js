@@ -2,8 +2,8 @@
 // 使い方: <script src="version-history.js?v=X.Y"></script> を読み込み、
 //   VersionHistory.attach(版を表示している要素, 'version.json');
 // version.json の形: { "version": "1.2", "history": [{ "version", "date", "changes": [...] }] }（新しいものが先頭）
-//   changes の項目は文字列。「〜を追加」「〜に変更」「〜を修正」で終わると種類の札が付く。
-//   終わり方で決まらない項目は { "type": "追加" | "変更" | "修正", "text": "..." } と書くと札が付く。
+//   changes の項目は文字列。「〜を追加」「〜に変更」「〜を修正」で終わると、その種類の札が付く。
+//   終わり方で決まらない項目は { "type": "追加" | "変更" | "修正", "text": "..." } と書く。書かなければ「その他」の札が付く。
 // 一覧は日付ごとにまとめ、「軽微な修正」「バグ修正」だけの版は 1 行にまとめる。上のボタンで種類を絞り込める。
 (function () {
     'use strict';
@@ -28,12 +28,12 @@
 .vh-t-add { background: #2e7d4f; }
 .vh-t-chg { background: #3d5fa8; }
 .vh-t-fix { background: #8a5a2b; }
-.vh-dot { flex: none; width: 1.2em; text-align: center; opacity: .6; }
+.vh-t-etc { background: #6b6b78; }
 .vh-minor { margin: 6px 0 0; font-size: 12px; opacity: .6; }
 .vh-empty { margin: 24px 0; text-align: center; opacity: .6; font-size: 13px; }
 .vh-link { cursor: pointer; }`;
-    const KINDS = [['all', 'すべて'], ['追加', '追加'], ['変更', '変更'], ['修正', '修正']];
-    const TAG_CLASS = { '追加': 'vh-t-add', '変更': 'vh-t-chg', '修正': 'vh-t-fix' };
+    const KINDS = [['all', 'すべて'], ['追加', '追加'], ['変更', '変更'], ['修正', '修正'], ['その他', 'その他']];
+    const TAG_CLASS = { '追加': 'vh-t-add', '変更': 'vh-t-chg', '修正': 'vh-t-fix', 'その他': 'vh-t-etc' };
     const MINOR = /^(軽微な修正|バグ修正)$/;
     const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
     let dialog = null;
@@ -47,7 +47,7 @@
         if (/追加$/.test(t)) return '追加';
         if (/変更$/.test(t)) return '変更';
         if (/修正$/.test(t)) return '修正';
-        return '';
+        return 'その他';
     }
     const isMinor = (h) => h.changes.length > 0 && h.changes.every((c) => MINOR.test(textOf(c)));
 
@@ -78,8 +78,7 @@
 
     function item(c) {
         const k = kindOf(c);
-        const head = k ? `<span class="vh-tag ${TAG_CLASS[k]}">${k}</span>` : '<span class="vh-dot" aria-hidden="true">・</span>';
-        return `<li>${head}<span>${esc(textOf(c))}</span></li>`;
+        return `<li><span class="vh-tag ${TAG_CLASS[k]}">${k}</span><span>${esc(textOf(c))}</span></li>`;
     }
 
     function render() {
