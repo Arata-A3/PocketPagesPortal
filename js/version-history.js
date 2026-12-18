@@ -3,7 +3,7 @@
 //   VersionHistory.attach(版を表示している要素, 'version.json');
 // version.json の形: { "version": "1.2", "history": [{ "version", "date", "changes": [...] }] }（新しいものが先頭）
 //   changes の項目は文字列。「〜を追加」「〜に変更」「〜を修正」で終わると、その種類の札が付く。
-//   終わり方で決まらない項目は { "type": "追加" | "変更" | "修正", "text": "..." } と書く。書かなければ「その他」の札が付く。
+//   終わり方で決まらない項目は { "type": "追加" | "変更" | "修正" | "ほか", "text": "..." } と書く。書かなければ「ほか」の札が付く。
 // 一覧は日付ごとにまとめ、「軽微な修正」「バグ修正」だけの版は 1 行にまとめる。上のボタンで種類を絞り込める。
 (function () {
     'use strict';
@@ -32,8 +32,8 @@
 .vh-minor { margin: 6px 0 0; font-size: 12px; opacity: .6; }
 .vh-empty { margin: 24px 0; text-align: center; opacity: .6; font-size: 13px; }
 .vh-link { cursor: pointer; }`;
-    const KINDS = [['all', 'すべて'], ['追加', '追加'], ['変更', '変更'], ['修正', '修正'], ['その他', 'その他']];
-    const TAG_CLASS = { '追加': 'vh-t-add', '変更': 'vh-t-chg', '修正': 'vh-t-fix', 'その他': 'vh-t-etc' };
+    const KINDS = [['all', 'すべて'], ['追加', '追加'], ['変更', '変更'], ['修正', '修正'], ['ほか', 'ほか']];
+    const TAG_CLASS = { '追加': 'vh-t-add', '変更': 'vh-t-chg', '修正': 'vh-t-fix', 'ほか': 'vh-t-etc' };
     const MINOR = /^(軽微な修正|バグ修正)$/;
     const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
     let dialog = null;
@@ -47,7 +47,7 @@
         if (/追加$/.test(t)) return '追加';
         if (/変更$/.test(t)) return '変更';
         if (/修正$/.test(t)) return '修正';
-        return 'その他';
+        return 'ほか';
     }
     const isMinor = (h) => h.changes.length > 0 && h.changes.every((c) => MINOR.test(textOf(c)));
 
