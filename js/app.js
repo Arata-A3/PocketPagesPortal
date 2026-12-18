@@ -1,6 +1,6 @@
 'use strict';
 
-const APP_VERSION = '1.11';
+const APP_VERSION = '1.12';
 const ICON_CACHE = 'ppp-icons'; // sw.js と同じ名前
 const VIEW_KEY = 'ppp.view';
 const SORT_KEY = 'ppp.sort';
@@ -285,25 +285,10 @@ async function refresh() {
   }
 }
 
-async function openHistory() {
-  const dlg = $('history');
-  const body = $('history-body');
-  body.textContent = '読み込み中…';
-  dlg.showModal();
-  try {
-    const res = await fetch(`version.json?v=${APP_VERSION}`, { cache: 'no-cache' });
-    const data = await res.json();
-    body.innerHTML = data.history.map((h) =>
-      `<h3>v${esc(h.version)}<span>${esc(h.date)}</span></h3><ul>${h.changes.map((c) => `<li>${esc(c)}</li>`).join('')}</ul>`
-    ).join('');
-  } catch (_) {
-    body.textContent = '変更の記録を読み込めませんでした。';
-  }
-}
-
 function init() {
   fillIcons();
   $('app-version').textContent = `v${APP_VERSION}`;
+  VersionHistory.attach($('app-version'), `version.json?v=${APP_VERSION}`);
   state.view = loadView();
   document.querySelectorAll('.view-switch button').forEach((b) => {
     b.setAttribute('aria-pressed', String(b.dataset.view === state.view));
@@ -321,11 +306,7 @@ function init() {
   input.addEventListener('keydown', (e) => { if (e.key === 'Enter') input.blur(); });
   $('search-clear').addEventListener('click', () => { input.value = ''; state.query = ''; render(); input.focus(); });
 
-  $('app-version').addEventListener('click', openHistory);
   $('refresh').addEventListener('click', refresh);
-  const dlg = $('history');
-  dlg.querySelector('.history-close').addEventListener('click', () => dlg.close());
-  dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
 
   // オフラインで開けないアプリは、押しても移らずに理由を出す
   $('apps').addEventListener('click', (e) => {
