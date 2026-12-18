@@ -129,16 +129,9 @@ h1 { font-size: 22px; font-weight: 700; letter-spacing: 0.01em; }
 .version { font-size: 12px; color: var(--text-sub); padding: 6px 10px; border-radius: 8px; }
 .version:hover { background: var(--glass); }
 
-/* 変更の記録 */
-.history { margin: auto; width: min(92vw, 440px); max-height: 80dvh; border: none; border-radius: 16px; padding: 0; background: var(--card); color: var(--card-text); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3); }
-.history::backdrop { background: rgba(20, 10, 60, 0.45); }
-.history-head { display: flex; align-items: center; justify-content: space-between; padding: 14px 10px 10px 18px; border-bottom: 1px solid var(--card-line); }
-.history-head h2 { font-size: 16px; }
-.history-close { width: 36px; height: 36px; display: grid; place-items: center; border-radius: 8px; color: var(--card-sub); }
-.history-body { padding: 8px 18px 18px; overflow-y: auto; max-height: calc(80dvh - 60px); }
-.history-body h3 { font-size: 14px; margin-top: 12px; }
-.history-body h3 span { font-weight: 400; color: var(--card-sub); font-size: 12px; margin-left: 6px; }
-.history-body ul { padding-left: 1.2em; margin-top: 4px; font-size: 13px; line-height: 1.6; }
+/* 変更の記録（js/version-history.js の色をこの画面に合わせる） */
+.vh-dialog { --panel: var(--card); --text: var(--card-text); --line: rgba(255, 255, 255, 0.12); --surface: var(--card-press); }
+dialog.vh-dialog::backdrop { background: rgba(20, 10, 60, 0.45); }
 
 @media (max-width: 359px) {
   .tile .app-icon { width: 52px; height: 52px; border-radius: 13px; }

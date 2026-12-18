@@ -1,6 +1,6 @@
 # PocketPagesPortal（PPP）
 
-開く: https://arata-a3.github.io/PocketPagesPortal/ （画面の下に今の版 v1.11 を出している。押すと変更の記録）
+開く: https://arata-a3.github.io/PocketPagesPortal/ （画面の下に今の版 v1.12 を出している。押すと変更の記録）
 
 GitHub Pages で公開しているアプリ・ゲーム・ツールの入口になるポータル（PWA）。スマホのホーム画面に追加して、ここから各アプリを開けるようにする。
 
