@@ -115,7 +115,7 @@
     },
     {
       "repo": "FusionIncremental",
-      "name": "Fusion Core",
+      "name": "FUSION CORE",
       "description": "魔導コアを製造して合成を繰り返し、エネルギーを極限まで高めていくインクリメンタルゲーム。",
       "icon": "https://arata-a3.github.io/FusionIncremental/apple-touch-icon.png",
       "category": "game",
@@ -131,15 +131,15 @@
       "repo": "GranblueGuide",
       "name": "グラブルガイド",
       "description": "グラブルの初心者～中級者が、次に何をすればよいかを用語少なめで1歩ずつ確かめられる攻略ページ。",
-      "icon": "https://arata-a3.github.io/GranblueGuide/apple-touch-icon.png?v=2.1",
+      "icon": "https://arata-a3.github.io/GranblueGuide/apple-touch-icon.png?v=2.2",
       "category": "companion",
       "dev": false,
       "url": "https://arata-a3.github.io/GranblueGuide/",
       "created": "2026-11-29T10:27:29Z",
       "updated": "2026-12-18T10:29:31Z",
-      "title": "グラブル次の一歩ガイド",
+      "title": "グラブルガイド",
       "pageDescription": "グラブルの初心者～中級者が、次に何をすればよいかを用語少なめで1歩ずつ確かめられる攻略ページ。",
-      "pageIcon": "https://arata-a3.github.io/GranblueGuide/apple-touch-icon.png?v=2.1"
+      "pageIcon": "https://arata-a3.github.io/GranblueGuide/apple-touch-icon.png?v=2.2"
     },
     {
       "repo": "ImageCompressor",
@@ -165,7 +165,7 @@
       "url": "https://arata-a3.github.io/LargeTextApp/",
       "created": "2026-02-04T14:39:12Z",
       "updated": "2026-12-18T10:29:37Z",
-      "title": "大文字表示アプリ",
+      "title": "大文字表示",
       "pageDescription": "入力した文字を画面いっぱいに大きく表示して、相手に見せるためのアプリ",
       "pageIcon": "https://arata-a3.github.io/LargeTextApp/icon-192.png?v=2"
     },
@@ -221,13 +221,13 @@
       "url": "https://arata-a3.github.io/LuckyRoulette/",
       "created": "2026-11-10T18:18:08Z",
       "updated": "2026-12-18T10:29:40Z",
-      "title": "LuckyRoulette",
+      "title": "ルーレット",
       "pageDescription": "自分で設定した項目の中からルーレットで1つを選ぶアプリ",
       "pageIcon": "https://arata-a3.github.io/LuckyRoulette/apple-touch-icon.png"
     },
     {
       "repo": "MenuPlanner",
-      "name": "献立メーカー",
+      "name": "今日の献立",
       "description": "冷蔵庫の材料、ルーレット、気分の質問、最近の食事と栄養バランスから、今日の献立を決めるアプリ。",
       "icon": "https://arata-a3.github.io/MenuPlanner/icon.png",
       "category": "tool",
@@ -235,7 +235,7 @@
       "url": "https://arata-a3.github.io/MenuPlanner/",
       "created": "2026-03-15T12:11:33Z",
       "updated": "2026-12-18T10:29:43Z",
-      "title": "今日の献立メーカー",
+      "title": "今日の献立",
       "pageDescription": "冷蔵庫の材料、ルーレット、気分の質問、最近の食事と栄養バランスから、今日の献立を決めるアプリ。",
       "pageIcon": "https://arata-a3.github.io/MenuPlanner/icon.png"
     },
@@ -249,7 +249,7 @@
       "url": "https://arata-a3.github.io/MiniGameBox/",
       "created": "2026-11-27T17:12:18Z",
       "updated": "2026-12-18T10:29:46Z",
-      "title": "ミニゲームボックス",
+      "title": "ミニゲームBOX",
       "pageDescription": "スマホのブラウザで遊べる、小さなゲームセンター。メダル落とし・宝さがし・ハイ＆ロー・クレーン。遊ぶほど台が改装され、店がにぎやかになっていく。",
       "pageIcon": "https://arata-a3.github.io/MiniGameBox/apple-touch-icon.png"
     },
@@ -257,15 +257,15 @@
       "repo": "MoFuMoFarm",
       "name": "モフモファーム",
       "description": "突然現れたダンジョンに巻き込まれ、武器を拾って鍛え、レイドに挑んで最強を目指すゲーム。",
-      "icon": "https://arata-a3.github.io/MoFuMoFarm/apple-touch-icon.png?v=2.0",
+      "icon": "https://arata-a3.github.io/MoFuMoFarm/apple-touch-icon.png?v=2.1",
       "category": "game",
       "dev": false,
       "url": "https://arata-a3.github.io/MoFuMoFarm/",
       "created": "2026-12-17T09:24:44Z",
       "updated": "2026-12-18T10:29:49Z",
-      "title": "MoFuMoFarm",
+      "title": "モフモファーム",
       "pageDescription": "突然現れたダンジョンに巻き込まれ、武器を拾って鍛え、レイドに挑んで最強を目指すゲーム。",
-      "pageIcon": "https://arata-a3.github.io/MoFuMoFarm/apple-touch-icon.png?v=2.0"
+      "pageIcon": "https://arata-a3.github.io/MoFuMoFarm/apple-touch-icon.png?v=2.1"
     },
     {
       "repo": "Nagareboshi",
@@ -297,7 +297,7 @@
     },
     {
       "repo": "RandomNameMaker",
-      "name": "名前メーカー",
+      "name": "ランダムネーム",
       "description": "名前・文字列・言葉・4コマのネタをランダムに作るツール",
       "icon": "https://arata-a3.github.io/RandomNameMaker/icons/apple-touch-icon.png",
       "category": "tool",
@@ -305,7 +305,7 @@
       "url": "https://arata-a3.github.io/RandomNameMaker/",
       "created": "2026-11-10T06:20:08Z",
       "updated": "2026-12-18T10:29:52Z",
-      "title": "RandomNameMaker",
+      "title": "ランダムネーム",
       "pageDescription": "名前・文字列・言葉・4コマのネタをランダムに作るツール",
       "pageIcon": "https://arata-a3.github.io/RandomNameMaker/icons/apple-touch-icon.png"
     },
@@ -333,13 +333,13 @@
       "url": "https://arata-a3.github.io/SimpleCounter/",
       "created": "2026-03-05T20:23:00Z",
       "updated": "2026-12-18T10:29:55Z",
-      "title": "Simple Counter",
+      "title": "カウンター",
       "pageDescription": "ボタンで数を 1 ずつ増やしたり減らしたりできる、シンプルなカウンター。",
       "pageIcon": "https://arata-a3.github.io/SimpleCounter/apple-touch-icon.png"
     },
     {
       "repo": "TierListMaker",
-      "name": "ティアリスト",
+      "name": "ティアメーカー",
       "description": "画像や名前のアイテムを指で動かして、S/A/B のランク表を作れるアプリ。",
       "icon": "https://arata-a3.github.io/TierListMaker/apple-touch-icon.png",
       "category": "tool",
@@ -347,7 +347,7 @@
       "url": "https://arata-a3.github.io/TierListMaker/",
       "created": "2026-12-08T10:52:24Z",
       "updated": "2026-12-18T10:29:58Z",
-      "title": "TierListMaker",
+      "title": "ティアメーカー",
       "pageDescription": "画像や名前のアイテムを指で動かして、S/A/B のランク表を作れるアプリ。",
       "pageIcon": "https://arata-a3.github.io/TierListMaker/apple-touch-icon.png"
     },
@@ -361,7 +361,7 @@
       "url": "https://arata-a3.github.io/TimelyBus/",
       "created": "2026-03-04T18:44:03Z",
       "updated": "2026-12-18T10:30:01Z",
-      "title": "TimelyBus",
+      "title": "徳島バス時刻表",
       "pageDescription": "徳島バスの時刻表（PDF）をスマホで見やすく表示し、次のバスまでの残り時間をカウントダウンするアプリ。",
       "pageIcon": "https://arata-a3.github.io/TimelyBus/icon.png"
     },
