@@ -5,92 +5,119 @@
   ],
   "apps": {
     "AddAll": {
+      "name": "アドオール",
       "category": "game"
     },
     "BreakforgeRPG": {
+      "name": "ブレイクRPG",
       "category": "game",
       "dev": true
     },
     "AquaNetwork": {
+      "name": "アクアネット",
       "category": "game",
       "dev": true
     },
     "DbdEvolution": {
+      "name": "DbD進化",
       "category": "game"
     },
     "DiceAcademy": {
+      "name": "ダイス学園",
       "category": "game"
     },
     "FusionIncremental": {
+      "name": "融合コア",
       "category": "game"
     },
     "LifeMaker": {
+      "name": "ライフメーカー",
       "category": "game",
       "dev": true
     },
     "MiniGameBox": {
+      "name": "ミニゲーム箱",
       "category": "game",
       "dev": true
     },
     "Nagareboshi": {
+      "name": "星屑の観測者",
       "category": "game"
     },
     "UmaGame": {
+      "name": "競馬ゲーム",
       "category": "game"
     },
     "LargeTextApp": {
+      "name": "大文字表示",
       "category": "tool"
     },
     "GranblueGuide": {
+      "name": "グラブル指南",
       "category": "companion"
     },
     "AnimalCrossingGuide": {
+      "name": "あつ森コンプ帳",
       "category": "companion"
     },
     "LuckyRoulette": {
+      "name": "ルーレット",
       "category": "tool"
     },
     "MenuPlanner": {
+      "name": "献立メーカー",
       "category": "tool"
     },
     "RandomNameMaker": {
+      "name": "ランダム生成",
       "category": "tool"
     },
     "SimpleCounter": {
+      "name": "カウンター",
       "category": "tool"
     },
     "ImageCompressor": {
+      "name": "画像圧縮",
       "category": "tool"
     },
     "TimelyBus": {
+      "name": "バス時刻表",
       "category": "tool"
     },
     "RankUp": {
+      "name": "ランクアップ",
       "category": "game",
       "dev": true
     },
     "TierListMaker": {
+      "name": "ティア表作成",
       "category": "tool"
     },
     "AddMultiply": {
+      "name": "アドマルチ",
       "category": "game"
     },
     "NpcCoopGame": {
+      "name": "相棒と魔物の巣",
       "category": "game",
       "dev": true
     },
     "LifeJourney": {
+      "name": "人生の旅",
       "category": "game",
       "dev": true
     },
     "DailyLoginLog": {
+      "name": "デイリーログ",
       "category": "companion"
     },
     "LolBuildLab": {
+      "name": "LoLビルド研",
       "category": "companion",
       "dev": true
     },
     "MoFuMoFarm": {
+      "name": "モフモファーム",
       "category": "game"
     }
   }
