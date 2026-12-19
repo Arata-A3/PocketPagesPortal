@@ -142,6 +142,20 @@
       "pageIcon": "https://arata-a3.github.io/GranblueGuide/apple-touch-icon.png?v=2.3"
     },
     {
+      "repo": "HeartLine",
+      "name": "HeartLine",
+      "description": "王都の配達人になって、通信石で町の人と言葉を交わし、恋をするゲーム。",
+      "icon": "https://arata-a3.github.io/HeartLine/apple-touch-icon.png",
+      "category": "game",
+      "dev": false,
+      "url": "https://arata-a3.github.io/HeartLine/",
+      "created": "2026-12-19T02:09:02Z",
+      "updated": "2026-12-19T02:33:29Z",
+      "title": "HeartLine",
+      "pageDescription": "王都の配達人になって、通信石で町の人と言葉を交わし、恋をするゲーム。",
+      "pageIcon": "https://arata-a3.github.io/HeartLine/apple-touch-icon.png"
+    },
+    {
       "repo": "ImageCompressor",
       "name": "画像圧縮",
       "description": "画像を選ぶだけで、大きさや形式を変えてファイルサイズを小さくし、保存できるツール。",
@@ -257,15 +271,15 @@
       "repo": "MoFuMoFarm",
       "name": "モフモファーム",
       "description": "突然現れたダンジョンに巻き込まれ、武器を拾って鍛え、レイドに挑んで最強を目指すゲーム。",
-      "icon": "https://arata-a3.github.io/MoFuMoFarm/apple-touch-icon.png?v=3.5",
+      "icon": "https://arata-a3.github.io/MoFuMoFarm/apple-touch-icon.png?v=3.26",
       "category": "game",
       "dev": false,
       "url": "https://arata-a3.github.io/MoFuMoFarm/",
       "created": "2026-12-17T09:24:44Z",
-      "updated": "2026-12-18T21:08:07Z",
+      "updated": "2026-12-19T00:47:37Z",
       "title": "モフモファーム",
       "pageDescription": "突然現れたダンジョンに巻き込まれ、武器を拾って鍛え、レイドに挑んで最強を目指すゲーム。",
-      "pageIcon": "https://arata-a3.github.io/MoFuMoFarm/apple-touch-icon.png?v=3.5"
+      "pageIcon": "https://arata-a3.github.io/MoFuMoFarm/apple-touch-icon.png?v=3.26"
     },
     {
       "repo": "Nagareboshi",
@@ -284,15 +298,15 @@
     {
       "repo": "NpcCoopGame",
       "name": "相棒と魔物の巣",
-      "description": "相棒のお嬢様騎士ロゼッタと相談しながら、魔物の巣を落とす協力ターン制の戦略ゲーム。",
+      "description": "相棒のお嬢様騎士ロゼッタと声をかけ合い、札を出し合って魔物の巣を落とす協力カードゲーム。",
       "icon": "https://arata-a3.github.io/NpcCoopGame/apple-touch-icon.png",
       "category": "game",
       "dev": true,
       "url": "https://arata-a3.github.io/NpcCoopGame/",
       "created": "2026-12-10T00:47:49Z",
-      "updated": "2026-12-10T18:40:42Z",
+      "updated": "2026-12-18T23:46:31Z",
       "title": "相棒と魔物の巣",
-      "pageDescription": "相棒のお嬢様騎士ロゼッタと相談しながら、魔物の巣を落とす協力ターン制の戦略ゲーム。",
+      "pageDescription": "相棒のお嬢様騎士ロゼッタと声をかけ合い、札を出し合って魔物の巣を落とす協力カードゲーム。",
       "pageIcon": "https://arata-a3.github.io/NpcCoopGame/apple-touch-icon.png"
     },
     {
