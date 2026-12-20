@@ -80,7 +80,7 @@
       "dev": false,
       "url": "https://arata-a3.github.io/DailyLoginLog/",
       "created": "2026-12-12T23:12:55Z",
-      "updated": "2026-12-17T05:00:43Z",
+      "updated": "2026-12-20T20:08:49Z",
       "title": "デイリーログ",
       "pageDescription": "ソシャゲのログインやデイリーミッションを、ゲームごとの締め切りに合わせてチェックするアプリ。",
       "pageIcon": "https://arata-a3.github.io/DailyLoginLog/apple-touch-icon.png"
@@ -271,15 +271,15 @@
       "repo": "MoFuMoFarm",
       "name": "モフモファーム",
       "description": "突然現れたダンジョンに巻き込まれ、武器を拾って鍛え、レイドに挑んで最強を目指すゲーム。",
-      "icon": "https://arata-a3.github.io/MoFuMoFarm/apple-touch-icon.png?v=3.28",
+      "icon": "https://arata-a3.github.io/MoFuMoFarm/apple-touch-icon.png?v=3.44",
       "category": "game",
       "dev": false,
       "url": "https://arata-a3.github.io/MoFuMoFarm/",
       "created": "2026-12-17T09:24:44Z",
-      "updated": "2026-12-19T15:00:55Z",
+      "updated": "2026-12-20T21:09:52Z",
       "title": "モフモファーム",
       "pageDescription": "突然現れたダンジョンに巻き込まれ、武器を拾って鍛え、レイドに挑んで最強を目指すゲーム。",
-      "pageIcon": "https://arata-a3.github.io/MoFuMoFarm/apple-touch-icon.png?v=3.28"
+      "pageIcon": "https://arata-a3.github.io/MoFuMoFarm/apple-touch-icon.png?v=3.44"
     },
     {
       "repo": "Nagareboshi",
@@ -360,7 +360,7 @@
       "dev": false,
       "url": "https://arata-a3.github.io/TierListMaker/",
       "created": "2026-12-08T10:52:24Z",
-      "updated": "2026-12-19T18:32:04Z",
+      "updated": "2026-12-20T15:18:32Z",
       "title": "ティアメーカー",
       "pageDescription": "画像や名前のアイテムを指で動かして、S/A/B のランク表を作れるアプリ。",
       "pageIcon": "https://arata-a3.github.io/TierListMaker/apple-touch-icon.png"
