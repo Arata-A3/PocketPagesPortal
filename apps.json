@@ -1,5 +1,6 @@
 {
   "owner": "Arata-A3",
+  "pinned": [],
   "apps": [
     {
       "repo": "AddAll",
@@ -33,15 +34,15 @@
       "repo": "AnimalCrossingGuide",
       "name": "あつ森コンプ帳",
       "description": "あつ森の毎日やること・今いる生き物・図鑑・持ち物を記録して、コンプリートを目指すアプリ。",
-      "icon": "https://arata-a3.github.io/AnimalCrossingGuide/apple-touch-icon.png?v=2.72",
+      "icon": "https://arata-a3.github.io/AnimalCrossingGuide/apple-touch-icon.png?v=2.80",
       "category": "companion",
       "dev": false,
       "url": "https://arata-a3.github.io/AnimalCrossingGuide/",
       "created": "2026-11-29T20:27:58Z",
-      "updated": "2026-12-22T00:08:25Z",
+      "updated": "2026-12-22T18:49:37Z",
       "title": "あつ森コンプ帳",
       "pageDescription": "あつ森の毎日やること・今いる生き物・図鑑・持ち物を記録して、コンプリートを目指すアプリ。",
-      "pageIcon": "https://arata-a3.github.io/AnimalCrossingGuide/apple-touch-icon.png?v=2.72"
+      "pageIcon": "https://arata-a3.github.io/AnimalCrossingGuide/apple-touch-icon.png?v=2.80"
     },
     {
       "repo": "AquaNetwork",
@@ -374,7 +375,7 @@
       "dev": false,
       "url": "https://arata-a3.github.io/TimelyBus/",
       "created": "2026-03-04T18:44:03Z",
-      "updated": "2026-12-18T10:30:01Z",
+      "updated": "2026-12-22T19:47:47Z",
       "title": "徳島バス時刻表",
       "pageDescription": "徳島バスの時刻表（PDF）をスマホで見やすく表示し、次のバスまでの残り時間をカウントダウンするアプリ。",
       "pageIcon": "https://arata-a3.github.io/TimelyBus/icon.png"
