@@ -118,18 +118,18 @@
       "pageIcon": "https://arata-a3.github.io/DiceAcademy/apple-touch-icon.png"
     },
     {
-      "repo": "FusionIncremental",
+      "repo": "FusionCore",
       "name": "FUSION CORE",
       "description": "魔導コアを製造して合成を繰り返し、エネルギーを極限まで高めていくインクリメンタルゲーム。",
-      "icon": "https://arata-a3.github.io/FusionIncremental/apple-touch-icon.png",
+      "icon": "https://arata-a3.github.io/FusionCore/apple-touch-icon.png",
       "category": "game",
       "dev": false,
-      "url": "https://arata-a3.github.io/FusionIncremental/",
+      "url": "https://arata-a3.github.io/FusionCore/",
       "created": "2026-03-03T07:02:31Z",
       "updated": "2026-12-19T07:12:14Z",
       "title": "FUSION CORE",
       "pageDescription": "魔導コアを製造して合成を繰り返し、エネルギーを極限まで高めていくインクリメンタルゲーム。",
-      "pageIcon": "https://arata-a3.github.io/FusionIncremental/apple-touch-icon.png"
+      "pageIcon": "https://arata-a3.github.io/FusionCore/apple-touch-icon.png"
     },
     {
       "repo": "GranblueGuide",

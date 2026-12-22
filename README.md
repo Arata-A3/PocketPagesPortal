@@ -59,7 +59,7 @@ pagespublish スキルはこの節を見る。
 | 分類 | アプリ |
 |---|---|
 | ツール | ImageCompressor / LargeTextApp / LuckyRoulette / MenuPlanner / RandomNameMaker / SimpleCounter / TierListMaker / TimelyBus |
-| ゲーム | AddAll / AddMultiply / AquaNetwork（開発中） / BreakforgeRPG（開発中） / DbdEvolution / DiceAcademy / FusionIncremental / LifeJourney（開発中） / LifeMaker（開発中） / MiniGameBox（開発中） / Nagareboshi / NpcCoopGame（開発中） / RankUp（開発中） / UmaGame |
+| ゲーム | AddAll / AddMultiply / AquaNetwork（開発中） / BreakforgeRPG（開発中） / DbdEvolution / DiceAcademy / FusionCore / LifeJourney（開発中） / LifeMaker（開発中） / MiniGameBox（開発中） / Nagareboshi / NpcCoopGame（開発中） / RankUp（開発中） / UmaGame |
 | ゲームのおとも | AnimalCrossingGuide / DailyLoginLog / GranblueGuide / LolBuildLab（開発中） |
 
 - 2026-11-29 の点検のときにあった 13 個は、pagespublish スキルの決まり（アプリ名だけの title、description、アイコン、manifest）に合わせてある。AquaNetwork も公開したときに合わせた。
