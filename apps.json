@@ -33,15 +33,15 @@
       "repo": "AnimalCrossingGuide",
       "name": "あつ森コンプ帳",
       "description": "あつ森の毎日やること・今いる生き物・図鑑・持ち物を記録して、コンプリートを目指すアプリ。",
-      "icon": "https://arata-a3.github.io/AnimalCrossingGuide/apple-touch-icon.png?v=2.54",
+      "icon": "https://arata-a3.github.io/AnimalCrossingGuide/apple-touch-icon.png?v=2.72",
       "category": "companion",
       "dev": false,
       "url": "https://arata-a3.github.io/AnimalCrossingGuide/",
       "created": "2026-11-29T20:27:58Z",
-      "updated": "2026-12-19T06:33:29Z",
+      "updated": "2026-12-22T00:08:25Z",
       "title": "あつ森コンプ帳",
       "pageDescription": "あつ森の毎日やること・今いる生き物・図鑑・持ち物を記録して、コンプリートを目指すアプリ。",
-      "pageIcon": "https://arata-a3.github.io/AnimalCrossingGuide/apple-touch-icon.png?v=2.54"
+      "pageIcon": "https://arata-a3.github.io/AnimalCrossingGuide/apple-touch-icon.png?v=2.72"
     },
     {
       "repo": "AquaNetwork",
@@ -80,7 +80,7 @@
       "dev": false,
       "url": "https://arata-a3.github.io/DailyLoginLog/",
       "created": "2026-12-12T23:12:55Z",
-      "updated": "2026-12-20T20:08:49Z",
+      "updated": "2026-12-20T22:36:22Z",
       "title": "デイリーログ",
       "pageDescription": "ソシャゲのログインやデイリーミッションを、ゲームごとの締め切りに合わせてチェックするアプリ。",
       "pageIcon": "https://arata-a3.github.io/DailyLoginLog/apple-touch-icon.png"
@@ -150,7 +150,7 @@
       "dev": false,
       "url": "https://arata-a3.github.io/HeartLine/",
       "created": "2026-12-19T02:09:02Z",
-      "updated": "2026-12-19T06:02:23Z",
+      "updated": "2026-12-20T22:51:55Z",
       "title": "HeartLine",
       "pageDescription": "王都の配達人になって、通信石で町の人と言葉を交わし、恋をするゲーム。",
       "pageIcon": "https://arata-a3.github.io/HeartLine/apple-touch-icon.png"
@@ -271,15 +271,15 @@
       "repo": "MoFuMoFarm",
       "name": "モフモファーム",
       "description": "突然現れたダンジョンに巻き込まれ、武器を拾って鍛え、レイドに挑んで最強を目指すゲーム。",
-      "icon": "https://arata-a3.github.io/MoFuMoFarm/apple-touch-icon.png?v=3.44",
+      "icon": "https://arata-a3.github.io/MoFuMoFarm/apple-touch-icon.png?v=3.48",
       "category": "game",
       "dev": false,
       "url": "https://arata-a3.github.io/MoFuMoFarm/",
       "created": "2026-12-17T09:24:44Z",
-      "updated": "2026-12-20T21:09:52Z",
+      "updated": "2026-12-20T22:36:23Z",
       "title": "モフモファーム",
       "pageDescription": "突然現れたダンジョンに巻き込まれ、武器を拾って鍛え、レイドに挑んで最強を目指すゲーム。",
-      "pageIcon": "https://arata-a3.github.io/MoFuMoFarm/apple-touch-icon.png?v=3.44"
+      "pageIcon": "https://arata-a3.github.io/MoFuMoFarm/apple-touch-icon.png?v=3.48"
     },
     {
       "repo": "Nagareboshi",
