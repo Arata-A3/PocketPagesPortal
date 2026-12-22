@@ -17,7 +17,7 @@
   <meta property="og:url" content="https://arata-a3.github.io/PocketPagesPortal/">
   <meta property="og:image" content="https://arata-a3.github.io/PocketPagesPortal/icons/og-image.png">
   <meta name="twitter:card" content="summary">
-  <link rel="stylesheet" href="css/style.css?v=1.15">
+  <link rel="stylesheet" href="css/style.css?v=1.16">
 </head>
 <body>
   <div class="page">
@@ -50,6 +50,12 @@
     <main id="apps" class="apps view-grid" aria-live="polite"></main>
     <p id="message" class="message" hidden></p>
 
+    <dialog id="pin-menu" class="pin-menu" aria-label="アプリの固定">
+      <div id="pin-menu-app" class="pin-menu-app"></div>
+      <button type="button" id="pin-toggle" class="pin-toggle"></button>
+      <button type="button" id="pin-cancel" class="pin-cancel">やめる</button>
+    </dialog>
+
     <div id="toast" class="toast" role="status" hidden></div>
 
     <footer class="foot">
@@ -57,7 +63,7 @@
     </footer>
   </div>
 
-  <script src="js/version-history.js?v=1.15"></script>
-  <script src="js/app.js?v=1.15"></script>
+  <script src="js/version-history.js?v=1.16"></script>
+  <script src="js/app.js?v=1.16"></script>
 </body>
 </html>

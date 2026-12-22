@@ -1,10 +1,12 @@
 'use strict';
 
-const APP_VERSION = '1.15';
+const APP_VERSION = '1.16';
 const ICON_CACHE = 'ppp-icons'; // sw.js と同じ名前
 const VIEW_KEY = 'ppp.view';
 const SORT_KEY = 'ppp.sort';
 const SORTS = ['added', 'updated', 'name'];
+const PIN_KEY = 'ppp.pins'; // この端末で足した固定（add）と外した固定（remove）
+const LONG_PRESS_MS = 500;
 
 const SECTIONS = [
   { key: 'tool', label: 'ツール' },
@@ -19,6 +21,7 @@ const ICON_PATHS = {
   search: '<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>',
   close: '<path d="M6 6l12 12M18 6L6 18"/>',
   chevron: '<path d="M9 6l6 6-6 6"/>',
+  star: '<path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/>',
   refresh: '<path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v5h-5"/>',
 };
 
@@ -71,6 +74,8 @@ const state = {
   offline: false,
   unavailable: new Set(), // オフラインで開けないアプリ（repo 名）
   query: '',
+  basePins: [], // config.json の pinned（apps.json に写したもの）
+  localPins: { add: [], remove: [] },
 };
 
 const $ = (id) => document.getElementById(id);
@@ -89,6 +94,40 @@ function loadSort() {
     if (SORTS.includes(v)) return v;
   } catch (_) { /* 保存できない環境 */ }
   return 'added';
+}
+
+function loadPins() {
+  try {
+    const v = JSON.parse(localStorage.getItem(PIN_KEY) || 'null');
+    if (v && Array.isArray(v.add) && Array.isArray(v.remove)) return { add: v.add, remove: v.remove };
+  } catch (_) { /* 保存できない環境・壊れた値 */ }
+  return { add: [], remove: [] };
+}
+
+function savePins() {
+  try { localStorage.setItem(PIN_KEY, JSON.stringify(state.localPins)); } catch (_) { /* 保存できない環境 */ }
+  // ブラウザが空き容量のために保存を消さないよう頼む（効かない環境もある）
+  if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
+}
+
+// 固定したアプリ: config.json の分（外したものを除く）のあとに、この端末で足した分
+function pinnedRepos() {
+  const { add, remove } = state.localPins;
+  const list = state.basePins.filter((r) => !remove.includes(r));
+  for (const r of add) if (!list.includes(r)) list.push(r);
+  return list.filter((r) => state.apps.some((a) => a.repo === r));
+}
+
+function togglePin(repo) {
+  const p = state.localPins;
+  const pinned = pinnedRepos().includes(repo);
+  p.add = p.add.filter((r) => r !== repo);
+  p.remove = p.remove.filter((r) => r !== repo);
+  if (pinned && state.basePins.includes(repo)) p.remove.push(repo);
+  if (!pinned && !state.basePins.includes(repo)) p.add.push(repo);
+  savePins();
+  render();
+  return !pinned;
 }
 
 function setSort(sort) {
@@ -151,6 +190,13 @@ function render() {
   box.className = `apps view-${state.view}`;
 
   let html = '';
+  const pinned = q ? [] : pinnedRepos().map((r) => state.apps.find((a) => a.repo === r));
+  if (pinned.length) {
+    const title = `<h2 class="section-title pinned-title">${icon('star')}固定したアプリ</h2>`;
+    html += state.view === 'grid'
+      ? `<section class="pinned">${title}<div class="grid">${pinned.map(tileHtml).join('')}</div></section>`
+      : `<section class="list pinned">${title}${pinned.map(rowHtml).join('')}</section>`;
+  }
   for (const sec of SECTIONS) {
     const apps = shown.filter((a) => (SECTIONS.some((s) => s.key === a.category) ? a.category : 'other') === sec.key);
     if (!apps.length) continue;
@@ -235,6 +281,7 @@ async function loadApps() {
     if (!res.ok) throw new Error(String(res.status));
     const data = await res.json();
     state.apps = data.apps || [];
+    state.basePins = Array.isArray(data.pinned) ? data.pinned : [];
     $('count').textContent = `${state.apps.length} 個のアプリ`;
     await checkOffline();
     cacheIcons();
@@ -285,7 +332,68 @@ async function refresh() {
   }
 }
 
+// 長押し（PC では右クリック）で、固定する・やめるの画面を出す
+let suppressClick = false;
+let menuRepo = '';
+
+function openPinMenu(repo) {
+  const app = state.apps.find((a) => a.repo === repo);
+  const dlg = $('pin-menu');
+  if (!app || dlg.open) return;
+  menuRepo = repo;
+  const pinned = pinnedRepos().includes(repo);
+  $('pin-menu-app').innerHTML = `${appIcon(app)}<span class="pin-menu-name">${esc(app.name)}</span>`;
+  $('pin-toggle').innerHTML = `${icon('star')}<span>${pinned ? '固定をやめる' : '上に固定'}</span>`;
+  $('pin-toggle').classList.toggle('on', pinned);
+  dlg.showModal();
+}
+
+function setupPinMenu() {
+  const box = $('apps');
+  const dlg = $('pin-menu');
+  let timer = 0;
+  let start = null;
+  const cancel = () => { clearTimeout(timer); timer = 0; start = null; };
+
+  box.addEventListener('pointerdown', (e) => {
+    suppressClick = false;
+    const a = e.target.closest('a[data-repo]');
+    if (!a || e.pointerType === 'mouse') return;
+    start = { x: e.clientX, y: e.clientY };
+    timer = setTimeout(() => {
+      timer = 0;
+      suppressClick = true; // 指を離したときに開かないように
+      openPinMenu(a.dataset.repo);
+    }, LONG_PRESS_MS);
+  });
+  box.addEventListener('pointermove', (e) => {
+    if (start && Math.hypot(e.clientX - start.x, e.clientY - start.y) > 10) cancel();
+  });
+  ['pointerup', 'pointercancel'].forEach((t) => box.addEventListener(t, cancel));
+  window.addEventListener('scroll', cancel, { passive: true });
+
+  box.addEventListener('contextmenu', (e) => {
+    const a = e.target.closest('a[data-repo]');
+    if (!a) return;
+    e.preventDefault();
+    cancel();
+    if (e.pointerType && e.pointerType !== 'mouse') suppressClick = true;
+    openPinMenu(a.dataset.repo);
+  });
+
+  $('pin-toggle').addEventListener('click', () => {
+    const now = togglePin(menuRepo);
+    dlg.close();
+    const app = state.apps.find((a) => a.repo === menuRepo);
+    const name = app ? app.name : 'アプリ';
+    showToast(now ? `${name}を上に固定しました` : `${name}の固定をやめました`);
+  });
+  $('pin-cancel').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); }); // 外側を押したら閉じる
+}
+
 function init() {
+  state.localPins = loadPins();
   fillIcons();
   $('app-version').textContent = `v${APP_VERSION}`;
   VersionHistory.attach($('app-version'), `version.json?v=${APP_VERSION}`);
@@ -310,12 +418,14 @@ function init() {
 
   // オフラインで開けないアプリは、押しても移らずに理由を出す
   $('apps').addEventListener('click', (e) => {
+    if (suppressClick) { suppressClick = false; e.preventDefault(); return; }
     const a = e.target.closest('a[data-unavailable]');
     if (!a) return;
     e.preventDefault();
     const app = state.apps.find((x) => x.repo === a.dataset.repo);
     showToast(`${app ? app.name : 'このアプリ'}は、オフラインでは開けません（オフラインに対応していないか、まだこの端末で開いたことがありません）。通信できる所で開いてください。`);
   });
+  setupPinMenu();
   window.addEventListener('online', () => { checkOffline(); cacheIcons(); });
   window.addEventListener('offline', checkOffline);
 

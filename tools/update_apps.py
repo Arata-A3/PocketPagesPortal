@@ -5,6 +5,7 @@
 - 環境変数 GITHUB_TOKEN があれば GitHub API に付けて送る（回数制限を広げるため）。
 - 名前・説明文・アイコンは、各アプリの公開ページの <head> から取る。
   config.json の apps.<リポジトリ名> に name / description / icon / category / dev を書くと、そちらを優先する。
+- config.json の pinned（リポジトリ名の配列）は、どの端末でも一覧の一番上に固定するアプリ。そのまま apps.json に写す。
 - 公開ページが読めなかったアプリは、前の apps.json の内容を使う（一時的な失敗で一覧が崩れないように）。
 """
 from __future__ import annotations
@@ -187,7 +188,12 @@ def main() -> int:
             print(f"  {name}: config.json に分類（tool / game / companion）がありません。「その他」に出します")
 
     apps.sort(key=lambda a: a["repo"].lower())
-    text = json.dumps({"owner": owner, "apps": apps}, ensure_ascii=False, indent=2) + "\n"
+    names = {a["repo"] for a in apps}
+    pinned = [r for r in config.get("pinned", []) if r in names]
+    for r in config.get("pinned", []):
+        if r not in names:
+            print(f"  pinned の {r} は一覧にありません")
+    text = json.dumps({"owner": owner, "pinned": pinned, "apps": apps}, ensure_ascii=False, indent=2) + "\n"
     old = OUTPUT.read_text(encoding="utf-8") if OUTPUT.exists() else ""
     if text == old:
         print(f"変更なし（{len(apps)} 個）")

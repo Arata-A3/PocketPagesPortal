@@ -105,6 +105,27 @@ h1 { font-size: 22px; font-weight: 700; letter-spacing: 0.01em; }
 .row .arrow { color: rgba(255, 255, 255, 0.4); }
 .row:active { background: var(--card-press); }
 
+/* 固定したアプリ */
+.pinned-title { display: flex; align-items: center; gap: 5px; }
+.pinned-title .icon { width: 15px; height: 15px; color: #fde047; fill: #fde047; }
+section.pinned:not(.list) { background: rgba(255, 255, 255, 0.12); border-radius: 18px; padding: 8px 6px 2px; margin-bottom: 16px; }
+section.pinned:not(.list) .section-title { color: #fff; padding-top: 2px; }
+section.pinned:not(.list) .grid { margin-bottom: 10px; }
+.tile, .row { -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; }
+
+/* 長押しで出る、固定する・やめるの画面 */
+.pin-menu { margin: auto; width: min(84vw, 300px); padding: 18px 16px 14px; border: none; border-radius: 18px; background: var(--card); color: var(--card-text); box-shadow: 0 10px 40px rgba(0, 0, 0, 0.45); }
+.pin-menu::backdrop { background: rgba(20, 10, 60, 0.45); }
+.pin-menu-app { display: flex; flex-direction: column; align-items: center; gap: 8px; margin-bottom: 16px; }
+.pin-menu-app .app-icon { width: 60px; height: 60px; border-radius: 15px; font-size: 22px; }
+.pin-menu-name { font-size: 15px; font-weight: 700; text-align: center; }
+.pin-toggle, .pin-cancel { width: 100%; height: 44px; border-radius: 12px; font-size: 15px; display: flex; align-items: center; justify-content: center; gap: 8px; }
+.pin-toggle { background: #fff; color: var(--accent); font-weight: 700; }
+.pin-toggle .icon { fill: currentColor; }
+.pin-toggle.on { background: var(--glass); color: #fff; }
+.pin-toggle.on .icon { fill: none; }
+.pin-cancel { margin-top: 8px; color: var(--card-sub); }
+
 /* アプリのアイコン（画像と、無いときの仮のアイコン） */
 .app-icon { flex: none; object-fit: cover; display: block; }
 .app-icon.fallback { display: grid; place-items: center; color: #fff; font-weight: 700; background: var(--fallback, #64748b); }
