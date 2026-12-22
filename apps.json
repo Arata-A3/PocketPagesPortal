@@ -1,6 +1,9 @@
 {
   "owner": "Arata-A3",
-  "pinned": [],
+  "pinned": [
+    "DailyLoginLog",
+    "AnimalCrossingGuide"
+  ],
   "apps": [
     {
       "repo": "AddAll",
