@@ -79,15 +79,15 @@
       "repo": "DailyLoginLog",
       "name": "デイリーログ",
       "description": "ソシャゲのログインやデイリーミッションを、ゲームごとの締め切りに合わせてチェックするアプリ。",
-      "icon": "https://arata-a3.github.io/DailyLoginLog/apple-touch-icon.png",
+      "icon": "https://arata-a3.github.io/DailyLoginLog/apple-touch-icon.png?v=1.31",
       "category": "companion",
       "dev": false,
       "url": "https://arata-a3.github.io/DailyLoginLog/",
       "created": "2026-12-12T23:12:55Z",
-      "updated": "2026-12-23T02:55:36Z",
+      "updated": "2026-12-23T03:36:18Z",
       "title": "デイリーログ",
       "pageDescription": "ソシャゲのログインやデイリーミッションを、ゲームごとの締め切りに合わせてチェックするアプリ。",
-      "pageIcon": "https://arata-a3.github.io/DailyLoginLog/apple-touch-icon.png"
+      "pageIcon": "https://arata-a3.github.io/DailyLoginLog/apple-touch-icon.png?v=1.31"
     },
     {
       "repo": "DbdEvolution",
