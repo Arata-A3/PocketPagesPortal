@@ -14,7 +14,7 @@
       "dev": false,
       "url": "https://arata-a3.github.io/AddAll/",
       "created": "2026-11-03T03:52:53Z",
-      "updated": "2026-11-29T08:07:06Z",
+      "updated": "2026-12-23T07:41:21Z",
       "title": "AddAll",
       "pageDescription": "小石を拾ってマナにほどき、町の人と過ごしながら、少しずつ完璧に近づいていく錬金術の放置ゲーム。",
       "pageIcon": "https://arata-a3.github.io/AddAll/apple-touch-icon.png"
@@ -28,7 +28,7 @@
       "dev": false,
       "url": "https://arata-a3.github.io/AddMultiply/",
       "created": "2026-12-09T23:39:27Z",
-      "updated": "2026-12-18T14:10:05Z",
+      "updated": "2026-12-23T07:42:17Z",
       "title": "AddMultiply",
       "pageDescription": "倍率をそろえて上げ、数字のカードと + × で式を組み、環境の違う惑星を並べ、塔を建てる。考えるほど速く、エネルギーが果てしなく大きくなる放置ゲーム。",
       "pageIcon": "https://arata-a3.github.io/AddMultiply/apple-touch-icon.png"
@@ -42,7 +42,7 @@
       "dev": false,
       "url": "https://arata-a3.github.io/AnimalCrossingGuide/",
       "created": "2026-11-29T20:27:58Z",
-      "updated": "2026-12-22T18:49:37Z",
+      "updated": "2026-12-23T07:42:52Z",
       "title": "あつ森コンプ帳",
       "pageDescription": "あつ森の毎日やること・今いる生き物・図鑑・持ち物を記録して、コンプリートを目指すアプリ。",
       "pageIcon": "https://arata-a3.github.io/AnimalCrossingGuide/apple-touch-icon.png?v=2.80"
@@ -56,7 +56,7 @@
       "dev": true,
       "url": "https://arata-a3.github.io/AquaNetwork/",
       "created": "2026-11-09T21:18:53Z",
-      "updated": "2026-12-18T14:10:11Z",
+      "updated": "2026-12-23T07:42:59Z",
       "title": "AquaNet",
       "pageDescription": "標高に沿って水路を引き、水を都市へ届けて人口を増やしていくブラウザゲーム。",
       "pageIcon": "https://arata-a3.github.io/AquaNetwork/apple-touch-icon.png"
@@ -70,7 +70,7 @@
       "dev": true,
       "url": "https://arata-a3.github.io/BreakforgeRPG/",
       "created": "2026-11-30T15:57:01Z",
-      "updated": "2026-12-18T14:10:14Z",
+      "updated": "2026-12-23T08:16:10Z",
       "title": "Breakforge",
       "pageDescription": "武器を使い潰して壊すたびに、壊した仲間が永久に強くなっていく王道ファンタジーRPGのゲーム。",
       "pageIcon": "https://arata-a3.github.io/BreakforgeRPG/apple-touch-icon.png"
@@ -79,15 +79,15 @@
       "repo": "DailyLoginLog",
       "name": "デイリーログ",
       "description": "ソシャゲのログインやデイリーミッションを、ゲームごとの締め切りに合わせてチェックするアプリ。",
-      "icon": "https://arata-a3.github.io/DailyLoginLog/apple-touch-icon.png?v=1.31",
+      "icon": "https://arata-a3.github.io/DailyLoginLog/apple-touch-icon.png?v=1.32",
       "category": "companion",
       "dev": false,
       "url": "https://arata-a3.github.io/DailyLoginLog/",
       "created": "2026-12-12T23:12:55Z",
-      "updated": "2026-12-23T03:36:18Z",
+      "updated": "2026-12-23T07:45:35Z",
       "title": "デイリーログ",
       "pageDescription": "ソシャゲのログインやデイリーミッションを、ゲームごとの締め切りに合わせてチェックするアプリ。",
-      "pageIcon": "https://arata-a3.github.io/DailyLoginLog/apple-touch-icon.png?v=1.31"
+      "pageIcon": "https://arata-a3.github.io/DailyLoginLog/apple-touch-icon.png?v=1.32"
     },
     {
       "repo": "DbdEvolution",
@@ -98,7 +98,7 @@
       "dev": false,
       "url": "https://arata-a3.github.io/DbdEvolution/",
       "created": "2026-02-23T20:34:22Z",
-      "updated": "2026-12-23T00:01:34Z",
+      "updated": "2026-12-23T07:45:46Z",
       "title": "DbD Evo",
       "pageDescription": "修理ゲージを溜めて発電機を完成させ、強化と昇華・超越を繰り返して数値を伸ばしていくインフレ系クリック・放置ゲーム。",
       "pageIcon": "https://arata-a3.github.io/DbdEvolution/apple-touch-icon.png"
@@ -112,7 +112,7 @@
       "dev": false,
       "url": "https://arata-a3.github.io/DiceAcademy/",
       "created": "2026-11-25T13:06:35Z",
-      "updated": "2026-12-18T10:29:25Z",
+      "updated": "2026-12-23T07:46:05Z",
       "title": "勇者学園",
       "pageDescription": "勇者養成学校の教官になって、サイコロ札で暦を進めながら見習い勇者を育てる双六育成シミュレーション。",
       "pageIcon": "https://arata-a3.github.io/DiceAcademy/apple-touch-icon.png"
@@ -126,7 +126,7 @@
       "dev": false,
       "url": "https://arata-a3.github.io/FusionCore/",
       "created": "2026-03-03T07:02:31Z",
-      "updated": "2026-12-22T22:22:01Z",
+      "updated": "2026-12-23T07:47:03Z",
       "title": "FUSION CORE",
       "pageDescription": "魔導コアを製造して合成を繰り返し、エネルギーを極限まで高めていくインクリメンタルゲーム。",
       "pageIcon": "https://arata-a3.github.io/FusionCore/apple-touch-icon.png"
@@ -135,15 +135,15 @@
       "repo": "GranblueGuide",
       "name": "グラブルガイド",
       "description": "グラブルの初心者～中級者が、次に何をすればよいかを用語少なめで1歩ずつ確かめられる攻略ページ。",
-      "icon": "https://arata-a3.github.io/GranblueGuide/apple-touch-icon.png?v=2.3",
+      "icon": "https://arata-a3.github.io/GranblueGuide/apple-touch-icon.png?v=3.0",
       "category": "companion",
       "dev": false,
       "url": "https://arata-a3.github.io/GranblueGuide/",
       "created": "2026-11-29T10:27:29Z",
-      "updated": "2026-12-18T14:10:19Z",
+      "updated": "2026-12-23T07:47:10Z",
       "title": "グラブルガイド",
       "pageDescription": "グラブルの初心者～中級者が、次に何をすればよいかを用語少なめで1歩ずつ確かめられる攻略ページ。",
-      "pageIcon": "https://arata-a3.github.io/GranblueGuide/apple-touch-icon.png?v=2.3"
+      "pageIcon": "https://arata-a3.github.io/GranblueGuide/apple-touch-icon.png?v=3.0"
     },
     {
       "repo": "HeartLine",
@@ -154,7 +154,7 @@
       "dev": false,
       "url": "https://arata-a3.github.io/HeartLine/",
       "created": "2026-12-19T02:09:02Z",
-      "updated": "2026-12-20T22:51:55Z",
+      "updated": "2026-12-23T07:47:19Z",
       "title": "HeartLine",
       "pageDescription": "王都の配達人になって、通信石で町の人と言葉を交わし、恋をするゲーム。",
       "pageIcon": "https://arata-a3.github.io/HeartLine/apple-touch-icon.png"
@@ -168,7 +168,7 @@
       "dev": false,
       "url": "https://arata-a3.github.io/ImageCompressor/",
       "created": "2026-11-29T09:27:12Z",
-      "updated": "2026-12-19T15:00:15Z",
+      "updated": "2026-12-23T07:47:39Z",
       "title": "画像圧縮",
       "pageDescription": "画像を選ぶだけで、大きさや形式を変えてファイルサイズを小さくし、保存できるツール。",
       "pageIcon": "https://arata-a3.github.io/ImageCompressor/apple-touch-icon.png"
@@ -182,7 +182,7 @@
       "dev": false,
       "url": "https://arata-a3.github.io/LargeTextApp/",
       "created": "2026-02-04T14:39:12Z",
-      "updated": "2026-12-18T10:29:37Z",
+      "updated": "2026-12-23T07:48:27Z",
       "title": "大文字表示",
       "pageDescription": "入力した文字を画面いっぱいに大きく表示して、相手に見せるためのアプリ",
       "pageIcon": "https://arata-a3.github.io/LargeTextApp/icon-192.png?v=2"
@@ -196,7 +196,7 @@
       "dev": true,
       "url": "https://arata-a3.github.io/LifeJourney/",
       "created": "2026-12-11T14:58:20Z",
-      "updated": "2026-12-18T14:10:21Z",
+      "updated": "2026-12-23T07:38:25Z",
       "title": "LifeJourney",
       "pageDescription": "時間の使い方と人とのつながりで人生が変わっていく、ブラウザで遊ぶ人生シミュレーションゲーム。",
       "pageIcon": "https://arata-a3.github.io/LifeJourney/apple-touch-icon.png"
@@ -210,7 +210,7 @@
       "dev": true,
       "url": "https://arata-a3.github.io/LifeMaker/",
       "created": "2026-11-15T18:49:16Z",
-      "updated": "2026-12-18T14:10:23Z",
+      "updated": "2026-12-23T07:48:53Z",
       "title": "LifeMaker",
       "pageDescription": "スマホで遊ぶ模様替えゲーム。家具を置いて部屋を作り、住人との暮らしを楽しもう。",
       "pageIcon": "https://arata-a3.github.io/LifeMaker/apple-touch-icon.png"
@@ -224,7 +224,7 @@
       "dev": true,
       "url": "https://arata-a3.github.io/LolBuildLab/",
       "created": "2026-12-16T22:54:54Z",
-      "updated": "2026-12-16T23:23:35Z",
+      "updated": "2026-12-23T07:49:07Z",
       "title": "LolBuildLab",
       "pageDescription": "League of Legends のビルドを計算で総当たりし、思いがけない強いビルドを探すツール。",
       "pageIcon": "https://arata-a3.github.io/LolBuildLab/apple-touch-icon.png"
@@ -238,7 +238,7 @@
       "dev": false,
       "url": "https://arata-a3.github.io/LuckyRoulette/",
       "created": "2026-11-10T18:18:08Z",
-      "updated": "2026-12-18T14:10:25Z",
+      "updated": "2026-12-23T07:49:21Z",
       "title": "ルーレット",
       "pageDescription": "自分で設定した項目の中からルーレットで1つを選ぶアプリ",
       "pageIcon": "https://arata-a3.github.io/LuckyRoulette/apple-touch-icon.png"
@@ -252,7 +252,7 @@
       "dev": false,
       "url": "https://arata-a3.github.io/MenuPlanner/",
       "created": "2026-03-15T12:11:33Z",
-      "updated": "2026-12-18T10:35:38Z",
+      "updated": "2026-12-23T07:49:32Z",
       "title": "今日の献立",
       "pageDescription": "冷蔵庫の材料、ルーレット、気分の質問、最近の食事と栄養バランスから、今日の献立を決めるアプリ。",
       "pageIcon": "https://arata-a3.github.io/MenuPlanner/icon.png"
@@ -266,7 +266,7 @@
       "dev": true,
       "url": "https://arata-a3.github.io/MiniGameBox/",
       "created": "2026-11-27T17:12:18Z",
-      "updated": "2026-12-18T14:10:30Z",
+      "updated": "2026-12-23T07:50:01Z",
       "title": "ミニゲームBOX",
       "pageDescription": "スマホのブラウザで遊べる、小さなゲームセンター。メダル落とし・宝さがし・ハイ＆ロー・クレーン。遊ぶほど台が改装され、店がにぎやかになっていく。",
       "pageIcon": "https://arata-a3.github.io/MiniGameBox/apple-touch-icon.png"
@@ -280,7 +280,7 @@
       "dev": false,
       "url": "https://arata-a3.github.io/MoFuMoFarm/",
       "created": "2026-12-17T09:24:44Z",
-      "updated": "2026-12-20T22:36:23Z",
+      "updated": "2026-12-23T07:50:25Z",
       "title": "モフモファーム",
       "pageDescription": "突然現れたダンジョンに巻き込まれ、武器を拾って鍛え、レイドに挑んで最強を目指すゲーム。",
       "pageIcon": "https://arata-a3.github.io/MoFuMoFarm/apple-touch-icon.png?v=3.48"
@@ -294,7 +294,7 @@
       "dev": false,
       "url": "https://arata-a3.github.io/Nagareboshi/",
       "created": "2026-10-06T14:02:14Z",
-      "updated": "2026-12-18T14:10:32Z",
+      "updated": "2026-12-23T07:51:09Z",
       "title": "星屑の観測者",
       "pageDescription": "夜空を横切る流れ星を捕まえて星屑を集め、星座を復元していく放置系クリッカーゲーム。",
       "pageIcon": "https://arata-a3.github.io/Nagareboshi/apple-touch-icon.png"
@@ -308,7 +308,7 @@
       "dev": true,
       "url": "https://arata-a3.github.io/NpcCoopGame/",
       "created": "2026-12-10T00:47:49Z",
-      "updated": "2026-12-18T23:46:31Z",
+      "updated": "2026-12-23T07:51:22Z",
       "title": "相棒と魔物の巣",
       "pageDescription": "相棒のお嬢様騎士ロゼッタと声をかけ合い、札を出し合って魔物の巣を落とす協力カードゲーム。",
       "pageIcon": "https://arata-a3.github.io/NpcCoopGame/apple-touch-icon.png"
@@ -322,7 +322,7 @@
       "dev": false,
       "url": "https://arata-a3.github.io/RandomNameMaker/",
       "created": "2026-11-10T06:20:08Z",
-      "updated": "2026-12-18T14:10:35Z",
+      "updated": "2026-12-23T07:52:08Z",
       "title": "ランダムネーム",
       "pageDescription": "名前・文字列・言葉・4コマのネタをランダムに作るツール",
       "pageIcon": "https://arata-a3.github.io/RandomNameMaker/icons/apple-touch-icon.png"
@@ -336,7 +336,7 @@
       "dev": true,
       "url": "https://arata-a3.github.io/RankUp/",
       "created": "2026-12-02T18:50:38Z",
-      "updated": "2026-12-02T19:44:58Z",
+      "updated": "2026-12-23T07:52:16Z",
       "title": "RANK UP",
       "pageDescription": "トランプを 5×5 に並べ、縦と横でポーカーの役をそろえて高得点をねらうゲーム。",
       "pageIcon": "https://arata-a3.github.io/RankUp/apple-touch-icon.png"
@@ -350,7 +350,7 @@
       "dev": false,
       "url": "https://arata-a3.github.io/SimpleCounter/",
       "created": "2026-03-05T20:23:00Z",
-      "updated": "2026-12-18T10:29:55Z",
+      "updated": "2026-12-23T07:52:54Z",
       "title": "カウンター",
       "pageDescription": "ボタンで数を 1 ずつ増やしたり減らしたりできる、シンプルなカウンター。",
       "pageIcon": "https://arata-a3.github.io/SimpleCounter/apple-touch-icon.png"
@@ -364,7 +364,7 @@
       "dev": false,
       "url": "https://arata-a3.github.io/TierListMaker/",
       "created": "2026-12-08T10:52:24Z",
-      "updated": "2026-12-20T15:18:32Z",
+      "updated": "2026-12-23T07:53:21Z",
       "title": "ティアメーカー",
       "pageDescription": "画像や名前のアイテムを指で動かして、S/A/B のランク表を作れるアプリ。",
       "pageIcon": "https://arata-a3.github.io/TierListMaker/apple-touch-icon.png"
@@ -378,7 +378,7 @@
       "dev": false,
       "url": "https://arata-a3.github.io/TimelyBus/",
       "created": "2026-03-04T18:44:03Z",
-      "updated": "2026-12-22T19:47:47Z",
+      "updated": "2026-12-23T07:53:41Z",
       "title": "徳島バス時刻表",
       "pageDescription": "徳島バスの時刻表（PDF）をスマホで見やすく表示し、次のバスまでの残り時間をカウントダウンするアプリ。",
       "pageIcon": "https://arata-a3.github.io/TimelyBus/icon.png"
@@ -392,7 +392,7 @@
       "dev": false,
       "url": "https://arata-a3.github.io/UmaGame/",
       "created": "2026-03-31T13:39:23Z",
-      "updated": "2026-11-29T15:21:32Z",
+      "updated": "2026-12-23T07:53:42Z",
       "title": "UmaGame",
       "pageDescription": "出馬表と過去のレース結果を見て馬券を買い、レースの結果で所持金を増やしていく競馬ゲーム。",
       "pageIcon": "https://arata-a3.github.io/UmaGame/assets/icon.jpeg"
