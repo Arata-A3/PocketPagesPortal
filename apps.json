@@ -37,15 +37,15 @@
       "repo": "AnimalCrossingGuide",
       "name": "あつ森コンプ帳",
       "description": "あつ森の毎日やること・今いる生き物・図鑑・持ち物を記録して、コンプリートを目指すアプリ。",
-      "icon": "https://arata-a3.github.io/AnimalCrossingGuide/apple-touch-icon.png?v=2.80",
+      "icon": "https://arata-a3.github.io/AnimalCrossingGuide/apple-touch-icon.png?v=2.137",
       "category": "companion",
       "dev": false,
       "url": "https://arata-a3.github.io/AnimalCrossingGuide/",
       "created": "2026-11-29T20:27:58Z",
-      "updated": "2026-12-23T07:42:52Z",
+      "updated": "2026-12-24T21:08:20Z",
       "title": "あつ森コンプ帳",
       "pageDescription": "あつ森の毎日やること・今いる生き物・図鑑・持ち物を記録して、コンプリートを目指すアプリ。",
-      "pageIcon": "https://arata-a3.github.io/AnimalCrossingGuide/apple-touch-icon.png?v=2.80"
+      "pageIcon": "https://arata-a3.github.io/AnimalCrossingGuide/apple-touch-icon.png?v=2.137"
     },
     {
       "repo": "AquaNetwork",
@@ -70,7 +70,7 @@
       "dev": true,
       "url": "https://arata-a3.github.io/BreakforgeRPG/",
       "created": "2026-11-30T15:57:01Z",
-      "updated": "2026-12-23T08:16:10Z",
+      "updated": "2026-12-24T03:34:51Z",
       "title": "Breakforge",
       "pageDescription": "武器を使い潰して壊すたびに、壊した仲間が永久に強くなっていく王道ファンタジーRPGのゲーム。",
       "pageIcon": "https://arata-a3.github.io/BreakforgeRPG/apple-touch-icon.png"
