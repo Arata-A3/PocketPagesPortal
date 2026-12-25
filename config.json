@@ -1,6 +1,9 @@
 {
   "owner": "Arata-A3",
-  "pinned": ["DailyLoginLog", "AnimalCrossingGuide"],
+  "pinned": [
+    "DailyLoginLog",
+    "AnimalCrossingGuide"
+  ],
   "hidden": [
     "PocketPagesPortal"
   ],
@@ -124,6 +127,15 @@
     "HeartLine": {
       "name": "HeartLine",
       "category": "game"
+    }
+  },
+  "pages": {
+    "AddAllProto": {
+      "repo": "AddAll",
+      "path": "proto/",
+      "name": "AddAll試作",
+      "category": "game",
+      "dev": true
     }
   }
 }

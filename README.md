@@ -41,6 +41,7 @@ pagespublish スキルはこの節を見る。
 
 - 自動の更新: GitHub Actions（`.github/workflows/update-apps.yml`）が毎日 3:00（日本時間）に同じスクリプトを動かし、変わっていればコミットする。`config.json` か `tools/update_apps.py` をプッシュしたときと、Actions の画面の「Run workflow」でも動く。Actions がコミットするので、ローカルで作業する前に `git pull` する。
 - `config.json` で上書きできるもの（アプリごと）: `category`（`tool` / `game` / `companion`（ゲームのおとも。攻略・チェックリスト・ビルド計算など）。無ければ「その他」に出る）、`dev`（`true` で「開発中」の印）、`name`、`description`、`icon`（画像の URL）、`hidden`（`true` で出さない）。出さないリポジトリは `hidden` の配列にも書ける。
+- リポジトリの下の別のページ（試作など）も 1 つのアプリとして出せる: `config.json` の `pages` に `"<一覧での名前>": { "repo": "<リポジトリ名>", "path": "proto/", "category": "game" }` と書く。`name` などの上書きも同じように書ける。
 - 公開ページが一時的に読めなかったアプリは、前の `apps.json` の内容を使う。
 
 ## ファイル

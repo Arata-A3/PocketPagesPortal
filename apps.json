@@ -14,10 +14,24 @@
       "dev": false,
       "url": "https://arata-a3.github.io/AddAll/",
       "created": "2026-11-03T03:52:53Z",
-      "updated": "2026-12-23T07:41:21Z",
+      "updated": "2026-12-25T02:50:36Z",
       "title": "AddAll",
       "pageDescription": "小石を拾ってマナにほどき、町の人と過ごしながら、少しずつ完璧に近づいていく錬金術の放置ゲーム。",
       "pageIcon": "https://arata-a3.github.io/AddAll/apple-touch-icon.png"
+    },
+    {
+      "repo": "AddAllProto",
+      "name": "AddAll試作",
+      "description": "AddAll の作り直しに向けた、遊びの芯を見比べる小さな試作を集めたゲーム。",
+      "icon": "https://arata-a3.github.io/AddAll/apple-touch-icon.png?v=0.1",
+      "category": "game",
+      "dev": true,
+      "url": "https://arata-a3.github.io/AddAll/proto/",
+      "created": "2026-11-03T03:52:53Z",
+      "updated": "2026-12-25T02:50:36Z",
+      "title": "AddAll試作",
+      "pageDescription": "AddAll の作り直しに向けた、遊びの芯を見比べる小さな試作を集めたゲーム。",
+      "pageIcon": "https://arata-a3.github.io/AddAll/apple-touch-icon.png?v=0.1"
     },
     {
       "repo": "AddMultiply",
@@ -247,15 +261,15 @@
       "repo": "MenuPlanner",
       "name": "今日の献立",
       "description": "冷蔵庫の材料、ルーレット、気分の質問、最近の食事と栄養バランスから、今日の献立を決めるアプリ。",
-      "icon": "https://arata-a3.github.io/MenuPlanner/apple-touch-icon.png?v=2.11",
+      "icon": "https://arata-a3.github.io/MenuPlanner/apple-touch-icon.png?v=2.12",
       "category": "tool",
       "dev": false,
       "url": "https://arata-a3.github.io/MenuPlanner/",
       "created": "2026-03-15T12:11:33Z",
-      "updated": "2026-12-25T02:03:40Z",
+      "updated": "2026-12-25T02:09:06Z",
       "title": "今日の献立",
       "pageDescription": "冷蔵庫の材料、ルーレット、気分の質問、最近の食事と栄養バランスから、今日の献立を決めるアプリ。",
-      "pageIcon": "https://arata-a3.github.io/MenuPlanner/apple-touch-icon.png?v=2.11"
+      "pageIcon": "https://arata-a3.github.io/MenuPlanner/apple-touch-icon.png?v=2.12"
     },
     {
       "repo": "MiniGameBox",

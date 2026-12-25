@@ -5,6 +5,8 @@
 - 環境変数 GITHUB_TOKEN があれば GitHub API に付けて送る（回数制限を広げるため）。
 - 名前・説明文・アイコンは、各アプリの公開ページの <head> から取る。
   config.json の apps.<リポジトリ名> に name / description / icon / category / dev を書くと、そちらを優先する。
+- config.json の pages に書いたページは、リポジトリの下の別のページ（試作など）を 1 つのアプリとして足す。
+  "pages": {"<一覧での名前>": {"repo": "<リポジトリ名>", "path": "proto/", "category": "game", ...}}。name なども apps と同じに書ける。
 - config.json の pinned（リポジトリ名の配列）は、どの端末でも一覧の一番上に固定するアプリ。そのまま apps.json に写す。
 - 公開ページが読めなかったアプリは、前の apps.json の内容を使う（一時的な失敗で一覧が崩れないように）。
 """
@@ -146,11 +148,23 @@ def main() -> int:
         previous = {a["repo"]: a for a in json.loads(OUTPUT.read_text(encoding="utf-8")).get("apps", [])}
 
     apps = []
-    for repo in list_pages_repos(owner):
+    repos = list_pages_repos(owner)
+    by_name = {r["name"]: r for r in repos}
+    entries = []  # (一覧での名前, リポジトリの情報, 公開ページの URL, 上書き)
+    for repo in repos:
         name = repo["name"]
         if name in hidden or overrides.get(name, {}).get("hidden"):
             continue
-        url = f"https://{owner.lower()}.github.io/{name}/"
+        entries.append((name, repo, f"https://{owner.lower()}.github.io/{name}/", overrides.get(name, {})))
+    for key, page in config.get("pages", {}).items():
+        repo = by_name.get(page.get("repo", ""))
+        if not repo or page.get("hidden"):
+            if not repo:
+                print(f"  pages の {key}: リポジトリ {page.get('repo')} が公開されていません")
+            continue
+        entries.append((key, repo, f"https://{owner.lower()}.github.io/{repo['name']}/{page.get('path', '')}", page))
+
+    for name, repo, url, o in entries:
         status, body, _ = get(url)
         if status == 200:
             head = HeadParser()
@@ -166,7 +180,6 @@ def main() -> int:
             print(f"  {name}: 公開ページを読めませんでした（{status}）")
             title, description, icon = "", (repo.get("description") or "").strip(), ""
 
-        o = overrides.get(name, {})
         apps.append({
             "repo": name,
             "name": o.get("name") or title or name,
