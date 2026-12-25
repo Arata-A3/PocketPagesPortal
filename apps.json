@@ -247,15 +247,15 @@
       "repo": "MenuPlanner",
       "name": "今日の献立",
       "description": "冷蔵庫の材料、ルーレット、気分の質問、最近の食事と栄養バランスから、今日の献立を決めるアプリ。",
-      "icon": "https://arata-a3.github.io/MenuPlanner/icon.png",
+      "icon": "https://arata-a3.github.io/MenuPlanner/apple-touch-icon.png?v=2.11",
       "category": "tool",
       "dev": false,
       "url": "https://arata-a3.github.io/MenuPlanner/",
       "created": "2026-03-15T12:11:33Z",
-      "updated": "2026-12-23T07:49:32Z",
+      "updated": "2026-12-25T02:03:40Z",
       "title": "今日の献立",
       "pageDescription": "冷蔵庫の材料、ルーレット、気分の質問、最近の食事と栄養バランスから、今日の献立を決めるアプリ。",
-      "pageIcon": "https://arata-a3.github.io/MenuPlanner/icon.png"
+      "pageIcon": "https://arata-a3.github.io/MenuPlanner/apple-touch-icon.png?v=2.11"
     },
     {
       "repo": "MiniGameBox",
