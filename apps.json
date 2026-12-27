@@ -274,16 +274,16 @@
     {
       "repo": "MiniGameBox",
       "name": "ミニゲームBOX",
-      "description": "スマホのブラウザで遊べる、小さなゲームセンター。メダル落とし・宝さがし・ハイ＆ロー・クレーン。遊ぶほど台が改装され、店がにぎやかになっていく。",
-      "icon": "https://arata-a3.github.io/MiniGameBox/apple-touch-icon.png",
+      "description": "メダル落とし・宝さがし・ハイ＆ロー・クレーンを遊べる、小さなゲームセンターのゲーム。",
+      "icon": "https://arata-a3.github.io/MiniGameBox/apple-touch-icon.png?v=0.7",
       "category": "game",
       "dev": true,
       "url": "https://arata-a3.github.io/MiniGameBox/",
       "created": "2026-11-27T17:12:18Z",
-      "updated": "2026-12-23T07:50:01Z",
+      "updated": "2026-12-27T10:06:32Z",
       "title": "ミニゲームBOX",
-      "pageDescription": "スマホのブラウザで遊べる、小さなゲームセンター。メダル落とし・宝さがし・ハイ＆ロー・クレーン。遊ぶほど台が改装され、店がにぎやかになっていく。",
-      "pageIcon": "https://arata-a3.github.io/MiniGameBox/apple-touch-icon.png"
+      "pageDescription": "メダル落とし・宝さがし・ハイ＆ロー・クレーンを遊べる、小さなゲームセンターのゲーム。",
+      "pageIcon": "https://arata-a3.github.io/MiniGameBox/apple-touch-icon.png?v=0.7"
     },
     {
       "repo": "MoFuMoFarm",
