@@ -274,16 +274,16 @@
     {
       "repo": "MiniGameBox",
       "name": "ミニゲームBOX",
-      "description": "メダル落とし・宝さがし・ハイ＆ロー・クレーンを遊べる、小さなゲームセンターのゲーム。",
-      "icon": "https://arata-a3.github.io/MiniGameBox/apple-touch-icon.png?v=0.7",
+      "description": "4 つの台で遊ぶほど、小さなゲームセンターがにぎやかになっていくゲーム。",
+      "icon": "https://arata-a3.github.io/MiniGameBox/apple-touch-icon.png?v=0.8",
       "category": "game",
       "dev": true,
       "url": "https://arata-a3.github.io/MiniGameBox/",
       "created": "2026-11-27T17:12:18Z",
-      "updated": "2026-12-27T10:06:32Z",
+      "updated": "2026-12-27T10:14:36Z",
       "title": "ミニゲームBOX",
-      "pageDescription": "メダル落とし・宝さがし・ハイ＆ロー・クレーンを遊べる、小さなゲームセンターのゲーム。",
-      "pageIcon": "https://arata-a3.github.io/MiniGameBox/apple-touch-icon.png?v=0.7"
+      "pageDescription": "4 つの台で遊ぶほど、小さなゲームセンターがにぎやかになっていくゲーム。",
+      "pageIcon": "https://arata-a3.github.io/MiniGameBox/apple-touch-icon.png?v=0.8"
     },
     {
       "repo": "MoFuMoFarm",
