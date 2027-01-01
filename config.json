@@ -127,6 +127,11 @@
     "HeartLine": {
       "name": "HeartLine",
       "category": "game"
+    },
+    "SagaSagaSaga": {
+      "name": "SagaSagaSaga",
+      "category": "game",
+      "dev": true
     }
   },
   "pages": {
