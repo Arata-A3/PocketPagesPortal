@@ -415,15 +415,15 @@
       "repo": "UmaGame",
       "name": "UmaGame",
       "description": "出馬表と過去のレース結果を見て馬券を買い、レースの結果で持ちメダルを増やしていく競馬ゲーム。",
-      "icon": "https://arata-a3.github.io/UmaGame/apple-touch-icon.png?v=1.22",
+      "icon": "https://arata-a3.github.io/UmaGame/apple-touch-icon.png?v=1.28",
       "category": "game",
       "dev": false,
       "url": "https://arata-a3.github.io/UmaGame/",
       "created": "2026-03-31T13:39:23Z",
-      "updated": "2027-01-01T21:34:17Z",
+      "updated": "2027-01-01T23:09:34Z",
       "title": "UmaGame",
       "pageDescription": "出馬表と過去のレース結果を見て馬券を買い、レースの結果で持ちメダルを増やしていく競馬ゲーム。",
-      "pageIcon": "https://arata-a3.github.io/UmaGame/apple-touch-icon.png?v=1.22"
+      "pageIcon": "https://arata-a3.github.io/UmaGame/apple-touch-icon.png?v=1.28"
     }
   ]
 }
