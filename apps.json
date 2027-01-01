@@ -359,15 +359,15 @@
       "repo": "SagaSagaSaga",
       "name": "SSS",
       "description": "マス目のマップで仲間を動かし、山賊に奪われた砦を取り戻すターン制のシミュレーションRPG。",
-      "icon": "https://arata-a3.github.io/SagaSagaSaga/apple-touch-icon.png?v=0.8",
+      "icon": "https://arata-a3.github.io/SagaSagaSaga/apple-touch-icon.png?v=0.12",
       "category": "game",
       "dev": true,
       "url": "https://arata-a3.github.io/SagaSagaSaga/",
       "created": "2026-12-31T23:11:12Z",
-      "updated": "2027-01-01T02:03:10Z",
+      "updated": "2027-01-01T21:08:52Z",
       "title": "SSS",
       "pageDescription": "マス目のマップで仲間を動かし、山賊に奪われた砦を取り戻すターン制のシミュレーションRPG。",
-      "pageIcon": "https://arata-a3.github.io/SagaSagaSaga/apple-touch-icon.png?v=0.8"
+      "pageIcon": "https://arata-a3.github.io/SagaSagaSaga/apple-touch-icon.png?v=0.12"
     },
     {
       "repo": "SimpleCounter",
@@ -414,16 +414,16 @@
     {
       "repo": "UmaGame",
       "name": "UmaGame",
-      "description": "出馬表と過去のレース結果を見て馬券を買い、レースの結果で所持金を増やしていく競馬ゲーム。",
-      "icon": "https://arata-a3.github.io/UmaGame/assets/icon.jpeg",
+      "description": "出馬表と過去のレース結果を見て馬券を買い、レースの結果で持ちメダルを増やしていく競馬ゲーム。",
+      "icon": "https://arata-a3.github.io/UmaGame/apple-touch-icon.png?v=1.22",
       "category": "game",
       "dev": false,
       "url": "https://arata-a3.github.io/UmaGame/",
       "created": "2026-03-31T13:39:23Z",
-      "updated": "2026-12-23T07:53:42Z",
+      "updated": "2027-01-01T21:34:17Z",
       "title": "UmaGame",
-      "pageDescription": "出馬表と過去のレース結果を見て馬券を買い、レースの結果で所持金を増やしていく競馬ゲーム。",
-      "pageIcon": "https://arata-a3.github.io/UmaGame/assets/icon.jpeg"
+      "pageDescription": "出馬表と過去のレース結果を見て馬券を買い、レースの結果で持ちメダルを増やしていく競馬ゲーム。",
+      "pageIcon": "https://arata-a3.github.io/UmaGame/apple-touch-icon.png?v=1.22"
     }
   ]
 }
