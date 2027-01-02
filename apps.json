@@ -315,17 +315,17 @@
     },
     {
       "repo": "NpcCoopGame",
-      "name": "相棒と魔物の巣",
-      "description": "相棒のお嬢様騎士ロゼッタと声をかけ合い、札を出し合って魔物の巣を落とす協力カードゲーム。",
-      "icon": "https://arata-a3.github.io/NpcCoopGame/apple-touch-icon.png",
+      "name": "王都すごろく",
+      "description": "個性の強い NPC たちと盤を回って店を買い、4〜8 人で通行料を稼ぎ合うボードゲーム。",
+      "icon": "https://arata-a3.github.io/NpcCoopGame/apple-touch-icon.png?v=0.7",
       "category": "game",
       "dev": true,
       "url": "https://arata-a3.github.io/NpcCoopGame/",
       "created": "2026-12-10T00:47:49Z",
-      "updated": "2026-12-23T07:51:22Z",
-      "title": "相棒と魔物の巣",
-      "pageDescription": "相棒のお嬢様騎士ロゼッタと声をかけ合い、札を出し合って魔物の巣を落とす協力カードゲーム。",
-      "pageIcon": "https://arata-a3.github.io/NpcCoopGame/apple-touch-icon.png"
+      "updated": "2027-01-02T11:38:37Z",
+      "title": "王都すごろく",
+      "pageDescription": "個性の強い NPC たちと盤を回って店を買い、4〜8 人で通行料を稼ぎ合うボードゲーム。",
+      "pageIcon": "https://arata-a3.github.io/NpcCoopGame/apple-touch-icon.png?v=0.7"
     },
     {
       "repo": "RandomNameMaker",
@@ -415,15 +415,15 @@
       "repo": "UmaGame",
       "name": "UmaGame",
       "description": "出馬表と過去のレース結果を見て馬券を買い、レースの結果で持ちメダルを増やしていく競馬ゲーム。",
-      "icon": "https://arata-a3.github.io/UmaGame/apple-touch-icon.png?v=1.28",
+      "icon": "https://arata-a3.github.io/UmaGame/apple-touch-icon.png?v=1.39",
       "category": "game",
       "dev": false,
       "url": "https://arata-a3.github.io/UmaGame/",
       "created": "2026-03-31T13:39:23Z",
-      "updated": "2027-01-01T23:09:34Z",
+      "updated": "2027-01-02T04:29:04Z",
       "title": "UmaGame",
       "pageDescription": "出馬表と過去のレース結果を見て馬券を買い、レースの結果で持ちメダルを増やしていく競馬ゲーム。",
-      "pageIcon": "https://arata-a3.github.io/UmaGame/apple-touch-icon.png?v=1.28"
+      "pageIcon": "https://arata-a3.github.io/UmaGame/apple-touch-icon.png?v=1.39"
     }
   ]
 }
