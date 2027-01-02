@@ -317,15 +317,15 @@
       "repo": "NpcCoopGame",
       "name": "王都すごろく",
       "description": "個性の強い NPC たちと盤を回って店を買い、4〜8 人で通行料を稼ぎ合うボードゲーム。",
-      "icon": "https://arata-a3.github.io/NpcCoopGame/apple-touch-icon.png?v=0.7",
+      "icon": "https://arata-a3.github.io/NpcCoopGame/apple-touch-icon.png?v=0.10",
       "category": "game",
       "dev": true,
       "url": "https://arata-a3.github.io/NpcCoopGame/",
       "created": "2026-12-10T00:47:49Z",
-      "updated": "2027-01-02T11:38:37Z",
+      "updated": "2027-01-02T12:17:31Z",
       "title": "王都すごろく",
       "pageDescription": "個性の強い NPC たちと盤を回って店を買い、4〜8 人で通行料を稼ぎ合うボードゲーム。",
-      "pageIcon": "https://arata-a3.github.io/NpcCoopGame/apple-touch-icon.png?v=0.7"
+      "pageIcon": "https://arata-a3.github.io/NpcCoopGame/apple-touch-icon.png?v=0.10"
     },
     {
       "repo": "RandomNameMaker",
